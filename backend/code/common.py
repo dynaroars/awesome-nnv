@@ -449,7 +449,7 @@ _COUNTRY_HINTS = [
     ("JP", r"tokyo|kyoto|nict|\bnii\b|national institute of informatics|osaka|kyushu|riken|tohoku|nagoya|japan"),
     ("IN", r"\biit\b|indian institute|bangalore|bengaluru|iisc|delhi|mumbai"),
     ("IT", r"verona|genoa|genova|padua|padova|venice|venezia|foscari|milano|milan|politecnico|roma|rome|torino|turin\b|pisa|bologna|padova|trento"),
-    ("ES", r"madrid|barcelona|imdea|valencia"),
+    ("ES", r"madrid|barcelona|imdea|valencia|spanish national research council|iiia-csic"),
     ("US", r"\buiuc\b|ames research|kent state|liquid ai|consensys|international business machines|\bibm research|\bucsb\b|santa barbara|whiting school|siebel school|machine learning department|milwaukee|morgan stanley|massachusetts|\bmit\b|stanford|carnegie mellon|\bcmu\b|illinois|berkeley|university of california|"
            r"\bucla\b|\bucsd\b|uc san diego|princeton|harvard|columbia university|cornell|duke|purdue|penn state|"
            r"pennsylvania|university of texas|ut austin|maryland|virginia|wisconsin|university of chicago|michigan|"

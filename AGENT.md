@@ -217,7 +217,8 @@ the site uses.
   OpenReview profile, else the latest conference-page one, else dblp's; someone with none of these takes the
   institution of the co-author they share the most NNV papers with (likely supervisor), shown with a `*` and a note under
   the table (the maintainer's rule). The flag is the country of the institution shown (`country_of` in `common.py`); a
-  group's flag (Collaboration legend and card) is the country most of its members are at.
+  group's flag, on every page (Groups table, Collaboration legend and card), is its institution's country (`group_home`;
+  the country most members are at only when it has none; the maintainer's rule, 2026-11-30).
 - **Conferences page**: a tracked conference with no NNV paper yet (LICS on 2026-11-27) is left out of the
   panels and the table, but is still fetched and scanned and keeps its own page (the maintainer's rule).
 - **Conferences table** (the maintainer's request of 2026-11-28): one table, rows grouped by field with the fields

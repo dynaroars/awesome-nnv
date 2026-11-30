@@ -429,10 +429,9 @@ def build_groups(groups, researchers, papers, names):
         ids = {r["slug"] for r in members}
         mine = [p for p in papers if ids & set(p["slugs"])]
         sf = score_fields(mine, ids)
-        # The country most members are at; a tie goes to the higher-ranked member's country.
         where = collections.Counter(r["country"] for r in members if r["country"]).most_common(1)
-        country = where[0][0] if where else ""
         home, home_country = group_home(g, members)
+        country = home_country or (where[0][0] if where else "")
         recent = [p for p in mine if p["recent"]]
         sf_recent = score_fields(recent, ids)
         f = [p for p in mine if p["five"]]
