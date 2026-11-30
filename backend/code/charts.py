@@ -213,7 +213,7 @@ def venue_panel(name, field, years, counts, totals, missing, not_held, top):
 
 
 def multi_lines(label, years, series):
-    width, left, right, top, plot_h, bottom = 880, 34, 300, 14, 240, 26
+    width, left, right, top, plot_h, bottom = 880, 34, 300, 14, 440, 26
     plot_w, base = width - left - right, top + plot_h
     peak = max((v for _, _, values, _ in series for v in values), default=0) or 1
     step = _step(peak, 5)
