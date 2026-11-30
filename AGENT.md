@@ -260,7 +260,9 @@ the site uses.
   group) but shown only on the local Candidates page; they reappear on the site once they reach 2. Identity is the
   DBLP pid (`dblp_pids`), never a name match, for DBLP papers; conference-site papers are matched by name (below).
   The maintainer also names people to track by hand ("Track X"): add them with `approved` = `yes` and a group.
-- **Areas line chart** (`multi_lines` in `charts.py`, Areas page): one line per area. Only blue, orange and aqua
+- **Areas line chart** (`multi_lines` in `charts.py`, Areas page): never taller than the table beside it (the last block of
+  `site.js` caps the chart's width so the side column ends with the table, at least 240 px tall; the maintainer's rule,
+  2026-11-30). One line per area. Only blue, orange and aqua
   pass the palette validator all-pairs in both themes, so colour and line style combine: `line` in `AREAS`
   (`common.py`) fixes each area's (hue, style), styles solid, dashed, dotted and dash-dot by size tier (chosen
   2026-11-26 from that day's order; keep them fixed so areas are never repainted). Keys are line samples; points

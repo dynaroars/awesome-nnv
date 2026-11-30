@@ -748,3 +748,20 @@
 		document.getElementById("dl-err").hidden = false;
 	});
 })();
+
+(function () {
+	var r = document.querySelector(".areas-row");
+	if (!r) return;
+	var s = r.querySelector(".areas-side"), t = r.querySelector(".areas-table"), g = s && s.querySelector("svg.chart");
+	if (!t || !g || !g.viewBox.baseVal || !g.viewBox.baseVal.height) return;
+	var k = g.viewBox.baseVal.width / g.viewBox.baseVal.height;
+	function fit() {
+		g.style.maxWidth = "";
+		if (getComputedStyle(r).gridTemplateColumns.split(" ").length < 2) return;
+		var h = t.offsetHeight - (s.offsetHeight - g.getBoundingClientRect().height);
+		g.style.maxWidth = Math.max(h, 240) * k + "px";
+	}
+	fit();
+	window.addEventListener("load", fit);
+	window.addEventListener("resize", fit);
+})();
