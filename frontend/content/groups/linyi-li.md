@@ -1,4 +1,4 @@
 ---
-title: "Linyi Li group"
+title: "TAI Lab"
 key: "linyi-li"
 ---

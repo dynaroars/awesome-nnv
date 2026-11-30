@@ -1,4 +1,4 @@
 ---
-title: "Wenchao Li group"
+title: "Dependable Computing Lab"
 key: "wenchao-li"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Maria Christakis group"
+title: "Rigorous Software Engineering"
 key: "maria-christakis"
 ---

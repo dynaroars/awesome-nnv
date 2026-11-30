@@ -1,4 +1,4 @@
 ---
-title: "Mathieu Serrurier group"
+title: "DEEL"
 key: "mathieu-serrurier"
 ---

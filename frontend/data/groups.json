@@ -1,11 +1,11 @@
 [
  {
-  "recent_score": 1.248,
+  "recent_score": 1.254,
   "recent_papers": 10,
-  "five_score": 1.474,
+  "five_score": 1.486,
   "five_papers": 18,
   "recent_score_fields": {
-   "ml": 3.645,
+   "ml": 3.895,
    "cv": 0.0,
    "pl": 0.0,
    "se": 0.0,
@@ -86,6 +86,13 @@
     "institution_short": "The University of Texas at Austin",
     "papers": 4,
     "score": 0.735
+   },
+   {
+    "slug": "idan-refaeli",
+    "name": "Idan Refaeli",
+    "institution_short": "Hebrew University of Jerusalem",
+    "papers": 3,
+    "score": 0.452
    },
    {
     "slug": "pei-huang",
@@ -207,11 +214,11 @@
    "2027": 0
   },
   "score_fields": {
-   "ml": 6.245,
+   "ml": 6.495,
    "cv": 0.5,
    "pl": 0.4,
    "se": 0.167,
-   "lv": 4.052,
+   "lv": 4.254,
    "ai": 2.083,
    "sec": 0.0,
    "ro": 0.0,
@@ -220,7 +227,7 @@
    "dm": 0.0,
    "emb": 0.0
   },
-  "score": 1.598,
+  "score": 1.607,
   "logo": "",
   "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Marabou: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"307.6\" x2=\"630\" y2=\"307.6\"/><text x=\"28\" y=\"311.6\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"239.2\" x2=\"630\" y2=\"239.2\"/><text x=\"28\" y=\"243.2\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"34\" y1=\"170.8\" x2=\"630\" y2=\"170.8\"/><text x=\"28\" y=\"174.8\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"34\" y1=\"102.4\" x2=\"630\" y2=\"102.4\"/><text x=\"28\" y=\"106.4\" text-anchor=\"end\">8</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">10</text><rect class=\"ar-lv seg\" x=\"46.1\" y=\"307.6\" width=\"30.0\" height=\"68.4\"><title>2017, LV: 2 papers</title></rect><text class=\"value\" x=\"61.1\" y=\"302.6\" text-anchor=\"middle\">2</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><rect class=\"ar-lv seg\" x=\"154.5\" y=\"341.8\" width=\"30.0\" height=\"34.2\"><title>2019, LV: 1 papers</title></rect><text class=\"value\" x=\"169.5\" y=\"336.8\" text-anchor=\"middle\">1</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><rect class=\"ar-lv seg\" x=\"208.6\" y=\"341.8\" width=\"30.0\" height=\"34.2\"><title>2020, LV: 1 papers</title></rect><rect class=\"ar-cv seg\" x=\"208.6\" y=\"307.6\" width=\"30.0\" height=\"34.2\"><title>2020, CV: 1 papers</title></rect><text class=\"value\" x=\"223.6\" y=\"302.6\" text-anchor=\"middle\">2</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-lv seg\" x=\"317.0\" y=\"341.8\" width=\"30.0\" height=\"34.2\"><title>2022, LV: 1 papers</title></rect><rect class=\"ar-pl seg\" x=\"317.0\" y=\"307.6\" width=\"30.0\" height=\"34.2\"><title>2022, PL: 1 papers</title></rect><rect class=\"ar-se seg\" x=\"317.0\" y=\"273.4\" width=\"30.0\" height=\"34.2\"><title>2022, SE: 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"268.4\" text-anchor=\"middle\">3</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><rect class=\"ar-ml pat-hash seg\" x=\"371.2\" y=\"341.8\" width=\"30.0\" height=\"34.2\"><title>2023, ML: 1 papers</title></rect><rect class=\"pat\" x=\"371.2\" y=\"341.8\" width=\"30.0\" height=\"34.2\" fill=\"url(#pat-hash)\"/><rect class=\"ar-lv seg\" x=\"371.2\" y=\"307.6\" width=\"30.0\" height=\"34.2\"><title>2023, LV: 1 papers</title></rect><text class=\"value\" x=\"386.2\" y=\"302.6\" text-anchor=\"middle\">2</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-ml pat-hash seg\" x=\"425.4\" y=\"341.8\" width=\"30.0\" height=\"34.2\"><title>2024, ML: 1 papers</title></rect><rect class=\"pat\" x=\"425.4\" y=\"341.8\" width=\"30.0\" height=\"34.2\" fill=\"url(#pat-hash)\"/><rect class=\"ar-lv seg\" x=\"425.4\" y=\"307.6\" width=\"30.0\" height=\"34.2\"><title>2024, LV: 1 papers</title></rect><text class=\"value\" x=\"440.4\" y=\"302.6\" text-anchor=\"middle\">2</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><rect class=\"ar-ml pat-hash seg\" x=\"479.5\" y=\"341.8\" width=\"30.0\" height=\"34.2\"><title>2025, ML: 1 papers</title></rect><rect class=\"pat\" x=\"479.5\" y=\"341.8\" width=\"30.0\" height=\"34.2\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"494.5\" y=\"336.8\" text-anchor=\"middle\">1</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ml pat-hash seg\" x=\"533.7\" y=\"136.6\" width=\"30.0\" height=\"239.4\"><title>2026, ML: 7 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"136.6\" width=\"30.0\" height=\"239.4\" fill=\"url(#pat-hash)\"/><rect class=\"ar-ai pat-stripe seg\" x=\"533.7\" y=\"34.0\" width=\"30.0\" height=\"102.6\"><title>2026, AI: 3 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"34.0\" width=\"30.0\" height=\"102.6\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"548.7\" y=\"29.0\" text-anchor=\"middle\">10</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
   "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Marabou: NNV papers per primary area\"><a class=\"pie-item pie-explanations\" href=\"../../areas/explanations/\" aria-label=\"Formal explanations: 10 papers (43%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 364.6,302.7 Z\"><title>Formal explanations: 10 papers (43%)</title></path><polyline class=\"leader\" points=\"431.6,176.8 452.0,173.6 462.0,173.6\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"166.1\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"177.6\">Formal explanations <tspan class=\"value\">10 (43%)</tspan></tspan></text></a><a class=\"pie-item pie-complete\" href=\"../../areas/complete/\" aria-label=\"Complete verification: 7 papers (30%)\"><path class=\"slice\" d=\"M320,200 L364.6,302.7 A112,112 0 0 1 208.3,207.6 Z\"><title>Complete verification: 7 papers (30%)</title></path><polyline class=\"leader\" points=\"260.8,297.4 188.0,311.1 178.0,311.1\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"303.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"315.1\">Complete verification <tspan class=\"value\">7 (30%)</tspan></tspan></text></a><a class=\"pie-item pie-architectures\" href=\"../../areas/architectures/\" aria-label=\"Beyond feed-forward nets: 2 papers (9%)\"><path class=\"slice\" d=\"M320,200 L208.3,207.6 A112,112 0 0 1 220.6,148.5 Z\"><title>Beyond feed-forward nets: 2 papers (9%)</title></path><polyline class=\"leader\" points=\"208.4,176.8 188.0,173.6 178.0,173.6\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"166.1\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"177.6\">Beyond feed-forward nets <tspan class=\"value\">2 (9%)</tspan></tspan></text></a><a class=\"pie-item pie-bounds\" href=\"../../areas/bounds/\" aria-label=\"Bound propagation &amp; abstract interpretation: 1 papers (4%)\"><path class=\"slice\" d=\"M320,200 L220.6,148.5 A112,112 0 0 1 238.1,123.6 Z\"><title>Bound propagation &amp; abstract interpretation: 1 papers (4%)</title></path><polyline class=\"leader\" points=\"226.9,134.3 188.0,125.0 178.0,125.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"111.5\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"123.0\">Bound propagation &amp; abstract</tspan><tspan x=\"174.0\" y=\"135.0\">interpretation <tspan class=\"value\">1 (4%)</tspan></tspan></text></a><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 1 papers (4%)\"><path class=\"slice\" d=\"M320,200 L238.1,123.6 A112,112 0 0 1 261.8,104.3 Z\"><title>Probabilistic certification: 1 papers (4%)</title></path><polyline class=\"leader\" points=\"248.1,111.6 188.0,101.2 178.0,101.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"93.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"105.2\">Probabilistic certification <tspan class=\"value\">1 (4%)</tspan></tspan></text></a><a class=\"pie-item pie-training\" href=\"../../areas/training/\" aria-label=\"Certified training: 1 papers (4%)\"><path class=\"slice\" d=\"M320,200 L261.8,104.3 A112,112 0 0 1 289.8,92.2 Z\"><title>Certified training: 1 papers (4%)</title></path><polyline class=\"leader\" points=\"274.6,95.4 188.0,86.2 178.0,86.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"78.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"90.2\">Certified training <tspan class=\"value\">1 (4%)</tspan></tspan></text></a><a class=\"pie-item pie-other\" href=\"../../areas/other/\" aria-label=\"Other: 1 papers (4%)\"><path class=\"slice\" d=\"M320,200 L289.8,92.2 A112,112 0 0 1 320.0,88.0 Z\"><title>Other: 1 papers (4%)</title></path><polyline class=\"leader\" points=\"304.5,87.1 188.0,71.2 178.0,71.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"63.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"75.2\">Other <tspan class=\"value\">1 (4%)</tspan></tspan></text></a></svg>",
@@ -1275,10 +1282,10 @@
   "award_tied": true,
   "award_of": 23,
   "color": "marabou",
-  "hue": 6,
+  "hue": 5,
   "shape": "circle",
   "filled": true,
-  "legend_order": 5
+  "legend_order": 4
  },
  {
   "recent_score": 1.132,
@@ -2227,567 +2234,6 @@
   "legend_order": 20
  },
  {
-  "recent_score": 1.196,
-  "recent_papers": 4,
-  "five_score": 1.255,
-  "five_papers": 7,
-  "recent_score_fields": {
-   "ml": 0.25,
-   "cv": 0.0,
-   "pl": 0.714,
-   "se": 0.0,
-   "lv": 1.0,
-   "ai": 1.0,
-   "sec": 0.0,
-   "ro": 0.0,
-   "nlp": 0.0,
-   "da": 0.0,
-   "dm": 0.0,
-   "emb": 0.0
-  },
-  "oral": 0,
-  "spotlight": 0,
-  "highlight": 0,
-  "awards": 0,
-  "country": "GB",
-  "country_name": "United Kingdom",
-  "institution": "University of Western Australia",
-  "institution_country": "AU",
-  "label": "Vehicle",
-  "slug": "vehicle",
-  "name": "Vehicle",
-  "tools": [
-   "Vehicle"
-  ],
-  "url": "https://github.com/vehicle-lang/vehicle",
-  "description": "Specification language for neural networks.",
-  "topic": "Correctness of neural-symbolic programs that combine classical software with machine learning, through Vehicle, a tool for their end-to-end verification.",
-  "topic_source": "https://research-repository.uwa.edu.au/en/persons/matthew-daggitt",
-  "members": [
-   {
-    "slug": "matthew-l-daggitt",
-    "name": "Matthew L. Daggitt",
-    "institution_short": "UWA",
-    "papers": 4,
-    "score": 0.595
-   },
-   {
-    "slug": "andrea-gimelli",
-    "name": "Andrea Gimelli",
-    "institution_short": "University of Genoa (UniGe)",
-    "papers": 2,
-    "score": 0.583
-   },
-   {
-    "slug": "samuel-teuber",
-    "name": "Samuel Teuber",
-    "institution_short": "Karlsruher Institut für Technologie",
-    "papers": 2,
-    "score": 0.476
-   },
-   {
-    "slug": "idan-refaeli",
-    "name": "Idan Refaeli",
-    "institution_short": "Hebrew University of Jerusalem",
-    "papers": 3,
-    "score": 0.452
-   },
-   {
-    "slug": "ekaterina-komendantskaya",
-    "name": "Ekaterina Komendantskaya",
-    "institution_short": "University of Southampton",
-    "papers": 3,
-    "score": 0.345
-   },
-   {
-    "slug": "armando-tacchella",
-    "name": "Armando Tacchella",
-    "institution_short": "University of Genova",
-    "papers": 1,
-    "score": 0.333
-   },
-   {
-    "slug": "luca-oneto",
-    "name": "Luca Oneto",
-    "institution_short": "University of Genoa (UniGe)",
-    "papers": 1,
-    "score": 0.333
-   },
-   {
-    "slug": "allen-antony",
-    "name": "Allen Antony",
-    "institution_short": "University of Western Australia (UWA)",
-    "papers": 1,
-    "score": 0.25
-   },
-   {
-    "slug": "ann-roy",
-    "name": "Ann Roy",
-    "institution_short": "University of Western Australia (UWA)",
-    "papers": 1,
-    "score": 0.25
-   },
-   {
-    "slug": "wen-kokke",
-    "name": "Wen Kokke",
-    "institution_short": "University of Strathclyde",
-    "papers": 2,
-    "score": 0.202
-   },
-   {
-    "slug": "alistair-sirman",
-    "name": "Alistair Sirman",
-    "institution_short": "University of Southampton",
-    "papers": 1,
-    "score": 0.143
-   },
-   {
-    "slug": "josh-smart",
-    "name": "Josh Smart",
-    "institution_short": "University of Southampton",
-    "papers": 1,
-    "score": 0.143
-   }
-  ],
-  "institutions": [
-   "University of Western Australia",
-   "University of Genoa",
-   "Karlsruher Institut für Technologie",
-   "Hebrew University of Jerusalem",
-   "University of Southampton",
-   "University of Genova",
-   "University of Strathclyde"
-  ],
-  "papers": 7,
-  "citations": 309,
-  "venues": {
-   "neurips": 2,
-   "icfp": 1,
-   "ijcai": 1,
-   "cav": 3
-  },
-  "fields": {
-   "ml": 2,
-   "cv": 0,
-   "pl": 1,
-   "se": 0,
-   "lv": 3,
-   "ai": 1,
-   "sec": 0,
-   "ro": 0,
-   "nlp": 0,
-   "da": 0,
-   "dm": 0,
-   "emb": 0
-  },
-  "areas": {
-   "complete": 1,
-   "bounds": 0,
-   "probabilistic": 0,
-   "training": 2,
-   "repair": 0,
-   "explanations": 1,
-   "control": 2,
-   "relational": 0,
-   "architectures": 0,
-   "quantized": 0,
-   "other": 1,
-   "inputs": 0,
-   "outputs": 0
-  },
-  "years": {
-   "2017": 0,
-   "2018": 0,
-   "2019": 0,
-   "2020": 0,
-   "2021": 0,
-   "2022": 1,
-   "2023": 0,
-   "2024": 2,
-   "2025": 0,
-   "2026": 4,
-   "2027": 0
-  },
-  "score_fields": {
-   "ml": 0.583,
-   "cv": 0.0,
-   "pl": 0.714,
-   "se": 0.0,
-   "lv": 1.807,
-   "ai": 1.0,
-   "sec": 0.0,
-   "ro": 0.0,
-   "nlp": 0.0,
-   "da": 0.0,
-   "dm": 0.0,
-   "emb": 0.0
-  },
-  "score": 1.255,
-  "logo": "img/groups/vehicle.png",
-  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Vehicle: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-lv seg\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2022, LV: 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-ml pat-hash seg\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2024, ML: 1 papers</title></rect><rect class=\"pat\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><rect class=\"ar-lv seg\" x=\"425.4\" y=\"205.0\" width=\"30.0\" height=\"85.5\"><title>2024, LV: 1 papers</title></rect><text class=\"value\" x=\"440.4\" y=\"200.0\" text-anchor=\"middle\">2</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ml pat-hash seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, ML: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><rect class=\"ar-ai pat-stripe seg\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"85.5\"><title>2026, AI: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><rect class=\"ar-lv seg\" x=\"533.7\" y=\"119.5\" width=\"30.0\" height=\"85.5\"><title>2026, LV: 1 papers</title></rect><rect class=\"ar-pl seg\" x=\"533.7\" y=\"34.0\" width=\"30.0\" height=\"85.5\"><title>2026, PL: 1 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"29.0\" text-anchor=\"middle\">4</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
-  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Vehicle: NNV papers per primary area\"><a class=\"pie-item pie-training\" href=\"../../areas/training/\" aria-label=\"Certified training: 2 papers (29%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 429.2,224.9 Z\"><title>Certified training: 2 papers (29%)</title></path><polyline class=\"leader\" points=\"409.1,128.9 452.0,118.9 462.0,118.9\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"111.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"122.9\">Certified training <tspan class=\"value\">2 (29%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 2 papers (29%)\"><path class=\"slice\" d=\"M320,200 L429.2,224.9 A112,112 0 0 1 271.4,300.9 Z\"><title>NN control systems: 2 papers (29%)</title></path><polyline class=\"leader\" points=\"369.5,302.7 452.0,317.1 462.0,317.1\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"309.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"321.1\">NN control systems <tspan class=\"value\">2 (29%)</tspan></tspan></text></a><a class=\"pie-item pie-complete\" href=\"../../areas/complete/\" aria-label=\"Complete verification: 1 papers (14%)\"><path class=\"slice\" d=\"M320,200 L271.4,300.9 A112,112 0 0 1 210.8,224.9 Z\"><title>Complete verification: 1 papers (14%)</title></path><polyline class=\"leader\" points=\"230.9,271.1 188.0,281.1 178.0,281.1\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"273.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"285.1\">Complete verification <tspan class=\"value\">1 (14%)</tspan></tspan></text></a><a class=\"pie-item pie-explanations\" href=\"../../areas/explanations/\" aria-label=\"Formal explanations: 1 papers (14%)\"><path class=\"slice\" d=\"M320,200 L210.8,224.9 A112,112 0 0 1 232.4,130.2 Z\"><title>Formal explanations: 1 papers (14%)</title></path><polyline class=\"leader\" points=\"208.9,174.6 188.0,171.1 178.0,171.1\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"163.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"175.1\">Formal explanations <tspan class=\"value\">1 (14%)</tspan></tspan></text></a><a class=\"pie-item pie-other\" href=\"../../areas/other/\" aria-label=\"Other: 1 papers (14%)\"><path class=\"slice\" d=\"M320,200 L232.4,130.2 A112,112 0 0 1 320.0,88.0 Z\"><title>Other: 1 papers (14%)</title></path><polyline class=\"leader\" points=\"270.5,97.3 188.0,82.9 178.0,82.9\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"75.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"86.9\">Other <tspan class=\"value\">1 (14%)</tspan></tspan></text></a></svg>",
-  "paper_list": [
-   {
-    "id": "refaeli2026do",
-    "key": "openreview/hOaJ6pyv0j",
-    "date": "2026-12",
-    "venue": "neurips",
-    "venue_name": "NeurIPS",
-    "year": 2026,
-    "field": "ml",
-    "title": "Do Feature Interactions Break Explainability? Provable Explanations for Any-Order Neural Additive Models",
-    "url": "https://openreview.net/forum?id=hOaJ6pyv0j",
-    "citations": 0,
-    "arxiv": "2611.11224",
-    "source": "neurips.cc",
-    "unofficial": false,
-    "issue": "",
-    "area": "explanations",
-    "area_name": "Formal explanations",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Idan Refaeli",
-      "slug": "idan-refaeli"
-     },
-     {
-      "name": "Yizhak Yisrael Elboher",
-      "slug": "yizhak-yisrael-elboher"
-     },
-     {
-      "name": "Guy Katz",
-      "slug": "guy-katz"
-     },
-     {
-      "name": "Shahaf Bassan",
-      "slug": "shahaf-bassan"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "daggitt2026compositional",
-    "key": "journals/pacmpl/DaggittKSBTSP26",
-    "date": "2026-09",
-    "venue": "icfp",
-    "venue_name": "ICFP",
-    "year": 2026,
-    "field": "pl",
-    "title": "Compositional Neural-Cyber-Physical System Verification in the Interactive Theorem Prover of Your Choice",
-    "url": "https://doi.org/10.1145/3828680",
-    "citations": 2,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "ICFP",
-    "area": "control",
-    "area_name": "NN control systems",
-    "tags": [
-     {
-      "key": "other",
-      "name": "Other"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Matthew L. Daggitt",
-      "slug": "matthew-l-daggitt"
-     },
-     {
-      "name": "Ekaterina Komendantskaya",
-      "slug": "ekaterina-komendantskaya"
-     },
-     {
-      "name": "Alistair Sirman",
-      "slug": "alistair-sirman"
-     },
-     {
-      "name": "Alessandro Bruni",
-      "slug": ""
-     },
-     {
-      "name": "Samuel Teuber",
-      "slug": "samuel-teuber"
-     },
-     {
-      "name": "Josh Smart",
-      "slug": "josh-smart"
-     },
-     {
-      "name": "Grant O. Passmore",
-      "slug": ""
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "gimelli2026leveraging",
-    "key": "conf/ijcai/GimelliOT26",
-    "date": "2026-08",
-    "venue": "ijcai",
-    "venue_name": "IJCAI",
-    "year": 2026,
-    "field": "ai",
-    "title": "Leveraging Over-Parameterization to Improve the Verifiability of Neural Networks",
-    "url": "https://doi.org/10.24963/ijcai.2026/66",
-    "citations": 0,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "training",
-    "area_name": "Certified training",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Andrea Gimelli",
-      "slug": "andrea-gimelli"
-     },
-     {
-      "name": "Luca Oneto",
-      "slug": "luca-oneto"
-     },
-     {
-      "name": "Armando Tacchella",
-      "slug": "armando-tacchella"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "roy2026vnn",
-    "key": "conf/cav/RoyAGD26",
-    "date": "2026-07",
-    "venue": "cav",
-    "venue_name": "CAV",
-    "year": 2026,
-    "field": "lv",
-    "title": "VNN-LIB 2.0: Rigorous Foundations for Neural Network Verification",
-    "url": "https://doi.org/10.1007/978-3-032-32526-6_21",
-    "citations": 8,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "other",
-    "area_name": "Other",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Ann Roy",
-      "slug": "ann-roy"
-     },
-     {
-      "name": "Allen Antony",
-      "slug": "allen-antony"
-     },
-     {
-      "name": "Andrea Gimelli",
-      "slug": "andrea-gimelli"
-     },
-     {
-      "name": "Matthew L. Daggitt",
-      "slug": "matthew-l-daggitt"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "teuber2024provably",
-    "key": "conf/nips/TeuberMP24",
-    "date": "2024-12",
-    "venue": "neurips",
-    "venue_name": "NeurIPS",
-    "year": 2024,
-    "field": "ml",
-    "title": "Provably Safe Neural Network Controllers via Differential Dynamic Logic",
-    "url": "https://dblp.org/rec/conf/nips/TeuberMP24",
-    "citations": 32,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "control",
-    "area_name": "NN control systems",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Samuel Teuber",
-      "slug": "samuel-teuber"
-     },
-     {
-      "name": "Stefan Mitsch",
-      "slug": ""
-     },
-     {
-      "name": "André Platzer",
-      "slug": "andre-platzer"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "wu2024marabou",
-    "key": "conf/cav/WuIZTDKRAJBHLWZKKB24",
-    "date": "2024-07",
-    "venue": "cav",
-    "venue_name": "CAV",
-    "year": 2024,
-    "field": "lv",
-    "title": "Marabou 2.0: A Versatile Formal Analyzer of Neural Networks",
-    "url": "https://doi.org/10.1007/978-3-031-65630-9_13",
-    "citations": 183,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "complete",
-    "area_name": "Complete verification",
-    "tags": [
-     {
-      "key": "other",
-      "name": "Other"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Haoze Wu",
-      "slug": "haoze-wu"
-     },
-     {
-      "name": "Omri Isac",
-      "slug": "omri-isac"
-     },
-     {
-      "name": "Aleksandar Zeljic",
-      "slug": "aleksandar-zeljic"
-     },
-     {
-      "name": "Teruhiro Tagomori",
-      "slug": ""
-     },
-     {
-      "name": "Matthew L. Daggitt",
-      "slug": "matthew-l-daggitt"
-     },
-     {
-      "name": "Wen Kokke",
-      "slug": "wen-kokke"
-     },
-     {
-      "name": "Idan Refaeli",
-      "slug": "idan-refaeli"
-     },
-     {
-      "name": "Guy Amir",
-      "slug": "guy-amir"
-     },
-     {
-      "name": "Kyle Julian",
-      "slug": "kyle-julian"
-     },
-     {
-      "name": "Shahaf Bassan",
-      "slug": "shahaf-bassan"
-     },
-     {
-      "name": "Pei Huang",
-      "slug": "pei-huang"
-     },
-     {
-      "name": "Ori Lahav",
-      "slug": ""
-     },
-     {
-      "name": "Min Wu",
-      "slug": "min-wu"
-     },
-     {
-      "name": "Min Zhang",
-      "slug": "min-zhang"
-     },
-     {
-      "name": "Ekaterina Komendantskaya",
-      "slug": "ekaterina-komendantskaya"
-     },
-     {
-      "name": "Guy Katz",
-      "slug": "guy-katz"
-     },
-     {
-      "name": "Clark Barrett",
-      "slug": "clark-barrett"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "casadio2022neural",
-    "key": "conf/cav/CasadioKDKKAR22",
-    "date": "2022-07",
-    "venue": "cav",
-    "venue_name": "CAV",
-    "year": 2022,
-    "field": "lv",
-    "title": "Neural Network Robustness as a Verification Property: A Principled Case Study",
-    "url": "https://doi.org/10.1007/978-3-031-13185-1_11",
-    "citations": 84,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "training",
-    "area_name": "Certified training",
-    "tags": [
-     {
-      "key": "other",
-      "name": "Other"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Marco Casadio",
-      "slug": ""
-     },
-     {
-      "name": "Ekaterina Komendantskaya",
-      "slug": "ekaterina-komendantskaya"
-     },
-     {
-      "name": "Matthew L. Daggitt",
-      "slug": "matthew-l-daggitt"
-     },
-     {
-      "name": "Wen Kokke",
-      "slug": "wen-kokke"
-     },
-     {
-      "name": "Guy Katz",
-      "slug": "guy-katz"
-     },
-     {
-      "name": "Guy Amir",
-      "slug": "guy-amir"
-     },
-     {
-      "name": "Idan Refaeli",
-      "slug": "idan-refaeli"
-     }
-    ],
-    "pres": ""
-   }
-  ],
-  "award_rank": 117,
-  "award_place": 0,
-  "award_tied": false,
-  "award_of": 23,
-  "color": "vehicle",
-  "hue": 4,
-  "shape": "square",
-  "filled": true,
-  "legend_order": 11
- },
- {
   "recent_score": 1.081,
   "recent_papers": 4,
   "five_score": 1.091,
@@ -3137,7 +2583,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 28,
+  "award_rank": 27,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -3753,6 +3199,521 @@
   "shape": "square",
   "filled": true,
   "legend_order": 13
+ },
+ {
+  "recent_score": 1.174,
+  "recent_papers": 3,
+  "five_score": 1.229,
+  "five_papers": 6,
+  "recent_score_fields": {
+   "ml": 0.0,
+   "cv": 0.0,
+   "pl": 0.714,
+   "se": 0.0,
+   "lv": 1.0,
+   "ai": 1.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.0,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "oral": 0,
+  "spotlight": 0,
+  "highlight": 0,
+  "awards": 0,
+  "country": "GB",
+  "country_name": "United Kingdom",
+  "institution": "University of Western Australia",
+  "institution_country": "AU",
+  "label": "Vehicle",
+  "slug": "vehicle",
+  "name": "Vehicle",
+  "tools": [
+   "Vehicle"
+  ],
+  "url": "https://github.com/vehicle-lang/vehicle",
+  "description": "Specification language for neural networks.",
+  "topic": "Correctness of neural-symbolic programs that combine classical software with machine learning, through Vehicle, a tool for their end-to-end verification.",
+  "topic_source": "https://research-repository.uwa.edu.au/en/persons/matthew-daggitt",
+  "members": [
+   {
+    "slug": "matthew-l-daggitt",
+    "name": "Matthew L. Daggitt",
+    "institution_short": "UWA",
+    "papers": 4,
+    "score": 0.595
+   },
+   {
+    "slug": "andrea-gimelli",
+    "name": "Andrea Gimelli",
+    "institution_short": "University of Genoa (UniGe)",
+    "papers": 2,
+    "score": 0.583
+   },
+   {
+    "slug": "samuel-teuber",
+    "name": "Samuel Teuber",
+    "institution_short": "Karlsruher Institut für Technologie",
+    "papers": 2,
+    "score": 0.476
+   },
+   {
+    "slug": "ekaterina-komendantskaya",
+    "name": "Ekaterina Komendantskaya",
+    "institution_short": "University of Southampton",
+    "papers": 3,
+    "score": 0.345
+   },
+   {
+    "slug": "armando-tacchella",
+    "name": "Armando Tacchella",
+    "institution_short": "University of Genova",
+    "papers": 1,
+    "score": 0.333
+   },
+   {
+    "slug": "luca-oneto",
+    "name": "Luca Oneto",
+    "institution_short": "University of Genoa (UniGe)",
+    "papers": 1,
+    "score": 0.333
+   },
+   {
+    "slug": "allen-antony",
+    "name": "Allen Antony",
+    "institution_short": "University of Western Australia (UWA)",
+    "papers": 1,
+    "score": 0.25
+   },
+   {
+    "slug": "ann-roy",
+    "name": "Ann Roy",
+    "institution_short": "University of Western Australia (UWA)",
+    "papers": 1,
+    "score": 0.25
+   },
+   {
+    "slug": "wen-kokke",
+    "name": "Wen Kokke",
+    "institution_short": "University of Strathclyde",
+    "papers": 2,
+    "score": 0.202
+   },
+   {
+    "slug": "alistair-sirman",
+    "name": "Alistair Sirman",
+    "institution_short": "University of Southampton",
+    "papers": 1,
+    "score": 0.143
+   },
+   {
+    "slug": "josh-smart",
+    "name": "Josh Smart",
+    "institution_short": "University of Southampton",
+    "papers": 1,
+    "score": 0.143
+   }
+  ],
+  "institutions": [
+   "University of Western Australia",
+   "University of Genoa",
+   "Karlsruher Institut für Technologie",
+   "University of Southampton",
+   "University of Genova",
+   "University of Strathclyde"
+  ],
+  "papers": 6,
+  "citations": 309,
+  "venues": {
+   "icfp": 1,
+   "ijcai": 1,
+   "cav": 3,
+   "neurips": 1
+  },
+  "fields": {
+   "ml": 1,
+   "cv": 0,
+   "pl": 1,
+   "se": 0,
+   "lv": 3,
+   "ai": 1,
+   "sec": 0,
+   "ro": 0,
+   "nlp": 0,
+   "da": 0,
+   "dm": 0,
+   "emb": 0
+  },
+  "areas": {
+   "complete": 1,
+   "bounds": 0,
+   "probabilistic": 0,
+   "training": 2,
+   "repair": 0,
+   "explanations": 0,
+   "control": 2,
+   "relational": 0,
+   "architectures": 0,
+   "quantized": 0,
+   "other": 1,
+   "inputs": 0,
+   "outputs": 0
+  },
+  "years": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 1,
+   "2023": 0,
+   "2024": 2,
+   "2025": 0,
+   "2026": 3,
+   "2027": 0
+  },
+  "score_fields": {
+   "ml": 0.333,
+   "cv": 0.0,
+   "pl": 0.714,
+   "se": 0.0,
+   "lv": 1.605,
+   "ai": 1.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.0,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "score": 1.229,
+  "logo": "img/groups/vehicle.png",
+  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Vehicle: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-lv seg\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2022, LV: 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-ml pat-hash seg\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2024, ML: 1 papers</title></rect><rect class=\"pat\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><rect class=\"ar-lv seg\" x=\"425.4\" y=\"205.0\" width=\"30.0\" height=\"85.5\"><title>2024, LV: 1 papers</title></rect><text class=\"value\" x=\"440.4\" y=\"200.0\" text-anchor=\"middle\">2</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ai pat-stripe seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, AI: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><rect class=\"ar-lv seg\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"85.5\"><title>2026, LV: 1 papers</title></rect><rect class=\"ar-pl seg\" x=\"533.7\" y=\"119.5\" width=\"30.0\" height=\"85.5\"><title>2026, PL: 1 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"114.5\" text-anchor=\"middle\">3</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
+  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Vehicle: NNV papers per primary area\"><a class=\"pie-item pie-training\" href=\"../../areas/training/\" aria-label=\"Certified training: 2 papers (33%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 417.0,256.0 Z\"><title>Certified training: 2 papers (33%)</title></path><polyline class=\"leader\" points=\"418.7,143.0 452.0,135.0 462.0,135.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"127.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"139.0\">Certified training <tspan class=\"value\">2 (33%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 2 papers (33%)\"><path class=\"slice\" d=\"M320,200 L417.0,256.0 A112,112 0 0 1 223.0,256.0 Z\"><title>NN control systems: 2 papers (33%)</title></path><polyline class=\"leader\" points=\"320.0,314.0 452.0,330.0 462.0,330.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"322.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"334.0\">NN control systems <tspan class=\"value\">2 (33%)</tspan></tspan></text></a><a class=\"pie-item pie-complete\" href=\"../../areas/complete/\" aria-label=\"Complete verification: 1 papers (17%)\"><path class=\"slice\" d=\"M320,200 L223.0,256.0 A112,112 0 0 1 223.0,144.0 Z\"><title>Complete verification: 1 papers (17%)</title></path><polyline class=\"leader\" points=\"206.0,200.0 188.0,200.0 178.0,200.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"192.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"204.0\">Complete verification <tspan class=\"value\">1 (17%)</tspan></tspan></text></a><a class=\"pie-item pie-other\" href=\"../../areas/other/\" aria-label=\"Other: 1 papers (17%)\"><path class=\"slice\" d=\"M320,200 L223.0,144.0 A112,112 0 0 1 320.0,88.0 Z\"><title>Other: 1 papers (17%)</title></path><polyline class=\"leader\" points=\"263.0,101.3 188.0,87.4 178.0,87.4\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"79.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"91.4\">Other <tspan class=\"value\">1 (17%)</tspan></tspan></text></a></svg>",
+  "paper_list": [
+   {
+    "id": "daggitt2026compositional",
+    "key": "journals/pacmpl/DaggittKSBTSP26",
+    "date": "2026-09",
+    "venue": "icfp",
+    "venue_name": "ICFP",
+    "year": 2026,
+    "field": "pl",
+    "title": "Compositional Neural-Cyber-Physical System Verification in the Interactive Theorem Prover of Your Choice",
+    "url": "https://doi.org/10.1145/3828680",
+    "citations": 2,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "ICFP",
+    "area": "control",
+    "area_name": "NN control systems",
+    "tags": [
+     {
+      "key": "other",
+      "name": "Other"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Matthew L. Daggitt",
+      "slug": "matthew-l-daggitt"
+     },
+     {
+      "name": "Ekaterina Komendantskaya",
+      "slug": "ekaterina-komendantskaya"
+     },
+     {
+      "name": "Alistair Sirman",
+      "slug": "alistair-sirman"
+     },
+     {
+      "name": "Alessandro Bruni",
+      "slug": ""
+     },
+     {
+      "name": "Samuel Teuber",
+      "slug": "samuel-teuber"
+     },
+     {
+      "name": "Josh Smart",
+      "slug": "josh-smart"
+     },
+     {
+      "name": "Grant O. Passmore",
+      "slug": ""
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "gimelli2026leveraging",
+    "key": "conf/ijcai/GimelliOT26",
+    "date": "2026-08",
+    "venue": "ijcai",
+    "venue_name": "IJCAI",
+    "year": 2026,
+    "field": "ai",
+    "title": "Leveraging Over-Parameterization to Improve the Verifiability of Neural Networks",
+    "url": "https://doi.org/10.24963/ijcai.2026/66",
+    "citations": 0,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "training",
+    "area_name": "Certified training",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Andrea Gimelli",
+      "slug": "andrea-gimelli"
+     },
+     {
+      "name": "Luca Oneto",
+      "slug": "luca-oneto"
+     },
+     {
+      "name": "Armando Tacchella",
+      "slug": "armando-tacchella"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "roy2026vnn",
+    "key": "conf/cav/RoyAGD26",
+    "date": "2026-07",
+    "venue": "cav",
+    "venue_name": "CAV",
+    "year": 2026,
+    "field": "lv",
+    "title": "VNN-LIB 2.0: Rigorous Foundations for Neural Network Verification",
+    "url": "https://doi.org/10.1007/978-3-032-32526-6_21",
+    "citations": 8,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "other",
+    "area_name": "Other",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Ann Roy",
+      "slug": "ann-roy"
+     },
+     {
+      "name": "Allen Antony",
+      "slug": "allen-antony"
+     },
+     {
+      "name": "Andrea Gimelli",
+      "slug": "andrea-gimelli"
+     },
+     {
+      "name": "Matthew L. Daggitt",
+      "slug": "matthew-l-daggitt"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "teuber2024provably",
+    "key": "conf/nips/TeuberMP24",
+    "date": "2024-12",
+    "venue": "neurips",
+    "venue_name": "NeurIPS",
+    "year": 2024,
+    "field": "ml",
+    "title": "Provably Safe Neural Network Controllers via Differential Dynamic Logic",
+    "url": "https://dblp.org/rec/conf/nips/TeuberMP24",
+    "citations": 32,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "control",
+    "area_name": "NN control systems",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Samuel Teuber",
+      "slug": "samuel-teuber"
+     },
+     {
+      "name": "Stefan Mitsch",
+      "slug": ""
+     },
+     {
+      "name": "André Platzer",
+      "slug": "andre-platzer"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "wu2024marabou",
+    "key": "conf/cav/WuIZTDKRAJBHLWZKKB24",
+    "date": "2024-07",
+    "venue": "cav",
+    "venue_name": "CAV",
+    "year": 2024,
+    "field": "lv",
+    "title": "Marabou 2.0: A Versatile Formal Analyzer of Neural Networks",
+    "url": "https://doi.org/10.1007/978-3-031-65630-9_13",
+    "citations": 183,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "complete",
+    "area_name": "Complete verification",
+    "tags": [
+     {
+      "key": "other",
+      "name": "Other"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Haoze Wu",
+      "slug": "haoze-wu"
+     },
+     {
+      "name": "Omri Isac",
+      "slug": "omri-isac"
+     },
+     {
+      "name": "Aleksandar Zeljic",
+      "slug": "aleksandar-zeljic"
+     },
+     {
+      "name": "Teruhiro Tagomori",
+      "slug": ""
+     },
+     {
+      "name": "Matthew L. Daggitt",
+      "slug": "matthew-l-daggitt"
+     },
+     {
+      "name": "Wen Kokke",
+      "slug": "wen-kokke"
+     },
+     {
+      "name": "Idan Refaeli",
+      "slug": "idan-refaeli"
+     },
+     {
+      "name": "Guy Amir",
+      "slug": "guy-amir"
+     },
+     {
+      "name": "Kyle Julian",
+      "slug": "kyle-julian"
+     },
+     {
+      "name": "Shahaf Bassan",
+      "slug": "shahaf-bassan"
+     },
+     {
+      "name": "Pei Huang",
+      "slug": "pei-huang"
+     },
+     {
+      "name": "Ori Lahav",
+      "slug": ""
+     },
+     {
+      "name": "Min Wu",
+      "slug": "min-wu"
+     },
+     {
+      "name": "Min Zhang",
+      "slug": "min-zhang"
+     },
+     {
+      "name": "Ekaterina Komendantskaya",
+      "slug": "ekaterina-komendantskaya"
+     },
+     {
+      "name": "Guy Katz",
+      "slug": "guy-katz"
+     },
+     {
+      "name": "Clark Barrett",
+      "slug": "clark-barrett"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "casadio2022neural",
+    "key": "conf/cav/CasadioKDKKAR22",
+    "date": "2022-07",
+    "venue": "cav",
+    "venue_name": "CAV",
+    "year": 2022,
+    "field": "lv",
+    "title": "Neural Network Robustness as a Verification Property: A Principled Case Study",
+    "url": "https://doi.org/10.1007/978-3-031-13185-1_11",
+    "citations": 84,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "training",
+    "area_name": "Certified training",
+    "tags": [
+     {
+      "key": "other",
+      "name": "Other"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Marco Casadio",
+      "slug": ""
+     },
+     {
+      "name": "Ekaterina Komendantskaya",
+      "slug": "ekaterina-komendantskaya"
+     },
+     {
+      "name": "Matthew L. Daggitt",
+      "slug": "matthew-l-daggitt"
+     },
+     {
+      "name": "Wen Kokke",
+      "slug": "wen-kokke"
+     },
+     {
+      "name": "Guy Katz",
+      "slug": "guy-katz"
+     },
+     {
+      "name": "Guy Amir",
+      "slug": "guy-amir"
+     },
+     {
+      "name": "Idan Refaeli",
+      "slug": "idan-refaeli"
+     }
+    ],
+    "pres": ""
+   }
+  ],
+  "award_rank": 118,
+  "award_place": 0,
+  "award_tied": false,
+  "award_of": 23,
+  "color": "vehicle",
+  "hue": 4,
+  "shape": "square",
+  "filled": true,
+  "legend_order": 12
  },
  {
   "recent_score": 1.15,
@@ -5113,10 +5074,10 @@
   "award_tied": true,
   "award_of": 23,
   "color": "singh-uiuc",
-  "hue": 5,
+  "hue": 6,
   "shape": "circle",
   "filled": true,
-  "legend_order": 4
+  "legend_order": 5
  },
  {
   "recent_score": 1.118,
@@ -5419,7 +5380,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 31,
+  "award_rank": 30,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -6863,7 +6824,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 118,
+  "award_rank": 119,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -10135,7 +10096,7 @@
  {
   "recent_score": 1.113,
   "recent_papers": 2,
-  "five_score": 1.554,
+  "five_score": 1.544,
   "five_papers": 20,
   "recent_score_fields": {
    "ml": 1.0,
@@ -10202,13 +10163,6 @@
     "institution_short": "University of Connecticut",
     "papers": 4,
     "score": 0.926
-   },
-   {
-    "slug": "hongbin-liu",
-    "name": "Hongbin Liu",
-    "institution_short": "Citadel Securities",
-    "papers": 3,
-    "score": 0.783
    },
    {
     "slug": "wei-zou",
@@ -10349,7 +10303,6 @@
    "Illinois Institute of Technology",
    "University of Southern California",
    "University of Connecticut",
-   "Citadel Securities",
    "Nanchang University",
    "Jilin University",
    "Milwaukee School of Engineering",
@@ -10413,8 +10366,8 @@
    "2027": 0
   },
   "score_fields": {
-   "ml": 4.933,
-   "cv": 6.117,
+   "ml": 4.733,
+   "cv": 5.533,
    "pl": 0.0,
    "se": 0.0,
    "lv": 0.0,
@@ -10426,7 +10379,7 @@
    "dm": 0.5,
    "emb": 0.0
   },
-  "score": 1.704,
+  "score": 1.687,
   "logo": "",
   "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Jia group: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"307.6\" x2=\"630\" y2=\"307.6\"/><text x=\"28\" y=\"311.6\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"239.2\" x2=\"630\" y2=\"239.2\"/><text x=\"28\" y=\"243.2\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"34\" y1=\"170.8\" x2=\"630\" y2=\"170.8\"/><text x=\"28\" y=\"174.8\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"34\" y1=\"102.4\" x2=\"630\" y2=\"102.4\"/><text x=\"28\" y=\"106.4\" text-anchor=\"end\">8</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">10</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><rect class=\"ar-ml pat-hash seg\" x=\"208.6\" y=\"341.8\" width=\"30.0\" height=\"34.2\"><title>2020, ML: 1 papers</title></rect><rect class=\"pat\" x=\"208.6\" y=\"341.8\" width=\"30.0\" height=\"34.2\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"223.6\" y=\"336.8\" text-anchor=\"middle\">1</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><rect class=\"ar-ai pat-stripe seg\" x=\"262.8\" y=\"307.6\" width=\"30.0\" height=\"68.4\"><title>2021, AI: 2 papers</title></rect><rect class=\"pat\" x=\"262.8\" y=\"307.6\" width=\"30.0\" height=\"68.4\" fill=\"url(#pat-stripe)\"/><rect class=\"ar-cv seg\" x=\"262.8\" y=\"273.4\" width=\"30.0\" height=\"34.2\"><title>2021, CV: 1 papers</title></rect><rect class=\"ar-other seg\" x=\"262.8\" y=\"239.2\" width=\"30.0\" height=\"34.2\"><title>2021, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"277.8\" y=\"234.2\" text-anchor=\"middle\">4</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-ml pat-hash seg\" x=\"317.0\" y=\"307.6\" width=\"30.0\" height=\"68.4\"><title>2022, ML: 2 papers</title></rect><rect class=\"pat\" x=\"317.0\" y=\"307.6\" width=\"30.0\" height=\"68.4\" fill=\"url(#pat-hash)\"/><rect class=\"ar-cv seg\" x=\"317.0\" y=\"273.4\" width=\"30.0\" height=\"34.2\"><title>2022, CV: 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"268.4\" text-anchor=\"middle\">3</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><rect class=\"ar-cv seg\" x=\"371.2\" y=\"341.8\" width=\"30.0\" height=\"34.2\"><title>2023, CV: 1 papers</title></rect><rect class=\"ar-sec seg\" x=\"371.2\" y=\"307.6\" width=\"30.0\" height=\"34.2\"><title>2023, Sec: 1 papers</title></rect><text class=\"value\" x=\"386.2\" y=\"302.6\" text-anchor=\"middle\">2</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-ml pat-hash seg\" x=\"425.4\" y=\"307.6\" width=\"30.0\" height=\"68.4\"><title>2024, ML: 2 papers</title></rect><rect class=\"pat\" x=\"425.4\" y=\"307.6\" width=\"30.0\" height=\"68.4\" fill=\"url(#pat-hash)\"/><rect class=\"ar-cv seg\" x=\"425.4\" y=\"205.0\" width=\"30.0\" height=\"102.6\"><title>2024, CV: 3 papers</title></rect><rect class=\"ar-sec seg\" x=\"425.4\" y=\"68.2\" width=\"30.0\" height=\"136.8\"><title>2024, Sec: 4 papers</title></rect><text class=\"value\" x=\"440.4\" y=\"63.2\" text-anchor=\"middle\">9</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><rect class=\"ar-ml pat-hash seg\" x=\"479.5\" y=\"341.8\" width=\"30.0\" height=\"34.2\"><title>2025, ML: 1 papers</title></rect><rect class=\"pat\" x=\"479.5\" y=\"341.8\" width=\"30.0\" height=\"34.2\" fill=\"url(#pat-hash)\"/><rect class=\"ar-cv seg\" x=\"479.5\" y=\"273.4\" width=\"30.0\" height=\"68.4\"><title>2025, CV: 2 papers</title></rect><rect class=\"ar-sec seg\" x=\"479.5\" y=\"239.2\" width=\"30.0\" height=\"34.2\"><title>2025, Sec: 1 papers</title></rect><text class=\"value\" x=\"494.5\" y=\"234.2\" text-anchor=\"middle\">4</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ml pat-hash seg\" x=\"533.7\" y=\"341.8\" width=\"30.0\" height=\"34.2\"><title>2026, ML: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"341.8\" width=\"30.0\" height=\"34.2\" fill=\"url(#pat-hash)\"/><rect class=\"ar-sec seg\" x=\"533.7\" y=\"307.6\" width=\"30.0\" height=\"34.2\"><title>2026, Sec: 1 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"302.6\" text-anchor=\"middle\">2</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
   "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Jia group: NNV papers per primary area\"><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 11 papers (44%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 361.2,304.1 Z\"><title>Probabilistic certification: 11 papers (44%)</title></path><polyline class=\"leader\" points=\"432.0,178.6 452.0,175.6 462.0,175.6\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"162.1\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"173.6\">Probabilistic certification</tspan><tspan x=\"466.0\" y=\"185.6\"><tspan class=\"value\">11 (44%)</tspan></tspan></text></a><a class=\"pie-item pie-other\" href=\"../../areas/other/\" aria-label=\"Other: 9 papers (36%)\"><path class=\"slice\" d=\"M320,200 L361.2,304.1 A112,112 0 0 1 213.5,165.4 Z\"><title>Other: 9 papers (36%)</title></path><polyline class=\"leader\" points=\"242.0,283.1 188.0,294.8 178.0,294.8\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"287.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"298.8\">Other <tspan class=\"value\">9 (36%)</tspan></tspan></text></a><a class=\"pie-item pie-bounds\" href=\"../../areas/bounds/\" aria-label=\"Bound propagation &amp; abstract interpretation: 2 papers (8%)\"><path class=\"slice\" d=\"M320,200 L213.5,165.4 A112,112 0 0 1 243.3,118.4 Z\"><title>Bound propagation &amp; abstract interpretation: 2 papers (8%)</title></path><polyline class=\"leader\" points=\"223.7,138.9 188.0,130.3 178.0,130.3\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"116.8\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"128.3\">Bound propagation &amp; abstract</tspan><tspan x=\"174.0\" y=\"140.3\">interpretation <tspan class=\"value\">2 (8%)</tspan></tspan></text></a><a class=\"pie-item pie-architectures\" href=\"../../areas/architectures/\" aria-label=\"Beyond feed-forward nets: 2 papers (8%)\"><path class=\"slice\" d=\"M320,200 L243.3,118.4 A112,112 0 0 1 292.1,91.5 Z\"><title>Beyond feed-forward nets: 2 papers (8%)</title></path><polyline class=\"leader\" points=\"265.1,100.1 188.0,86.1 178.0,86.1\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"78.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"90.1\">Beyond feed-forward nets <tspan class=\"value\">2 (8%)</tspan></tspan></text></a><a class=\"pie-item pie-inputs\" href=\"../../areas/inputs/\" aria-label=\"Beyond ℓp input properties: 1 papers (4%)\"><path class=\"slice\" d=\"M320,200 L292.1,91.5 A112,112 0 0 1 320.0,88.0 Z\"><title>Beyond ℓp input properties: 1 papers (4%)</title></path><polyline class=\"leader\" points=\"305.7,86.9 188.0,71.0 178.0,71.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"63.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"75.0\">Beyond ℓp input properties <tspan class=\"value\">1 (4%)</tspan></tspan></text></a></svg>",
@@ -13266,12 +13219,12 @@
   "country_name": "Italy",
   "institution": "University of Verona",
   "institution_country": "IT",
-  "label": "Alessandro Farinelli group",
+  "label": "ISLa",
   "slug": "alessandro-farinelli",
-  "name": "Alessandro Farinelli group",
+  "name": "ISLa",
   "tools": [],
-  "url": "",
-  "description": "",
+  "url": "https://isla-lab.github.io/",
+  "description": "Alessandro Farinelli's Intelligent Systems Lab (ISLa) at the University of Verona. Abbreviations: ISLa: Intelligent Systems Lab.",
   "topic": "AI methods for robotics and cyber-physical systems: multi-agent coordination, decentralized optimization, reinforcement learning, and data analysis for cyber-physical systems.",
   "topic_source": "https://profs.scienze.univr.it/~farinelli/",
   "members": [
@@ -13382,8 +13335,8 @@
   },
   "score": 1.141,
   "logo": "",
-  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Alessandro Farinelli group: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-other seg\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2022, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><rect class=\"ar-ai pat-stripe seg\" x=\"371.2\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2023, AI: 1 papers</title></rect><rect class=\"pat\" x=\"371.2\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"386.2\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><rect class=\"ar-lv seg\" x=\"479.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2025, LV: 1 papers</title></rect><text class=\"value\" x=\"494.5\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ai pat-stripe seg\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"171.0\"><title>2026, AI: 2 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"171.0\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"548.7\" y=\"200.0\" text-anchor=\"middle\">2</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
-  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Alessandro Farinelli group: NNV papers per primary area\"><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 2 papers (40%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 385.8,290.6 Z\"><title>NN control systems: 2 papers (40%)</title></path><polyline class=\"leader\" points=\"428.4,164.8 452.0,159.8 462.0,159.8\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"152.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"163.8\">NN control systems <tspan class=\"value\">2 (40%)</tspan></tspan></text></a><a class=\"pie-item pie-complete\" href=\"../../areas/complete/\" aria-label=\"Complete verification: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L385.8,290.6 A112,112 0 0 1 254.2,290.6 Z\"><title>Complete verification: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"320.0,314.0 452.0,330.0 462.0,330.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"322.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"334.0\">Complete verification <tspan class=\"value\">1 (20%)</tspan></tspan></text></a><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L254.2,290.6 A112,112 0 0 1 213.5,165.4 Z\"><title>Probabilistic certification: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"211.6,235.2 188.0,240.2 178.0,240.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"226.7\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"238.2\">Probabilistic certification</tspan><tspan x=\"174.0\" y=\"250.2\"><tspan class=\"value\">1 (20%)</tspan></tspan></text></a><a class=\"pie-item pie-other\" href=\"../../areas/other/\" aria-label=\"Other: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L213.5,165.4 A112,112 0 0 1 320.0,88.0 Z\"><title>Other: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"253.0,107.8 188.0,94.8 178.0,94.8\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"87.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"98.8\">Other <tspan class=\"value\">1 (20%)</tspan></tspan></text></a></svg>",
+  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"ISLa: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-other seg\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2022, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><rect class=\"ar-ai pat-stripe seg\" x=\"371.2\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2023, AI: 1 papers</title></rect><rect class=\"pat\" x=\"371.2\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"386.2\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><rect class=\"ar-lv seg\" x=\"479.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2025, LV: 1 papers</title></rect><text class=\"value\" x=\"494.5\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ai pat-stripe seg\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"171.0\"><title>2026, AI: 2 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"171.0\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"548.7\" y=\"200.0\" text-anchor=\"middle\">2</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
+  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"ISLa: NNV papers per primary area\"><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 2 papers (40%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 385.8,290.6 Z\"><title>NN control systems: 2 papers (40%)</title></path><polyline class=\"leader\" points=\"428.4,164.8 452.0,159.8 462.0,159.8\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"152.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"163.8\">NN control systems <tspan class=\"value\">2 (40%)</tspan></tspan></text></a><a class=\"pie-item pie-complete\" href=\"../../areas/complete/\" aria-label=\"Complete verification: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L385.8,290.6 A112,112 0 0 1 254.2,290.6 Z\"><title>Complete verification: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"320.0,314.0 452.0,330.0 462.0,330.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"322.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"334.0\">Complete verification <tspan class=\"value\">1 (20%)</tspan></tspan></text></a><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L254.2,290.6 A112,112 0 0 1 213.5,165.4 Z\"><title>Probabilistic certification: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"211.6,235.2 188.0,240.2 178.0,240.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"226.7\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"238.2\">Probabilistic certification</tspan><tspan x=\"174.0\" y=\"250.2\"><tspan class=\"value\">1 (20%)</tspan></tspan></text></a><a class=\"pie-item pie-other\" href=\"../../areas/other/\" aria-label=\"Other: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L213.5,165.4 A112,112 0 0 1 320.0,88.0 Z\"><title>Other: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"253.0,107.8 188.0,94.8 178.0,94.8\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"87.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"98.8\">Other <tspan class=\"value\">1 (20%)</tspan></tspan></text></a></svg>",
   "paper_list": [
    {
     "id": "marzari2026probabilisticb",
@@ -13607,7 +13560,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 25,
+  "award_rank": 60,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -13615,7 +13568,7 @@
   "hue": 1,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 38
+  "legend_order": 39
  },
  {
   "recent_score": 1.062,
@@ -14574,7 +14527,7 @@
   "hue": 7,
   "shape": "square",
   "filled": true,
-  "legend_order": 12
+  "legend_order": 11
  },
  {
   "recent_score": 1.059,
@@ -15912,7 +15865,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 84,
+  "award_rank": 83,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -17342,7 +17295,7 @@
    {
     "slug": "hoang-dung-tran",
     "name": "Hoang-Dung Tran",
-    "institution_short": "UNL",
+    "institution_short": "UF",
     "papers": 7,
     "score": 1.31
    },
@@ -17426,9 +17379,8 @@
   ],
   "institutions": [
    "Vanderbilt University",
-   "University of Nebraska-Lincoln",
-   "Toyota NA R&D",
    "University of Florida",
+   "Toyota NA R&D",
    "Augusta University"
   ],
   "papers": 10,
@@ -17988,7 +17940,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 88,
+  "award_rank": 87,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -18025,12 +17977,14 @@
   "country_name": "France",
   "institution": "University of Toulouse Jean Jaurès",
   "institution_country": "FR",
-  "label": "Mathieu Serrurier group",
+  "label": "DEEL",
   "slug": "mathieu-serrurier",
-  "name": "Mathieu Serrurier group",
-  "tools": [],
+  "name": "DEEL",
+  "tools": [
+   "DEEL-LIP"
+  ],
   "url": "",
-  "description": "",
+  "description": "Mathieu Serrurier and Franck Mamalet's work in DEEL (Dependable and Explainable Learning), the ANITI and IRT Saint Exupéry team in Toulouse: 1-Lipschitz networks. Abbreviations: DEEL: Dependable and Explainable Learning.",
   "topic": "1-Lipschitz neural networks, robust by design, extended to large self-supervised models while keeping guarantees of robustness, certifiability and explainability.",
   "topic_source": "https://aniti.univ-toulouse.fr/en/certifiable-auto-supervised-large-models/",
   "members": [
@@ -18159,8 +18113,8 @@
   },
   "score": 1.194,
   "logo": "",
-  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Mathieu Serrurier group: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><rect class=\"ar-cv seg\" x=\"262.8\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2021, CV: 1 papers</title></rect><text class=\"value\" x=\"277.8\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-ml pat-hash seg\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2022, ML: 1 papers</title></rect><rect class=\"pat\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"332.0\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><rect class=\"ar-ml pat-hash seg\" x=\"371.2\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2023, ML: 1 papers</title></rect><rect class=\"pat\" x=\"371.2\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"386.2\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><rect class=\"ar-ml pat-hash seg\" x=\"479.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2025, ML: 1 papers</title></rect><rect class=\"pat\" x=\"479.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"494.5\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-cv seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, CV: 1 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
-  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Mathieu Serrurier group: NNV papers per primary area\"><a class=\"pie-item pie-training\" href=\"../../areas/training/\" aria-label=\"Certified training: 4 papers (80%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 213.5,165.4 Z\"><title>Certified training: 4 papers (80%)</title></path><polyline class=\"leader\" points=\"387.0,292.2 452.0,305.2 462.0,305.2\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"297.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"309.2\">Certified training <tspan class=\"value\">4 (80%)</tspan></tspan></text></a><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L213.5,165.4 A112,112 0 0 1 320.0,88.0 Z\"><title>Probabilistic certification: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"253.0,107.8 188.0,94.8 178.0,94.8\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"81.3\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"92.8\">Probabilistic certification</tspan><tspan x=\"174.0\" y=\"104.8\"><tspan class=\"value\">1 (20%)</tspan></tspan></text></a></svg>",
+  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"DEEL: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><rect class=\"ar-cv seg\" x=\"262.8\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2021, CV: 1 papers</title></rect><text class=\"value\" x=\"277.8\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-ml pat-hash seg\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2022, ML: 1 papers</title></rect><rect class=\"pat\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"332.0\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><rect class=\"ar-ml pat-hash seg\" x=\"371.2\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2023, ML: 1 papers</title></rect><rect class=\"pat\" x=\"371.2\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"386.2\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><rect class=\"ar-ml pat-hash seg\" x=\"479.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2025, ML: 1 papers</title></rect><rect class=\"pat\" x=\"479.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"494.5\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-cv seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, CV: 1 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
+  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"DEEL: NNV papers per primary area\"><a class=\"pie-item pie-training\" href=\"../../areas/training/\" aria-label=\"Certified training: 4 papers (80%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 213.5,165.4 Z\"><title>Certified training: 4 papers (80%)</title></path><polyline class=\"leader\" points=\"387.0,292.2 452.0,305.2 462.0,305.2\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"297.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"309.2\">Certified training <tspan class=\"value\">4 (80%)</tspan></tspan></text></a><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L213.5,165.4 A112,112 0 0 1 320.0,88.0 Z\"><title>Probabilistic certification: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"253.0,107.8 188.0,94.8 178.0,94.8\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"81.3\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"92.8\">Probabilistic certification</tspan><tspan x=\"174.0\" y=\"104.8\"><tspan class=\"value\">1 (20%)</tspan></tspan></text></a></svg>",
   "paper_list": [
    {
     "id": "massena2026fast",
@@ -18403,7 +18357,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 82,
+  "award_rank": 37,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -19236,7 +19190,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 37,
+  "award_rank": 36,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -19244,7 +19198,7 @@
   "hue": 1,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 39
+  "legend_order": 40
  },
  {
   "recent_score": 1.044,
@@ -19704,7 +19658,7 @@
   "hue": 1,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 33
+  "legend_order": 34
  },
  {
   "recent_score": 1.044,
@@ -19731,14 +19685,14 @@
   "awards": 0,
   "country": "AT",
   "country_name": "Austria",
-  "institution": "Saarland University",
-  "institution_country": "DE",
-  "label": "Maria Christakis group",
+  "institution": "Vienna University of Technology",
+  "institution_country": "AT",
+  "label": "Rigorous Software Engineering",
   "slug": "maria-christakis",
-  "name": "Maria Christakis group",
+  "name": "Rigorous Software Engineering",
   "tools": [],
-  "url": "",
-  "description": "",
+  "url": "https://mariachris.github.io/group.html",
+  "description": "Maria Christakis's Rigorous Software Engineering Group at TU Wien.",
   "topic": "Software engineering and formal methods for more reliable and usable software, especially automatic test generation, program analysis and software verification.",
   "topic_source": "https://mariachris.github.io/",
   "members": [
@@ -19886,8 +19840,8 @@
   },
   "score": 1.192,
   "logo": "",
-  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Maria Christakis group: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><rect class=\"ar-pl seg\" x=\"208.6\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2020, PL: 1 papers</title></rect><text class=\"value\" x=\"223.6\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><rect class=\"ar-lv seg\" x=\"262.8\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2021, LV: 1 papers</title></rect><text class=\"value\" x=\"277.8\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-lv seg\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2024, LV: 1 papers</title></rect><text class=\"value\" x=\"440.4\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><rect class=\"ar-ml pat-hash seg\" x=\"479.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2025, ML: 1 papers</title></rect><rect class=\"pat\" x=\"479.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"494.5\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ai pat-stripe seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, AI: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"548.7\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
-  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Maria Christakis group: NNV papers per primary area\"><a class=\"pie-item pie-relational\" href=\"../../areas/relational/\" aria-label=\"Global &amp; relational properties: 2 papers (40%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 385.8,290.6 Z\"><title>Global &amp; relational properties: 2 papers (40%)</title></path><polyline class=\"leader\" points=\"428.4,164.8 452.0,159.8 462.0,159.8\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"146.3\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"157.8\">Global &amp; relational properties</tspan><tspan x=\"466.0\" y=\"169.8\"><tspan class=\"value\">2 (40%)</tspan></tspan></text></a><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L385.8,290.6 A112,112 0 0 1 254.2,290.6 Z\"><title>Probabilistic certification: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"320.0,314.0 452.0,330.0 462.0,330.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"316.5\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"328.0\">Probabilistic certification</tspan><tspan x=\"466.0\" y=\"340.0\"><tspan class=\"value\">1 (20%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L254.2,290.6 A112,112 0 0 1 213.5,165.4 Z\"><title>NN control systems: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"211.6,235.2 188.0,240.2 178.0,240.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"232.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"244.2\">NN control systems <tspan class=\"value\">1 (20%)</tspan></tspan></text></a><a class=\"pie-item pie-architectures\" href=\"../../areas/architectures/\" aria-label=\"Beyond feed-forward nets: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L213.5,165.4 A112,112 0 0 1 320.0,88.0 Z\"><title>Beyond feed-forward nets: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"253.0,107.8 188.0,94.8 178.0,94.8\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"87.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"98.8\">Beyond feed-forward nets <tspan class=\"value\">1 (20%)</tspan></tspan></text></a></svg>",
+  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Rigorous Software Engineering: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><rect class=\"ar-pl seg\" x=\"208.6\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2020, PL: 1 papers</title></rect><text class=\"value\" x=\"223.6\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><rect class=\"ar-lv seg\" x=\"262.8\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2021, LV: 1 papers</title></rect><text class=\"value\" x=\"277.8\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-lv seg\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2024, LV: 1 papers</title></rect><text class=\"value\" x=\"440.4\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><rect class=\"ar-ml pat-hash seg\" x=\"479.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2025, ML: 1 papers</title></rect><rect class=\"pat\" x=\"479.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"494.5\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ai pat-stripe seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, AI: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"548.7\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
+  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Rigorous Software Engineering: NNV papers per primary area\"><a class=\"pie-item pie-relational\" href=\"../../areas/relational/\" aria-label=\"Global &amp; relational properties: 2 papers (40%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 385.8,290.6 Z\"><title>Global &amp; relational properties: 2 papers (40%)</title></path><polyline class=\"leader\" points=\"428.4,164.8 452.0,159.8 462.0,159.8\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"146.3\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"157.8\">Global &amp; relational properties</tspan><tspan x=\"466.0\" y=\"169.8\"><tspan class=\"value\">2 (40%)</tspan></tspan></text></a><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L385.8,290.6 A112,112 0 0 1 254.2,290.6 Z\"><title>Probabilistic certification: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"320.0,314.0 452.0,330.0 462.0,330.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"316.5\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"328.0\">Probabilistic certification</tspan><tspan x=\"466.0\" y=\"340.0\"><tspan class=\"value\">1 (20%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L254.2,290.6 A112,112 0 0 1 213.5,165.4 Z\"><title>NN control systems: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"211.6,235.2 188.0,240.2 178.0,240.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"232.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"244.2\">NN control systems <tspan class=\"value\">1 (20%)</tspan></tspan></text></a><a class=\"pie-item pie-architectures\" href=\"../../areas/architectures/\" aria-label=\"Beyond feed-forward nets: 1 papers (20%)\"><path class=\"slice\" d=\"M320,200 L213.5,165.4 A112,112 0 0 1 320.0,88.0 Z\"><title>Beyond feed-forward nets: 1 papers (20%)</title></path><polyline class=\"leader\" points=\"253.0,107.8 188.0,94.8 178.0,94.8\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"87.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"98.8\">Beyond feed-forward nets <tspan class=\"value\">1 (20%)</tspan></tspan></text></a></svg>",
   "paper_list": [
    {
     "id": "vinzent2026probabilistic",
@@ -20115,7 +20069,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 80,
+  "award_rank": 98,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -20395,7 +20349,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 79,
+  "award_rank": 80,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -20807,15 +20761,15 @@
     "pres": ""
    }
   ],
-  "award_rank": 120,
+  "award_rank": 121,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
   "color": "vorobeychik",
-  "hue": 3,
+  "hue": 4,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 36
+  "legend_order": 37
  },
  {
   "recent_score": 1.024,
@@ -21459,7 +21413,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 47,
+  "award_rank": 48,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -21707,7 +21661,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 92,
+  "award_rank": 91,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -22835,7 +22789,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 63,
+  "award_rank": 65,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -23082,15 +23036,15 @@
   "country_name": "United States",
   "institution": "Simon Fraser University",
   "institution_country": "CA",
-  "label": "Linyi Li group",
+  "label": "TAI Lab",
   "slug": "linyi-li",
-  "name": "Linyi Li group",
+  "name": "TAI Lab",
   "tools": [
    "DSRS",
    "certified robustness"
   ],
-  "url": "",
-  "description": "Certified robustness and verification at Simon Fraser University. Abbreviations: SFU: Simon Fraser University.",
+  "url": "https://sfu-tai.github.io/",
+  "description": "Linyi Li's TAI Lab at Simon Fraser University: certified robustness and verification. Abbreviations: SFU: Simon Fraser University.",
   "topic": "Trustworthy deep learning, focused on certifiably trustworthy deep learning and large foundation models, with verifiable guarantees of robustness, fairness and numerical reliability.",
   "topic_source": "https://cs.sfu.ca/~linyi/",
   "members": [
@@ -23207,8 +23161,8 @@
   },
   "score": 1.294,
   "logo": "",
-  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Linyi Li group: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"262.0\" x2=\"630\" y2=\"262.0\"/><text x=\"28\" y=\"266.0\" text-anchor=\"end\">5</text><line class=\"grid\" x1=\"34\" y1=\"148.0\" x2=\"630\" y2=\"148.0\"/><text x=\"28\" y=\"152.0\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">15</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><rect class=\"ar-ai pat-stripe seg\" x=\"154.5\" y=\"353.2\" width=\"30.0\" height=\"22.8\"><title>2019, AI: 1 papers</title></rect><rect class=\"pat\" x=\"154.5\" y=\"353.2\" width=\"30.0\" height=\"22.8\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"169.5\" y=\"348.2\" text-anchor=\"middle\">1</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><rect class=\"ar-ml pat-hash seg\" x=\"208.6\" y=\"353.2\" width=\"30.0\" height=\"22.8\"><title>2020, ML: 1 papers</title></rect><rect class=\"pat\" x=\"208.6\" y=\"353.2\" width=\"30.0\" height=\"22.8\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"223.6\" y=\"348.2\" text-anchor=\"middle\">1</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><rect class=\"ar-sec seg\" x=\"262.8\" y=\"353.2\" width=\"30.0\" height=\"22.8\"><title>2021, Sec: 1 papers</title></rect><text class=\"value\" x=\"277.8\" y=\"348.2\" text-anchor=\"middle\">1</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-ml pat-hash seg\" x=\"317.0\" y=\"148.0\" width=\"30.0\" height=\"228.0\"><title>2022, ML: 10 papers</title></rect><rect class=\"pat\" x=\"317.0\" y=\"148.0\" width=\"30.0\" height=\"228.0\" fill=\"url(#pat-hash)\"/><rect class=\"ar-cv seg\" x=\"317.0\" y=\"125.2\" width=\"30.0\" height=\"22.8\"><title>2022, CV: 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"120.2\" text-anchor=\"middle\">11</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><rect class=\"ar-sec seg\" x=\"371.2\" y=\"330.4\" width=\"30.0\" height=\"45.6\"><title>2023, Sec: 2 papers</title></rect><text class=\"value\" x=\"386.2\" y=\"325.4\" text-anchor=\"middle\">2</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-ml pat-hash seg\" x=\"425.4\" y=\"330.4\" width=\"30.0\" height=\"45.6\"><title>2024, ML: 2 papers</title></rect><rect class=\"pat\" x=\"425.4\" y=\"330.4\" width=\"30.0\" height=\"45.6\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"440.4\" y=\"325.4\" text-anchor=\"middle\">2</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><rect class=\"ar-ai pat-stripe seg\" x=\"479.5\" y=\"330.4\" width=\"30.0\" height=\"45.6\"><title>2025, AI: 2 papers</title></rect><rect class=\"pat\" x=\"479.5\" y=\"330.4\" width=\"30.0\" height=\"45.6\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"494.5\" y=\"325.4\" text-anchor=\"middle\">2</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ml pat-hash seg\" x=\"533.7\" y=\"353.2\" width=\"30.0\" height=\"22.8\"><title>2026, ML: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"353.2\" width=\"30.0\" height=\"22.8\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"548.7\" y=\"348.2\" text-anchor=\"middle\">1</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
-  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Linyi Li group: NNV papers per primary area\"><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 7 papers (33%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 417.0,256.0 Z\"><title>Probabilistic certification: 7 papers (33%)</title></path><polyline class=\"leader\" points=\"418.7,143.0 452.0,135.0 462.0,135.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"121.5\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"133.0\">Probabilistic certification</tspan><tspan x=\"466.0\" y=\"145.0\"><tspan class=\"value\">7 (33%)</tspan></tspan></text></a><a class=\"pie-item pie-training\" href=\"../../areas/training/\" aria-label=\"Certified training: 3 papers (14%)\"><path class=\"slice\" d=\"M320,200 L417.0,256.0 A112,112 0 0 1 336.7,310.7 Z\"><title>Certified training: 3 papers (14%)</title></path><polyline class=\"leader\" points=\"384.2,294.2 452.0,307.4 462.0,307.4\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"299.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"311.4\">Certified training <tspan class=\"value\">3 (14%)</tspan></tspan></text></a><a class=\"pie-item pie-inputs\" href=\"../../areas/inputs/\" aria-label=\"Beyond ℓp input properties: 3 papers (14%)\"><path class=\"slice\" d=\"M320,200 L336.7,310.7 A112,112 0 0 1 243.8,282.1 Z\"><title>Beyond ℓp input properties: 3 papers (14%)</title></path><polyline class=\"leader\" points=\"286.4,308.9 188.0,324.2 178.0,324.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"316.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"328.2\">Beyond ℓp input properties <tspan class=\"value\">3 (14%)</tspan></tspan></text></a><a class=\"pie-item pie-complete\" href=\"../../areas/complete/\" aria-label=\"Complete verification: 2 papers (10%)\"><path class=\"slice\" d=\"M320,200 L243.8,282.1 A112,112 0 0 1 210.8,224.9 Z\"><title>Complete verification: 2 papers (10%)</title></path><polyline class=\"leader\" points=\"221.3,257.0 188.0,265.0 178.0,265.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"257.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"269.0\">Complete verification <tspan class=\"value\">2 (10%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 2 papers (10%)\"><path class=\"slice\" d=\"M320,200 L210.8,224.9 A112,112 0 0 1 215.7,159.1 Z\"><title>NN control systems: 2 papers (10%)</title></path><polyline class=\"leader\" points=\"206.3,191.5 188.0,190.3 178.0,190.3\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"182.8\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"194.3\">NN control systems <tspan class=\"value\">2 (10%)</tspan></tspan></text></a><a class=\"pie-item pie-other\" href=\"../../areas/other/\" aria-label=\"Other: 2 papers (10%)\"><path class=\"slice\" d=\"M320,200 L215.7,159.1 A112,112 0 0 1 256.9,107.5 Z\"><title>Other: 2 papers (10%)</title></path><polyline class=\"leader\" points=\"230.9,128.9 188.0,119.5 178.0,119.5\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"112.0\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"123.5\">Other <tspan class=\"value\">2 (10%)</tspan></tspan></text></a><a class=\"pie-item pie-bounds\" href=\"../../areas/bounds/\" aria-label=\"Bound propagation &amp; abstract interpretation: 1 papers (5%)\"><path class=\"slice\" d=\"M320,200 L256.9,107.5 A112,112 0 0 1 287.0,93.0 Z\"><title>Bound propagation &amp; abstract interpretation: 1 papers (5%)</title></path><polyline class=\"leader\" points=\"270.5,97.3 188.0,98.5 178.0,98.5\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"85.0\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"96.5\">Bound propagation &amp; abstract</tspan><tspan x=\"174.0\" y=\"108.5\">interpretation <tspan class=\"value\">1 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-relational\" href=\"../../areas/relational/\" aria-label=\"Global &amp; relational properties: 1 papers (5%)\"><path class=\"slice\" d=\"M320,200 L287.0,93.0 A112,112 0 0 1 320.0,88.0 Z\"><title>Global &amp; relational properties: 1 papers (5%)</title></path><polyline class=\"leader\" points=\"303.0,87.3 188.0,71.5 178.0,71.5\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"58.0\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"69.5\">Global &amp; relational properties</tspan><tspan x=\"174.0\" y=\"81.5\"><tspan class=\"value\">1 (5%)</tspan></tspan></text></a></svg>",
+  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"TAI Lab: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"262.0\" x2=\"630\" y2=\"262.0\"/><text x=\"28\" y=\"266.0\" text-anchor=\"end\">5</text><line class=\"grid\" x1=\"34\" y1=\"148.0\" x2=\"630\" y2=\"148.0\"/><text x=\"28\" y=\"152.0\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">15</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><rect class=\"ar-ai pat-stripe seg\" x=\"154.5\" y=\"353.2\" width=\"30.0\" height=\"22.8\"><title>2019, AI: 1 papers</title></rect><rect class=\"pat\" x=\"154.5\" y=\"353.2\" width=\"30.0\" height=\"22.8\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"169.5\" y=\"348.2\" text-anchor=\"middle\">1</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><rect class=\"ar-ml pat-hash seg\" x=\"208.6\" y=\"353.2\" width=\"30.0\" height=\"22.8\"><title>2020, ML: 1 papers</title></rect><rect class=\"pat\" x=\"208.6\" y=\"353.2\" width=\"30.0\" height=\"22.8\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"223.6\" y=\"348.2\" text-anchor=\"middle\">1</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><rect class=\"ar-sec seg\" x=\"262.8\" y=\"353.2\" width=\"30.0\" height=\"22.8\"><title>2021, Sec: 1 papers</title></rect><text class=\"value\" x=\"277.8\" y=\"348.2\" text-anchor=\"middle\">1</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-ml pat-hash seg\" x=\"317.0\" y=\"148.0\" width=\"30.0\" height=\"228.0\"><title>2022, ML: 10 papers</title></rect><rect class=\"pat\" x=\"317.0\" y=\"148.0\" width=\"30.0\" height=\"228.0\" fill=\"url(#pat-hash)\"/><rect class=\"ar-cv seg\" x=\"317.0\" y=\"125.2\" width=\"30.0\" height=\"22.8\"><title>2022, CV: 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"120.2\" text-anchor=\"middle\">11</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><rect class=\"ar-sec seg\" x=\"371.2\" y=\"330.4\" width=\"30.0\" height=\"45.6\"><title>2023, Sec: 2 papers</title></rect><text class=\"value\" x=\"386.2\" y=\"325.4\" text-anchor=\"middle\">2</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-ml pat-hash seg\" x=\"425.4\" y=\"330.4\" width=\"30.0\" height=\"45.6\"><title>2024, ML: 2 papers</title></rect><rect class=\"pat\" x=\"425.4\" y=\"330.4\" width=\"30.0\" height=\"45.6\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"440.4\" y=\"325.4\" text-anchor=\"middle\">2</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><rect class=\"ar-ai pat-stripe seg\" x=\"479.5\" y=\"330.4\" width=\"30.0\" height=\"45.6\"><title>2025, AI: 2 papers</title></rect><rect class=\"pat\" x=\"479.5\" y=\"330.4\" width=\"30.0\" height=\"45.6\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"494.5\" y=\"325.4\" text-anchor=\"middle\">2</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ml pat-hash seg\" x=\"533.7\" y=\"353.2\" width=\"30.0\" height=\"22.8\"><title>2026, ML: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"353.2\" width=\"30.0\" height=\"22.8\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"548.7\" y=\"348.2\" text-anchor=\"middle\">1</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
+  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"TAI Lab: NNV papers per primary area\"><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 7 papers (33%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 417.0,256.0 Z\"><title>Probabilistic certification: 7 papers (33%)</title></path><polyline class=\"leader\" points=\"418.7,143.0 452.0,135.0 462.0,135.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"121.5\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"133.0\">Probabilistic certification</tspan><tspan x=\"466.0\" y=\"145.0\"><tspan class=\"value\">7 (33%)</tspan></tspan></text></a><a class=\"pie-item pie-training\" href=\"../../areas/training/\" aria-label=\"Certified training: 3 papers (14%)\"><path class=\"slice\" d=\"M320,200 L417.0,256.0 A112,112 0 0 1 336.7,310.7 Z\"><title>Certified training: 3 papers (14%)</title></path><polyline class=\"leader\" points=\"384.2,294.2 452.0,307.4 462.0,307.4\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"299.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"311.4\">Certified training <tspan class=\"value\">3 (14%)</tspan></tspan></text></a><a class=\"pie-item pie-inputs\" href=\"../../areas/inputs/\" aria-label=\"Beyond ℓp input properties: 3 papers (14%)\"><path class=\"slice\" d=\"M320,200 L336.7,310.7 A112,112 0 0 1 243.8,282.1 Z\"><title>Beyond ℓp input properties: 3 papers (14%)</title></path><polyline class=\"leader\" points=\"286.4,308.9 188.0,324.2 178.0,324.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"316.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"328.2\">Beyond ℓp input properties <tspan class=\"value\">3 (14%)</tspan></tspan></text></a><a class=\"pie-item pie-complete\" href=\"../../areas/complete/\" aria-label=\"Complete verification: 2 papers (10%)\"><path class=\"slice\" d=\"M320,200 L243.8,282.1 A112,112 0 0 1 210.8,224.9 Z\"><title>Complete verification: 2 papers (10%)</title></path><polyline class=\"leader\" points=\"221.3,257.0 188.0,265.0 178.0,265.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"257.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"269.0\">Complete verification <tspan class=\"value\">2 (10%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 2 papers (10%)\"><path class=\"slice\" d=\"M320,200 L210.8,224.9 A112,112 0 0 1 215.7,159.1 Z\"><title>NN control systems: 2 papers (10%)</title></path><polyline class=\"leader\" points=\"206.3,191.5 188.0,190.3 178.0,190.3\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"182.8\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"194.3\">NN control systems <tspan class=\"value\">2 (10%)</tspan></tspan></text></a><a class=\"pie-item pie-other\" href=\"../../areas/other/\" aria-label=\"Other: 2 papers (10%)\"><path class=\"slice\" d=\"M320,200 L215.7,159.1 A112,112 0 0 1 256.9,107.5 Z\"><title>Other: 2 papers (10%)</title></path><polyline class=\"leader\" points=\"230.9,128.9 188.0,119.5 178.0,119.5\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"112.0\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"123.5\">Other <tspan class=\"value\">2 (10%)</tspan></tspan></text></a><a class=\"pie-item pie-bounds\" href=\"../../areas/bounds/\" aria-label=\"Bound propagation &amp; abstract interpretation: 1 papers (5%)\"><path class=\"slice\" d=\"M320,200 L256.9,107.5 A112,112 0 0 1 287.0,93.0 Z\"><title>Bound propagation &amp; abstract interpretation: 1 papers (5%)</title></path><polyline class=\"leader\" points=\"270.5,97.3 188.0,98.5 178.0,98.5\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"85.0\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"96.5\">Bound propagation &amp; abstract</tspan><tspan x=\"174.0\" y=\"108.5\">interpretation <tspan class=\"value\">1 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-relational\" href=\"../../areas/relational/\" aria-label=\"Global &amp; relational properties: 1 papers (5%)\"><path class=\"slice\" d=\"M320,200 L287.0,93.0 A112,112 0 0 1 320.0,88.0 Z\"><title>Global &amp; relational properties: 1 papers (5%)</title></path><polyline class=\"leader\" points=\"303.0,87.3 188.0,71.5 178.0,71.5\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"58.0\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"69.5\">Global &amp; relational properties</tspan><tspan x=\"174.0\" y=\"81.5\"><tspan class=\"value\">1 (5%)</tspan></tspan></text></a></svg>",
   "paper_list": [
    {
     "id": "deng2026focusbranch",
@@ -24220,20 +24174,20 @@
     "pres": ""
    }
   ],
-  "award_rank": 76,
+  "award_rank": 110,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
   "color": "linyi-li",
-  "hue": 8,
+  "hue": 3,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 31
+  "legend_order": 32
  },
  {
   "recent_score": 1.015,
   "recent_papers": 1,
-  "five_score": 1.154,
+  "five_score": 1.177,
   "five_papers": 6,
   "recent_score_fields": {
    "ml": 0.2,
@@ -24281,6 +24235,13 @@
     "score": 1.367
    },
    {
+    "slug": "hongbin-liu",
+    "name": "Hongbin Liu",
+    "institution_short": "Citadel Securities",
+    "papers": 3,
+    "score": 0.783
+   },
+   {
     "slug": "yuepeng-hu",
     "name": "Yuepeng Hu",
     "institution_short": "Facebook",
@@ -24297,7 +24258,8 @@
   ],
   "institutions": [
    "Duke University",
-   "Facebook"
+   "Facebook",
+   "Citadel Securities"
   ],
   "papers": 11,
   "citations": 669,
@@ -24354,8 +24316,8 @@
    "2027": 0
   },
   "score_fields": {
-   "ml": 1.433,
-   "cv": 0.983,
+   "ml": 1.633,
+   "cv": 1.567,
    "pl": 0.0,
    "se": 0.0,
    "lv": 0.0,
@@ -24367,7 +24329,7 @@
    "dm": 0.5,
    "emb": 0.0
   },
-  "score": 1.326,
+  "score": 1.364,
   "logo": "",
   "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Gong group: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><rect class=\"ar-ml pat-hash seg\" x=\"208.6\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2020, ML: 1 papers</title></rect><rect class=\"pat\" x=\"208.6\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"223.6\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><rect class=\"ar-ai pat-stripe seg\" x=\"262.8\" y=\"205.0\" width=\"30.0\" height=\"171.0\"><title>2021, AI: 2 papers</title></rect><rect class=\"pat\" x=\"262.8\" y=\"205.0\" width=\"30.0\" height=\"171.0\" fill=\"url(#pat-stripe)\"/><rect class=\"ar-cv seg\" x=\"262.8\" y=\"119.5\" width=\"30.0\" height=\"85.5\"><title>2021, CV: 1 papers</title></rect><rect class=\"ar-other seg\" x=\"262.8\" y=\"34.0\" width=\"30.0\" height=\"85.5\"><title>2021, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"277.8\" y=\"29.0\" text-anchor=\"middle\">4</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-ml pat-hash seg\" x=\"317.0\" y=\"205.0\" width=\"30.0\" height=\"171.0\"><title>2022, ML: 2 papers</title></rect><rect class=\"pat\" x=\"317.0\" y=\"205.0\" width=\"30.0\" height=\"171.0\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"332.0\" y=\"200.0\" text-anchor=\"middle\">2</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><rect class=\"ar-cv seg\" x=\"371.2\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2023, CV: 1 papers</title></rect><rect class=\"ar-sec seg\" x=\"371.2\" y=\"205.0\" width=\"30.0\" height=\"85.5\"><title>2023, Sec: 1 papers</title></rect><text class=\"value\" x=\"386.2\" y=\"200.0\" text-anchor=\"middle\">2</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-cv seg\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2024, CV: 1 papers</title></rect><text class=\"value\" x=\"440.4\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ml pat-hash seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, ML: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><text class=\"value\" x=\"548.7\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
   "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Gong group: NNV papers per primary area\"><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 6 papers (55%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 288.4,307.5 Z\"><title>Probabilistic certification: 6 papers (55%)</title></path><polyline class=\"leader\" points=\"432.8,216.2 452.0,218.5 462.0,218.5\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"205.0\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"216.5\">Probabilistic certification</tspan><tspan x=\"466.0\" y=\"228.5\"><tspan class=\"value\">6 (55%)</tspan></tspan></text></a><a class=\"pie-item pie-other\" href=\"../../areas/other/\" aria-label=\"Other: 5 papers (45%)\"><path class=\"slice\" d=\"M320,200 L288.4,307.5 A112,112 0 0 1 320.0,88.0 Z\"><title>Other: 5 papers (45%)</title></path><polyline class=\"leader\" points=\"207.2,183.8 188.0,181.5 178.0,181.5\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"174.0\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"185.5\">Other <tspan class=\"value\">5 (45%)</tspan></tspan></text></a></svg>",
@@ -24802,15 +24764,15 @@
     "pres": ""
    }
   ],
-  "award_rank": 50,
+  "award_rank": 51,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
   "color": "gong",
-  "hue": 1,
+  "hue": 8,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 41
+  "legend_order": 31
  },
  {
   "recent_score": 1.015,
@@ -25007,7 +24969,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 45,
+  "award_rank": 46,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -25243,7 +25205,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 51,
+  "award_rank": 52,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -26211,7 +26173,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 113,
+  "award_rank": 114,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -26412,7 +26374,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 34,
+  "award_rank": 33,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -26447,14 +26409,14 @@
   "awards": 0,
   "country": "US",
   "country_name": "United States",
-  "institution": "University of Southampton",
-  "institution_country": "GB",
-  "label": "Wenchao Li group",
+  "institution": "Boston University",
+  "institution_country": "US",
+  "label": "Dependable Computing Lab",
   "slug": "wenchao-li",
-  "name": "Wenchao Li group",
+  "name": "Dependable Computing Lab",
   "tools": [],
-  "url": "",
-  "description": "",
+  "url": "http://sites.bu.edu/depend/",
+  "description": "Wenchao Li's Dependable Computing Laboratory at Boston University. Abbreviations: BU: Boston University.",
   "topic": "Dependable computing: formal methods and machine learning techniques for building safe, reliable and secure systems, from chip design to multi-robot systems and self-driving cars.",
   "topic_source": "http://sites.bu.edu/depend/",
   "members": [
@@ -26589,8 +26551,8 @@
   },
   "score": 1.353,
   "logo": "",
-  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Wenchao Li group: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><rect class=\"ar-other seg\" x=\"154.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2019, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"169.5\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><rect class=\"ar-other seg\" x=\"208.6\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2020, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"223.6\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><rect class=\"ar-ai pat-stripe seg\" x=\"262.8\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2021, AI: 1 papers</title></rect><rect class=\"pat\" x=\"262.8\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"277.8\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-ml pat-hash seg\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2022, ML: 1 papers</title></rect><rect class=\"pat\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><rect class=\"ar-other seg\" x=\"317.0\" y=\"205.0\" width=\"30.0\" height=\"85.5\"><title>2022, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"200.0\" text-anchor=\"middle\">2</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-ai pat-stripe seg\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2024, AI: 1 papers</title></rect><rect class=\"pat\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"440.4\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-lv seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, LV: 1 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
-  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Wenchao Li group: NNV papers per primary area\"><a class=\"pie-item pie-training\" href=\"../../areas/training/\" aria-label=\"Certified training: 2 papers (29%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 429.2,224.9 Z\"><title>Certified training: 2 papers (29%)</title></path><polyline class=\"leader\" points=\"409.1,128.9 452.0,118.9 462.0,118.9\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"111.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"122.9\">Certified training <tspan class=\"value\">2 (29%)</tspan></tspan></text></a><a class=\"pie-item pie-repair\" href=\"../../areas/repair/\" aria-label=\"Repair &amp; patching: 2 papers (29%)\"><path class=\"slice\" d=\"M320,200 L429.2,224.9 A112,112 0 0 1 271.4,300.9 Z\"><title>Repair &amp; patching: 2 papers (29%)</title></path><polyline class=\"leader\" points=\"369.5,302.7 452.0,317.1 462.0,317.1\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"309.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"321.1\">Repair &amp; patching <tspan class=\"value\">2 (29%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 2 papers (29%)\"><path class=\"slice\" d=\"M320,200 L271.4,300.9 A112,112 0 0 1 232.4,130.2 Z\"><title>NN control systems: 2 papers (29%)</title></path><polyline class=\"leader\" points=\"208.9,225.4 188.0,228.9 178.0,228.9\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"221.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"232.9\">NN control systems <tspan class=\"value\">2 (29%)</tspan></tspan></text></a><a class=\"pie-item pie-architectures\" href=\"../../areas/architectures/\" aria-label=\"Beyond feed-forward nets: 1 papers (14%)\"><path class=\"slice\" d=\"M320,200 L232.4,130.2 A112,112 0 0 1 320.0,88.0 Z\"><title>Beyond feed-forward nets: 1 papers (14%)</title></path><polyline class=\"leader\" points=\"270.5,97.3 188.0,82.9 178.0,82.9\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"75.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"86.9\">Beyond feed-forward nets <tspan class=\"value\">1 (14%)</tspan></tspan></text></a></svg>",
+  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Dependable Computing Lab: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><rect class=\"ar-other seg\" x=\"154.5\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2019, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"169.5\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><rect class=\"ar-other seg\" x=\"208.6\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2020, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"223.6\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><rect class=\"ar-ai pat-stripe seg\" x=\"262.8\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2021, AI: 1 papers</title></rect><rect class=\"pat\" x=\"262.8\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"277.8\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-ml pat-hash seg\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2022, ML: 1 papers</title></rect><rect class=\"pat\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><rect class=\"ar-other seg\" x=\"317.0\" y=\"205.0\" width=\"30.0\" height=\"85.5\"><title>2022, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"200.0\" text-anchor=\"middle\">2</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><rect class=\"ar-ai pat-stripe seg\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2024, AI: 1 papers</title></rect><rect class=\"pat\" x=\"425.4\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><text class=\"value\" x=\"440.4\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-lv seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, LV: 1 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
+  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Dependable Computing Lab: NNV papers per primary area\"><a class=\"pie-item pie-training\" href=\"../../areas/training/\" aria-label=\"Certified training: 2 papers (29%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 429.2,224.9 Z\"><title>Certified training: 2 papers (29%)</title></path><polyline class=\"leader\" points=\"409.1,128.9 452.0,118.9 462.0,118.9\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"111.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"122.9\">Certified training <tspan class=\"value\">2 (29%)</tspan></tspan></text></a><a class=\"pie-item pie-repair\" href=\"../../areas/repair/\" aria-label=\"Repair &amp; patching: 2 papers (29%)\"><path class=\"slice\" d=\"M320,200 L429.2,224.9 A112,112 0 0 1 271.4,300.9 Z\"><title>Repair &amp; patching: 2 papers (29%)</title></path><polyline class=\"leader\" points=\"369.5,302.7 452.0,317.1 462.0,317.1\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"309.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"321.1\">Repair &amp; patching <tspan class=\"value\">2 (29%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 2 papers (29%)\"><path class=\"slice\" d=\"M320,200 L271.4,300.9 A112,112 0 0 1 232.4,130.2 Z\"><title>NN control systems: 2 papers (29%)</title></path><polyline class=\"leader\" points=\"208.9,225.4 188.0,228.9 178.0,228.9\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"221.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"232.9\">NN control systems <tspan class=\"value\">2 (29%)</tspan></tspan></text></a><a class=\"pie-item pie-architectures\" href=\"../../areas/architectures/\" aria-label=\"Beyond feed-forward nets: 1 papers (14%)\"><path class=\"slice\" d=\"M320,200 L232.4,130.2 A112,112 0 0 1 320.0,88.0 Z\"><title>Beyond feed-forward nets: 1 papers (14%)</title></path><polyline class=\"leader\" points=\"270.5,97.3 188.0,82.9 178.0,82.9\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"75.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"86.9\">Beyond feed-forward nets <tspan class=\"value\">1 (14%)</tspan></tspan></text></a></svg>",
   "paper_list": [
    {
     "id": "liu2026atkverifier",
@@ -26889,7 +26851,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 122,
+  "award_rank": 43,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -27250,7 +27212,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 77,
+  "award_rank": 78,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -34080,10 +34042,10 @@
   "award_tied": true,
   "award_of": 23,
   "color": "ibm",
-  "hue": 3,
+  "hue": 4,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 32
+  "legend_order": 33
  },
  {
   "recent_score": 1.0,
@@ -34571,7 +34533,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 56,
+  "award_rank": 57,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -34982,7 +34944,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 44,
+  "award_rank": 45,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -35907,7 +35869,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 55,
+  "award_rank": 56,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -37292,7 +37254,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 91,
+  "award_rank": 90,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -37593,7 +37555,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 32,
+  "award_rank": 31,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -37601,7 +37563,7 @@
   "hue": 1,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 34
+  "legend_order": 35
  },
  {
   "recent_score": 1.0,
@@ -37987,7 +37949,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 95,
+  "award_rank": 94,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -37995,7 +37957,7 @@
   "hue": 1,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 35
+  "legend_order": 36
  },
  {
   "recent_score": 1.0,
@@ -39291,7 +39253,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 49,
+  "award_rank": 50,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -39659,7 +39621,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 46,
+  "award_rank": 47,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -40090,7 +40052,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 78,
+  "award_rank": 79,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -40619,7 +40581,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 114,
+  "award_rank": 115,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -40627,7 +40589,7 @@
   "hue": 1,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 37
+  "legend_order": 38
  },
  {
   "recent_score": 1.0,
@@ -41411,7 +41373,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 116,
+  "award_rank": 117,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -41817,7 +41779,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 121,
+  "award_rank": 122,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -42174,7 +42136,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 33,
+  "award_rank": 32,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -42614,7 +42576,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 35,
+  "award_rank": 34,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -42938,7 +42900,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 48,
+  "award_rank": 49,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -43609,7 +43571,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 69,
+  "award_rank": 71,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -43984,7 +43946,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 90,
+  "award_rank": 89,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -44254,7 +44216,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 43,
+  "award_rank": 44,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -44467,7 +44429,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 27,
+  "award_rank": 26,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -44772,7 +44734,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 68,
+  "award_rank": 70,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -45204,7 +45166,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 93,
+  "award_rank": 92,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -45556,7 +45518,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 74,
+  "award_rank": 76,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -45786,7 +45748,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 54,
+  "award_rank": 55,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -46046,7 +46008,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 96,
+  "award_rank": 95,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -46715,7 +46677,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 98,
+  "award_rank": 97,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -47448,7 +47410,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 115,
+  "award_rank": 116,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -48008,7 +47970,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 83,
+  "award_rank": 82,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -48308,7 +48270,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 71,
+  "award_rank": 73,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -48567,7 +48529,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 87,
+  "award_rank": 86,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -48775,7 +48737,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 59,
+  "award_rank": 61,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -49652,7 +49614,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 29,
+  "award_rank": 28,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -49660,7 +49622,7 @@
   "hue": 2,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 40
+  "legend_order": 41
  },
  {
   "recent_score": 1.0,
@@ -49921,7 +49883,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 119,
+  "award_rank": 120,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -50139,7 +50101,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 65,
+  "award_rank": 67,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -50352,7 +50314,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 85,
+  "award_rank": 84,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -50568,7 +50530,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 52,
+  "award_rank": 53,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -50829,7 +50791,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 97,
+  "award_rank": 96,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -51619,7 +51581,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 26,
+  "award_rank": 25,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -52123,7 +52085,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 30,
+  "award_rank": 29,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -52316,7 +52278,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 36,
+  "award_rank": 35,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -52569,7 +52531,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 61,
+  "award_rank": 63,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -53008,7 +52970,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 75,
+  "award_rank": 77,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -53222,7 +53184,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 57,
+  "award_rank": 58,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -53418,7 +53380,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 60,
+  "award_rank": 62,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -54337,7 +54299,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 89,
+  "award_rank": 88,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -54811,7 +54773,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 62,
+  "award_rank": 64,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -55017,7 +54979,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 73,
+  "award_rank": 75,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -55217,7 +55179,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 58,
+  "award_rank": 59,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -55417,7 +55379,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 72,
+  "award_rank": 74,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -55622,7 +55584,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 70,
+  "award_rank": 72,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -55827,7 +55789,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 94,
+  "award_rank": 93,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -56242,7 +56204,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 110,
+  "award_rank": 111,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -56451,7 +56413,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 64,
+  "award_rank": 66,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -56656,7 +56618,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 86,
+  "award_rank": 85,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -57150,7 +57112,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 67,
+  "award_rank": 69,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -57359,7 +57321,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 66,
+  "award_rank": 68,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -57794,7 +57756,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 53,
+  "award_rank": 54,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -58497,7 +58459,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 111,
+  "award_rank": 112,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -58748,7 +58710,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 112,
+  "award_rank": 113,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
