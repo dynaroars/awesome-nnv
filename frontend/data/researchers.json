@@ -139343,8 +139343,8 @@
  {
   "slug": "jinfeng-yi",
   "name": "Jinfeng Yi",
-  "group": "abcrown",
-  "group_name": "α,β-CROWN",
+  "group": "ibm",
+  "group_name": "IBM Research",
   "role": "",
   "institution": "JD AI Research",
   "institution_short": "JD AI Research",
@@ -139568,11 +139568,11 @@
   "member_rank": 439,
   "institution_name": "JD AI Research",
   "institution_local_name": "JD AI Research",
-  "group_label": "α,β-CROWN",
-  "group_label_local": "α,β-CROWN",
-  "color": "abcrown",
-  "hue": 1,
-  "shape": "circle",
+  "group_label": "IBM Research",
+  "group_label_local": "IBM Research",
+  "color": "ibm",
+  "hue": 3,
+  "shape": "triangle",
   "filled": true
  },
  {
