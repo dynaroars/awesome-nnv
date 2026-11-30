@@ -1,7 +1,11 @@
 {{- $self := .self }}
-<ul class="papers">
+{{- if .tools }}
+{{- $aw := where .papers "pres" "ne" "" }}
+<p class="table-tools"><span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers ({{ len .papers }})</button><button type="button" data-a="1" aria-pressed="false" title="Papers the conference chose for an oral, a spotlight or a highlight">Oral, spotlight or highlight 🎉 ({{ len $aw }})</button></span><span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+{{- end }}
+<ul class="papers"{{ if .tools }} id="paper-ul"{{ end }}>
 	{{- range .papers }}
-	<li id="{{ .id }}">
+	<li id="{{ .id }}"{{ if .pres }} data-aw{{ end }} data-c="{{ if ne .citations nil }}{{ .citations }}{{ else }}-1{{ end }}" data-d="{{ replace .date "-" "" }}">
 		<a class="tag-link" href="{{ printf "conferences/%s/" .venue | relURL }}"><span class="tag accepted">{{ .venue_name }} {{ .year }}</span></a>{{ with .pres }} <span class="tag other">{{ . }}</span> 🎉{{ end }}
 		<a class="tag-link" href="{{ printf "areas/%s/" .area | relURL }}"><span class="tag other">{{ .area_name }}</span></a>
 		{{- range .tags }}<a class="tag-link" href="{{ printf "areas/%s/" .key | relURL }}"><span class="tag own">{{ .name }}</span></a>{{ end }}

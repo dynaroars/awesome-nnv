@@ -246,13 +246,32 @@
 
 	document.querySelectorAll(".aw-view").forEach(function (v) {
 		var t = document.getElementById(v.dataset.for);
+		var rs = function () { return Array.prototype.slice.call(t.tBodies ? t.tBodies[0].rows : t.children); };
 		var bs = Array.prototype.slice.call(v.querySelectorAll("button"));
 		bs.forEach(function (b) {
 			b.addEventListener("click", function () {
 				var a = b.dataset.a === "1";
 				bs.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-				Array.prototype.forEach.call(t.tBodies[0].rows, function (tr) { tr.classList.toggle("flt", a && !tr.hasAttribute("data-aw")); });
+				rs().forEach(function (tr) { tr.classList.toggle("flt", a && !tr.hasAttribute("data-aw")); });
 				if (t.paginate) t.paginate(0, false);
+			});
+		});
+	});
+
+	document.querySelectorAll(".sort-view").forEach(function (v) {
+		var t = document.getElementById(v.dataset.for);
+		var bs = Array.prototype.slice.call(v.querySelectorAll("button"));
+		bs.forEach(function (b) {
+			b.addEventListener("click", function () {
+				var k = b.dataset.s === "c" ? "c" : "d";
+				bs.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+				var l = Array.prototype.slice.call(t.children);
+				l.forEach(function (e, i) { if (!e.dataset.i) e.dataset.i = i; });
+				l.sort(function (x, y) {
+					var d = k === "c" ? y.dataset.c - x.dataset.c : 0;
+					return d || x.dataset.i - y.dataset.i;
+				});
+				l.forEach(function (e) { t.appendChild(e); });
 			});
 		});
 	});
