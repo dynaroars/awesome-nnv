@@ -28,5 +28,5 @@
 <p>{{ range $k, $c := . }}{{ if $k }}, {{ end }}<a href="{{ printf "researchers/%s/" $c.slug | relURL }}">{{ $c.name }}</a> ({{ $c.papers }}){{ end }}</p>
 {{- end }}
 <h2>Papers</h2>
-{{ partial "paper-list.html" (dict "papers" $r.paper_list "self" $r.slug) }}
+{{ partial "paper-list.html" (dict "papers" $r.paper_list "self" $r.slug "tools" true) }}
 {{- end }}
