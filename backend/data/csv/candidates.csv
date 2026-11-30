@@ -29,6 +29,7 @@ status,pid,name,group,nnv_papers,last_author,first_author,first_year,last_year,v
 "on the roster, below 2 papers",h/DanielHsu,Daniel Hsu,neurify,1,0,0,2019,2019,S&P 1,"Columbia University, Department of Computer Science, NY, USA",http://www.cs.columbia.edu/~djhsu/,Certified Robustness to Adversarial Examples with Differential Privacy
 "on the roster, below 2 papers",184/6703,Davide Corsi,alessandro-farinelli,1,0,0,2023,2023,IJCAI 1,,,The #DNN-Verification Problem: Counting Unsafe Inputs for Deep Neural Networks
 "on the roster, below 2 papers",60/1425,Dejan Nickovic,maria-christakis,1,0,0,2024,2024,CAV 1,,,Verifying Global Two-Safety Properties in Neural Networks with Confidence
+"on the roster, below 2 papers",330/9325,Dejin Ren,bai-xue,1,0,1,2026,2026,AAAI 1,,,Efficient Verification and Falsification of ReLU Neural Barrier Certificates
 "on the roster, below 2 papers",199/2089,Dong-Ki Kim,jonathan-p-how,1,0,0,2022,2022,ICRA 1,,,ROMAX: Certifiably Robust Deep Multiagent Reinforcement Learning via Convex Relaxation
 "on the roster, below 2 papers",265/5960,Edoardo Bacci,mirco-giacobbe,1,0,1,2021,2021,IJCAI 1,,,Verifying Reinforcement Learning up to Infinity
 "on the roster, below 2 papers",89/9058,Edward Grefenstette,deepmind,1,0,0,2019,2019,CVPR 1,Google DeepMind,,Knowing When to Stop: Evaluation and Verification of Conformity to Output-Size Specifications
@@ -56,6 +57,7 @@ status,pid,name,group,nnv_papers,last_author,first_author,first_year,last_year,v
 "on the roster, below 2 papers",89/5992,Li Zhang,zhengfeng-yang,1,0,0,2023,2023,CAV 1,,,Hybrid Controller Synthesis for Nonlinear Systems Subject to Reach-Avoid Constraints
 "on the roster, below 2 papers",50/6759,Liang Zhang,iscas-zhang,1,0,1,2023,2023,ICCV 1,"Institute of Software, Chinese Academy of Sciences",,TrajPAC: Towards Robustness Verification of Pedestrian Trajectory Prediction Models
 "on the roster, below 2 papers",298/2914,Linhan Li,neuralsat,1,0,1,2025,2025,ASE 1,,,Destabilizing Neurons to Generate Challenging Neural Network Verification Benchmarks
+"on the roster, below 2 papers",77/303,Liqian Chen,ji-wang-nudt,1,0,0,2026,2026,DAC 1,National University of Defense Technology,,Provably Probabilistic Safe Controller Synthesis for Vision-Based Neural Network Control Systems
 "on the roster, below 2 papers",c/LucaCardelli,Luca Cardelli,luca-laurenti,1,0,1,2019,2019,IJCAI 1,"Microsoft Research, Cambridge, UK",http://lucacardelli.name/,Statistical Guarantees for the Robustness of Bayesian Neural Networks
 "on the roster, below 2 papers",91/10065,Luca Oneto,vehicle,1,0,0,2026,2026,IJCAI 1,,,Leveraging Over-Parameterization to Improve the Verifiability of Neural Networks
 "on the roster, below 2 papers",311/4891,Lukas Koller,cora,1,0,1,2026,2026,ICLR 1,,,Out of the Shadows: Exploring a Latent Space for Neural Network Verification
@@ -98,6 +100,7 @@ status,pid,name,group,nnv_papers,last_author,first_author,first_year,last_year,v
 "on the roster, below 2 papers",377/7510,Shahar Shabelman,drachsler-cohen,1,0,0,2024,2024,CAV 1,,,Boosting Few-Pixel Robustness Verification via Covering Verification Designs
 "on the roster, below 2 papers",173/3571,Silvio Giancola,bernard-ghanem,1,0,0,2022,2022,CVPR 1,"King Abdullah University of Science and Technology (KAUST), Saudi Arabia",,3DeformRS: Certifying Spatial Deformations on Point Clouds
 "on the roster, below 2 papers",172/4567,Steve Hsu,pappas,1,0,0,2021,2021,EMSOFT 1,,,Compositional Learning and Verification of Neural Network Controllers
+"on the roster, below 2 papers",248/4242,Taoran Wu,bai-xue,1,0,0,2026,2026,AAAI 1,,,Efficient Verification and Falsification of ReLU Neural Barrier Certificates
 "on the roster, below 2 papers",229/8553,Taylor J. Carpenter,pappas,1,0,0,2021,2021,CAV 1,,,Verisig 2.0: Verification of Neural Network Controllers Using Taylor Model Preconditioning
 "on the roster, below 2 papers",272/5377,Thomas Gerspacher,formal-xai,1,0,0,2021,2021,ICML 1,,,Explanations for Monotonic Classifiers
 "on the roster, below 2 papers",222/5386,Tianhao Wei,nv-jl,1,0,1,2025,2025,CAV 1,,,ModelVerification.jl: A Comprehensive Toolbox for Formally Verifying Deep Neural Networks
@@ -108,6 +111,7 @@ status,pid,name,group,nnv_papers,last_author,first_author,first_year,last_year,v
 "on the roster, below 2 papers",51/3710,Yang Liu,my-thai,1,0,0,2019,2019,IJCAI 1,,,Heterogeneous Gaussian Mechanism: Preserving Differential Privacy in Deep Learning with Provable Robustness
 "on the roster, below 2 papers",20/8079,Yanwei Chen,jia-psu,1,0,0,2025,2025,CVPR 1,,,Tightening Robustness Verification of MaxPool-based Neural Networks via Minimizing the Over-Approximation Zone
 "on the roster, below 2 papers",251/2055,Yasmin Sarita,singh-uiuc,1,0,0,2025,2025,OOPSLA 1,,,Automated Verification of Soundness of DNN Certifiers
+"on the roster, below 2 papers",405/1138,Yiling Xue,bai-xue,1,0,0,2026,2026,AAAI 1,,,Efficient Verification and Falsification of ReLU Neural Barrier Certificates
 "on the roster, below 2 papers",33/8253-1,Yuchen Chen,jia-psu,1,0,0,2025,2025,CVPR 1,"Nanjing University, State Key Laboratory for Novel Software Technology, Software Institute, China",,Tightening Robustness Verification of MaxPool-based Neural Networks via Minimizing the Over-Approximation Zone
 "on the roster, below 2 papers",76/10611,Yueling Zhang,ecnu,1,0,0,2023,2023,CVPR 1,,,Boosting Verified Training for Robust Image Classifications via Abstraction
 "on the roster, below 2 papers",198/8309-1,Yulin Zhu,kai-zhou,1,0,0,2024,2024,S&P 1,"Hong Kong Chu Hai College, Department of Computer Science, Hong Kong",,Node-aware Bi-smoothing: Certified Robustness against Graph Injection Attacks

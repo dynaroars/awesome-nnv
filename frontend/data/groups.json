@@ -2234,366 +2234,6 @@
   "legend_order": 20
  },
  {
-  "recent_score": 1.081,
-  "recent_papers": 4,
-  "five_score": 1.091,
-  "five_papers": 5,
-  "recent_score_fields": {
-   "ml": 0.167,
-   "cv": 0.0,
-   "pl": 0.0,
-   "se": 0.5,
-   "lv": 0.0,
-   "ai": 0.25,
-   "sec": 0.0,
-   "ro": 0.0,
-   "nlp": 0.0,
-   "da": 0.167,
-   "dm": 0.0,
-   "emb": 0.0
-  },
-  "oral": 0,
-  "spotlight": 0,
-  "highlight": 0,
-  "awards": 0,
-  "country": "CN",
-  "country_name": "China",
-  "institution": "Institute of Software, Chinese Academy of Sciences",
-  "institution_country": "CN",
-  "label": "Bai Xue group",
-  "slug": "bai-xue",
-  "name": "Bai Xue group",
-  "tools": [],
-  "url": "",
-  "description": "Bai Xue's group at the Institute of Software, Chinese Academy of Sciences (ISCAS): barrier certificates for neural network controllers and statistically guaranteed precondition synthesis.",
-  "topic": "Formal methods and control theory for deterministic and stochastic dynamical systems, safe reinforcement learning, autonomous and learning-enabled systems, and trustworthy AI.",
-  "topic_source": "http://lcs.ios.ac.cn/~xuebai/",
-  "members": [
-   {
-    "slug": "bai-xue",
-    "name": "Bai Xue",
-    "institution_short": "Chinese Academy of Sciences",
-    "papers": 4,
-    "score": 0.834
-   },
-   {
-    "slug": "ji-wang",
-    "name": "Ji Wang",
-    "institution_short": "National University of Defense Technology",
-    "papers": 2,
-    "score": 0.417
-   }
-  ],
-  "institutions": [
-   "Chinese Academy of Sciences",
-   "National University of Defense Technology"
-  ],
-  "papers": 5,
-  "citations": 35,
-  "venues": {
-   "neurips": 1,
-   "fse": 1,
-   "dac": 1,
-   "aaai": 1,
-   "icse": 1
-  },
-  "fields": {
-   "ml": 1,
-   "cv": 0,
-   "pl": 0,
-   "se": 2,
-   "lv": 0,
-   "ai": 1,
-   "sec": 0,
-   "ro": 0,
-   "nlp": 0,
-   "da": 1,
-   "dm": 0,
-   "emb": 0
-  },
-  "areas": {
-   "complete": 0,
-   "bounds": 0,
-   "probabilistic": 2,
-   "training": 0,
-   "repair": 0,
-   "explanations": 0,
-   "control": 3,
-   "relational": 0,
-   "architectures": 0,
-   "quantized": 0,
-   "other": 0,
-   "inputs": 0,
-   "outputs": 0
-  },
-  "years": {
-   "2017": 0,
-   "2018": 0,
-   "2019": 0,
-   "2020": 0,
-   "2021": 0,
-   "2022": 1,
-   "2023": 0,
-   "2024": 0,
-   "2025": 0,
-   "2026": 4,
-   "2027": 0
-  },
-  "score_fields": {
-   "ml": 0.167,
-   "cv": 0.0,
-   "pl": 0.0,
-   "se": 0.667,
-   "lv": 0.0,
-   "ai": 0.25,
-   "sec": 0.0,
-   "ro": 0.0,
-   "nlp": 0.0,
-   "da": 0.167,
-   "dm": 0.0,
-   "emb": 0.0
-  },
-  "score": 1.091,
-  "logo": "",
-  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Bai Xue group: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-se seg\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2022, SE: 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ml pat-hash seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, ML: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><rect class=\"ar-ai pat-stripe seg\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"85.5\"><title>2026, AI: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><rect class=\"ar-se seg\" x=\"533.7\" y=\"119.5\" width=\"30.0\" height=\"85.5\"><title>2026, SE: 1 papers</title></rect><rect class=\"ar-other seg\" x=\"533.7\" y=\"34.0\" width=\"30.0\" height=\"85.5\"><title>2026, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"29.0\" text-anchor=\"middle\">4</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
-  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Bai Xue group: NNV papers per primary area\"><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 3 papers (60%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 254.2,290.6 Z\"><title>NN control systems: 3 papers (60%)</title></path><polyline class=\"leader\" points=\"428.4,235.2 452.0,240.2 462.0,240.2\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"232.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"244.2\">NN control systems <tspan class=\"value\">3 (60%)</tspan></tspan></text></a><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 2 papers (40%)\"><path class=\"slice\" d=\"M320,200 L254.2,290.6 A112,112 0 0 1 320.0,88.0 Z\"><title>Probabilistic certification: 2 papers (40%)</title></path><polyline class=\"leader\" points=\"211.6,164.8 188.0,159.8 178.0,159.8\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"146.3\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"157.8\">Probabilistic certification</tspan><tspan x=\"174.0\" y=\"169.8\"><tspan class=\"value\">2 (40%)</tspan></tspan></text></a></svg>",
-  "paper_list": [
-   {
-    "id": "lv2026ensuring",
-    "key": "openreview/fMUyPAggFz",
-    "date": "2026-12",
-    "venue": "neurips",
-    "venue_name": "NeurIPS",
-    "year": 2026,
-    "field": "ml",
-    "title": "Ensuring Deployment-Time Safety of Neural Network Controlled Systems via Localized Certificate Repair",
-    "url": "https://openreview.net/forum?id=fMUyPAggFz",
-    "citations": null,
-    "arxiv": "2611.33813",
-    "source": "neurips.cc",
-    "unofficial": false,
-    "issue": "",
-    "area": "control",
-    "area_name": "NN control systems",
-    "tags": [
-     {
-      "key": "repair",
-      "name": "Repair & patching"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Xiaoyang Lv",
-      "slug": ""
-     },
-     {
-      "name": "Peixin Wang",
-      "slug": "peixin-wang"
-     },
-     {
-      "name": "Jianhao Bai",
-      "slug": ""
-     },
-     {
-      "name": "Bai Xue",
-      "slug": "bai-xue"
-     },
-     {
-      "name": "Min Zhang",
-      "slug": "min-zhang"
-     },
-     {
-      "name": "Luke Ong",
-      "slug": ""
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "liu2026precondition",
-    "key": "journals/pacmse/LiuXYW26",
-    "date": "2026-07",
-    "venue": "fse",
-    "venue_name": "FSE",
-    "year": 2026,
-    "field": "se",
-    "title": "Precondition Synthesis for Deep Neural Networks with Statistical Guarantees",
-    "url": "https://doi.org/10.1145/3797151",
-    "citations": 0,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "FSE",
-    "area": "probabilistic",
-    "area_name": "Probabilistic certification",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Zengyu Liu",
-      "slug": ""
-     },
-     {
-      "name": "Bai Xue",
-      "slug": "bai-xue"
-     },
-     {
-      "name": "Pengfei Yang",
-      "slug": "pengfei-yang"
-     },
-     {
-      "name": "Ji Wang",
-      "slug": "ji-wang"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "hu2026provably",
-    "key": "conf/dac/HuZCYYW26",
-    "date": "2026-07",
-    "venue": "dac",
-    "venue_name": "DAC",
-    "year": 2026,
-    "field": "da",
-    "title": "Provably Probabilistic Safe Controller Synthesis for Vision-Based Neural Network Control Systems",
-    "url": "https://doi.org/10.1145/3770743.3804025",
-    "citations": null,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "control",
-    "area_name": "NN control systems",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Qianlong Hu",
-      "slug": ""
-     },
-     {
-      "name": "Hanrui Zhao",
-      "slug": "hanrui-zhao"
-     },
-     {
-      "name": "Liqian Chen",
-      "slug": ""
-     },
-     {
-      "name": "Zhengfeng Yang",
-      "slug": "zhengfeng-yang"
-     },
-     {
-      "name": "Banghu Yin",
-      "slug": ""
-     },
-     {
-      "name": "Ji Wang",
-      "slug": "ji-wang"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "ren2026efficient",
-    "key": "conf/aaai/RenXWX26",
-    "date": "2026-01",
-    "venue": "aaai",
-    "venue_name": "AAAI",
-    "year": 2026,
-    "field": "ai",
-    "title": "Efficient Verification and Falsification of ReLU Neural Barrier Certificates",
-    "url": "https://doi.org/10.1609/aaai.v40i42.40890",
-    "citations": 1,
-    "arxiv": "2511.10015",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "control",
-    "area_name": "NN control systems",
-    "tags": [
-     {
-      "key": "complete",
-      "name": "Complete verification"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Dejin Ren",
-      "slug": ""
-     },
-     {
-      "name": "Yiling Xue",
-      "slug": ""
-     },
-     {
-      "name": "Taoran Wu",
-      "slug": ""
-     },
-     {
-      "name": "Bai Xue",
-      "slug": "bai-xue"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "li2022towards",
-    "key": "conf/icse/LiYHS0Z22",
-    "date": "2022-05",
-    "venue": "icse",
-    "venue_name": "ICSE",
-    "year": 2022,
-    "field": "se",
-    "title": "Towards Practical Robustness Analysis for DNNs based on PAC-Model Learning",
-    "url": "https://doi.org/10.1145/3510003.3510143",
-    "citations": 34,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "probabilistic",
-    "area_name": "Probabilistic certification",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Renjue Li",
-      "slug": "renjue-li"
-     },
-     {
-      "name": "Pengfei Yang",
-      "slug": "pengfei-yang"
-     },
-     {
-      "name": "Cheng-Chao Huang",
-      "slug": "cheng-chao-huang"
-     },
-     {
-      "name": "Youcheng Sun",
-      "slug": "youcheng-sun"
-     },
-     {
-      "name": "Bai Xue",
-      "slug": "bai-xue"
-     },
-     {
-      "name": "Lijun Zhang",
-      "slug": "lijun-zhang"
-     }
-    ],
-    "pres": ""
-   }
-  ],
-  "award_rank": 27,
-  "award_place": 0,
-  "award_tied": false,
-  "award_of": 23,
-  "color": "other",
-  "hue": 0,
-  "shape": "circle",
-  "filled": false,
-  "legend_order": null
- },
- {
   "recent_score": 1.189,
   "recent_papers": 3,
   "five_score": 1.414,
@@ -3705,7 +3345,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 118,
+  "award_rank": 119,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -5388,7 +5028,7 @@
   "hue": 1,
   "shape": "triangle",
   "filled": false,
-  "legend_order": 53
+  "legend_order": 54
  },
  {
   "recent_score": 1.103,
@@ -6041,7 +5681,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 100,
+  "award_rank": 101,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -6824,7 +6464,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 119,
+  "award_rank": 120,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -6833,6 +6473,332 @@
   "shape": "square",
   "filled": true,
   "legend_order": 8
+ },
+ {
+  "recent_score": 1.093,
+  "recent_papers": 3,
+  "five_score": 1.105,
+  "five_papers": 4,
+  "recent_score_fields": {
+   "ml": 0.167,
+   "cv": 0.0,
+   "pl": 0.0,
+   "se": 0.25,
+   "lv": 0.0,
+   "ai": 1.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.0,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "oral": 0,
+  "spotlight": 0,
+  "highlight": 0,
+  "awards": 0,
+  "country": "CN",
+  "country_name": "China",
+  "institution": "Institute of Software, Chinese Academy of Sciences",
+  "institution_country": "CN",
+  "label": "Bai Xue group",
+  "slug": "bai-xue",
+  "name": "Bai Xue group",
+  "tools": [],
+  "url": "",
+  "description": "Bai Xue's group at the Institute of Software, Chinese Academy of Sciences (ISCAS): barrier certificates for neural network controllers and statistically guaranteed precondition synthesis.",
+  "topic": "Formal methods and control theory for deterministic and stochastic dynamical systems, safe reinforcement learning, autonomous and learning-enabled systems, and trustworthy AI.",
+  "topic_source": "http://lcs.ios.ac.cn/~xuebai/",
+  "members": [
+   {
+    "slug": "bai-xue",
+    "name": "Bai Xue",
+    "institution_short": "Chinese Academy of Sciences",
+    "papers": 4,
+    "score": 0.834
+   },
+   {
+    "slug": "dejin-ren",
+    "name": "Dejin Ren",
+    "institution_short": "Chinese Academy of Sciences",
+    "papers": 1,
+    "score": 0.25
+   },
+   {
+    "slug": "taoran-wu",
+    "name": "Taoran Wu",
+    "institution_short": "Chinese Academy of Sciences",
+    "papers": 1,
+    "score": 0.25
+   },
+   {
+    "slug": "yiling-xue",
+    "name": "Yiling Xue",
+    "institution_short": "Chinese Academy of Sciences",
+    "papers": 1,
+    "score": 0.25
+   }
+  ],
+  "institutions": [
+   "Chinese Academy of Sciences"
+  ],
+  "papers": 4,
+  "citations": 35,
+  "venues": {
+   "neurips": 1,
+   "fse": 1,
+   "aaai": 1,
+   "icse": 1
+  },
+  "fields": {
+   "ml": 1,
+   "cv": 0,
+   "pl": 0,
+   "se": 2,
+   "lv": 0,
+   "ai": 1,
+   "sec": 0,
+   "ro": 0,
+   "nlp": 0,
+   "da": 0,
+   "dm": 0,
+   "emb": 0
+  },
+  "areas": {
+   "complete": 0,
+   "bounds": 0,
+   "probabilistic": 2,
+   "training": 0,
+   "repair": 0,
+   "explanations": 0,
+   "control": 2,
+   "relational": 0,
+   "architectures": 0,
+   "quantized": 0,
+   "other": 0,
+   "inputs": 0,
+   "outputs": 0
+  },
+  "years": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 1,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 3,
+   "2027": 0
+  },
+  "score_fields": {
+   "ml": 0.167,
+   "cv": 0.0,
+   "pl": 0.0,
+   "se": 0.417,
+   "lv": 0.0,
+   "ai": 1.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.0,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "score": 1.105,
+  "logo": "",
+  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Bai Xue group: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><rect class=\"ar-se seg\" x=\"317.0\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2022, SE: 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"285.5\" text-anchor=\"middle\">1</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-ml pat-hash seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, ML: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-hash)\"/><rect class=\"ar-ai pat-stripe seg\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"85.5\"><title>2026, AI: 1 papers</title></rect><rect class=\"pat\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"85.5\" fill=\"url(#pat-stripe)\"/><rect class=\"ar-se seg\" x=\"533.7\" y=\"119.5\" width=\"30.0\" height=\"85.5\"><title>2026, SE: 1 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"114.5\" text-anchor=\"middle\">3</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
+  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Bai Xue group: NNV papers per primary area\"><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 2 papers (50%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 320.0,312.0 Z\"><title>Probabilistic certification: 2 papers (50%)</title></path><polyline class=\"leader\" points=\"434.0,200.0 452.0,200.0 462.0,200.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"186.5\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"198.0\">Probabilistic certification</tspan><tspan x=\"466.0\" y=\"210.0\"><tspan class=\"value\">2 (50%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 2 papers (50%)\"><path class=\"slice\" d=\"M320,200 L320.0,312.0 A112,112 0 0 1 320.0,88.0 Z\"><title>NN control systems: 2 papers (50%)</title></path><polyline class=\"leader\" points=\"206.0,200.0 188.0,200.0 178.0,200.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"192.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"204.0\">NN control systems <tspan class=\"value\">2 (50%)</tspan></tspan></text></a></svg>",
+  "paper_list": [
+   {
+    "id": "lv2026ensuring",
+    "key": "openreview/fMUyPAggFz",
+    "date": "2026-12",
+    "venue": "neurips",
+    "venue_name": "NeurIPS",
+    "year": 2026,
+    "field": "ml",
+    "title": "Ensuring Deployment-Time Safety of Neural Network Controlled Systems via Localized Certificate Repair",
+    "url": "https://openreview.net/forum?id=fMUyPAggFz",
+    "citations": null,
+    "arxiv": "2611.33813",
+    "source": "neurips.cc",
+    "unofficial": false,
+    "issue": "",
+    "area": "control",
+    "area_name": "NN control systems",
+    "tags": [
+     {
+      "key": "repair",
+      "name": "Repair & patching"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Xiaoyang Lv",
+      "slug": ""
+     },
+     {
+      "name": "Peixin Wang",
+      "slug": "peixin-wang"
+     },
+     {
+      "name": "Jianhao Bai",
+      "slug": ""
+     },
+     {
+      "name": "Bai Xue",
+      "slug": "bai-xue"
+     },
+     {
+      "name": "Min Zhang",
+      "slug": "min-zhang"
+     },
+     {
+      "name": "Luke Ong",
+      "slug": ""
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "liu2026precondition",
+    "key": "journals/pacmse/LiuXYW26",
+    "date": "2026-07",
+    "venue": "fse",
+    "venue_name": "FSE",
+    "year": 2026,
+    "field": "se",
+    "title": "Precondition Synthesis for Deep Neural Networks with Statistical Guarantees",
+    "url": "https://doi.org/10.1145/3797151",
+    "citations": 0,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "FSE",
+    "area": "probabilistic",
+    "area_name": "Probabilistic certification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Zengyu Liu",
+      "slug": ""
+     },
+     {
+      "name": "Bai Xue",
+      "slug": "bai-xue"
+     },
+     {
+      "name": "Pengfei Yang",
+      "slug": "pengfei-yang"
+     },
+     {
+      "name": "Ji Wang",
+      "slug": "ji-wang"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "ren2026efficient",
+    "key": "conf/aaai/RenXWX26",
+    "date": "2026-01",
+    "venue": "aaai",
+    "venue_name": "AAAI",
+    "year": 2026,
+    "field": "ai",
+    "title": "Efficient Verification and Falsification of ReLU Neural Barrier Certificates",
+    "url": "https://doi.org/10.1609/aaai.v40i42.40890",
+    "citations": 1,
+    "arxiv": "2511.10015",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "control",
+    "area_name": "NN control systems",
+    "tags": [
+     {
+      "key": "complete",
+      "name": "Complete verification"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Dejin Ren",
+      "slug": "dejin-ren"
+     },
+     {
+      "name": "Yiling Xue",
+      "slug": "yiling-xue"
+     },
+     {
+      "name": "Taoran Wu",
+      "slug": "taoran-wu"
+     },
+     {
+      "name": "Bai Xue",
+      "slug": "bai-xue"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "li2022towards",
+    "key": "conf/icse/LiYHS0Z22",
+    "date": "2022-05",
+    "venue": "icse",
+    "venue_name": "ICSE",
+    "year": 2022,
+    "field": "se",
+    "title": "Towards Practical Robustness Analysis for DNNs based on PAC-Model Learning",
+    "url": "https://doi.org/10.1145/3510003.3510143",
+    "citations": 34,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "probabilistic",
+    "area_name": "Probabilistic certification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Renjue Li",
+      "slug": "renjue-li"
+     },
+     {
+      "name": "Pengfei Yang",
+      "slug": "pengfei-yang"
+     },
+     {
+      "name": "Cheng-Chao Huang",
+      "slug": "cheng-chao-huang"
+     },
+     {
+      "name": "Youcheng Sun",
+      "slug": "youcheng-sun"
+     },
+     {
+      "name": "Bai Xue",
+      "slug": "bai-xue"
+     },
+     {
+      "name": "Lijun Zhang",
+      "slug": "lijun-zhang"
+     }
+    ],
+    "pres": ""
+   }
+  ],
+  "award_rank": 27,
+  "award_place": 0,
+  "award_tied": false,
+  "award_of": 23,
+  "color": "bai-xue",
+  "hue": 1,
+  "shape": "triangle",
+  "filled": true,
+  "legend_order": 51
  },
  {
   "recent_score": 1.092,
@@ -15065,6 +15031,222 @@
   "legend_order": 18
  },
  {
+  "recent_score": 1.043,
+  "recent_papers": 2,
+  "five_score": 1.043,
+  "five_papers": 2,
+  "recent_score_fields": {
+   "ml": 0.0,
+   "cv": 0.0,
+   "pl": 0.0,
+   "se": 0.25,
+   "lv": 0.0,
+   "ai": 0.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.333,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "oral": 0,
+  "spotlight": 0,
+  "highlight": 0,
+  "awards": 0,
+  "country": "CN",
+  "country_name": "China",
+  "institution": "National University of Defense Technology",
+  "institution_country": "CN",
+  "label": "Ji Wang group",
+  "slug": "ji-wang-nudt",
+  "name": "Ji Wang group",
+  "tools": [],
+  "url": "",
+  "description": "Ji Wang's team at the National University of Defense Technology (NUDT), College of Computer, with Liqian Chen. Abbreviations: NUDT: National University of Defense Technology.",
+  "topic": "",
+  "topic_source": "",
+  "members": [
+   {
+    "slug": "ji-wang",
+    "name": "Ji Wang",
+    "institution_short": "National University of Defense Technology",
+    "papers": 2,
+    "score": 0.417
+   },
+   {
+    "slug": "liqian-chen",
+    "name": "Liqian Chen",
+    "institution_short": "NUDT",
+    "papers": 1,
+    "score": 0.167
+   }
+  ],
+  "institutions": [
+   "National University of Defense Technology"
+  ],
+  "papers": 2,
+  "citations": 0,
+  "venues": {
+   "fse": 1,
+   "dac": 1
+  },
+  "fields": {
+   "ml": 0,
+   "cv": 0,
+   "pl": 0,
+   "se": 1,
+   "lv": 0,
+   "ai": 0,
+   "sec": 0,
+   "ro": 0,
+   "nlp": 0,
+   "da": 1,
+   "dm": 0,
+   "emb": 0
+  },
+  "areas": {
+   "complete": 0,
+   "bounds": 0,
+   "probabilistic": 1,
+   "training": 0,
+   "repair": 0,
+   "explanations": 0,
+   "control": 1,
+   "relational": 0,
+   "architectures": 0,
+   "quantized": 0,
+   "other": 0,
+   "inputs": 0,
+   "outputs": 0
+  },
+  "years": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 2,
+   "2027": 0
+  },
+  "score_fields": {
+   "ml": 0.0,
+   "cv": 0.0,
+   "pl": 0.0,
+   "se": 0.25,
+   "lv": 0.0,
+   "ai": 0.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.333,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "score": 1.043,
+  "logo": "",
+  "chart": "<svg class=\"chart\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Ji Wang group: NNV papers per year by field\"><defs><pattern id=\"pat-hash\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 3H6M3 0V6\" class=\"pat-line\"/></pattern><pattern id=\"pat-stripe\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V6\" class=\"pat-line\"/></pattern></defs><g class=\"key\" data-series=\"ar-ml pat-hash\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ml pat-hash\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-hash)\"/><text x=\"52\" y=\"16\">ML</text></g><g class=\"key\" data-series=\"ar-ai pat-stripe\" tabindex=\"0\"><rect class=\"key-hit\" x=\"73.8\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-ai pat-stripe\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\"/><rect class=\"pat\" x=\"76.8\" y=\"6\" width=\"12\" height=\"12\" fill=\"url(#pat-stripe)\"/><text x=\"94.8\" y=\"16\">AI</text></g><g class=\"key\" data-series=\"ar-lv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"116.6\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-lv\" x=\"119.6\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"137.6\" y=\"16\">LV</text></g><g class=\"key\" data-series=\"ar-cv\" tabindex=\"0\"><rect class=\"key-hit\" x=\"159.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-cv\" x=\"162.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"180.39999999999998\" y=\"16\">CV</text></g><g class=\"key\" data-series=\"ar-sec\" tabindex=\"0\"><rect class=\"key-hit\" x=\"202.2\" y=\"3\" width=\"43.2\" height=\"18\"/><rect class=\"ar-sec\" x=\"205.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"223.2\" y=\"16\">Sec</text></g><g class=\"key\" data-series=\"ar-pl\" tabindex=\"0\"><rect class=\"key-hit\" x=\"251.39999999999998\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-pl\" x=\"254.39999999999998\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"272.4\" y=\"16\">PL</text></g><g class=\"key\" data-series=\"ar-se\" tabindex=\"0\"><rect class=\"key-hit\" x=\"294.2\" y=\"3\" width=\"36.8\" height=\"18\"/><rect class=\"ar-se\" x=\"297.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"315.2\" y=\"16\">SE</text></g><g class=\"key\" data-series=\"ar-other\" tabindex=\"0\"><rect class=\"key-hit\" x=\"337.0\" y=\"3\" width=\"209.6\" height=\"18\"/><rect class=\"ar-other\" x=\"340.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"358.0\" y=\"16\">Other (Rob, NLP, DA, DM, Emb)</text></g><line class=\"axis\" x1=\"34\" y1=\"376.0\" x2=\"630\" y2=\"376.0\"/><text x=\"28\" y=\"380.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"290.5\" x2=\"630\" y2=\"290.5\"/><text x=\"28\" y=\"294.5\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"205.0\" x2=\"630\" y2=\"205.0\"/><text x=\"28\" y=\"209.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"119.5\" x2=\"630\" y2=\"119.5\"/><text x=\"28\" y=\"123.5\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">4</text><text x=\"61.1\" y=\"393\" text-anchor=\"middle\">2017</text><text x=\"115.3\" y=\"393\" text-anchor=\"middle\">2018</text><text x=\"169.5\" y=\"393\" text-anchor=\"middle\">2019</text><text x=\"223.6\" y=\"393\" text-anchor=\"middle\">2020</text><text x=\"277.8\" y=\"393\" text-anchor=\"middle\">2021</text><text x=\"332.0\" y=\"393\" text-anchor=\"middle\">2022</text><text x=\"386.2\" y=\"393\" text-anchor=\"middle\">2023</text><text x=\"440.4\" y=\"393\" text-anchor=\"middle\">2024</text><text x=\"494.5\" y=\"393\" text-anchor=\"middle\">2025</text><rect class=\"ar-se seg\" x=\"533.7\" y=\"290.5\" width=\"30.0\" height=\"85.5\"><title>2026, SE: 1 papers</title></rect><rect class=\"ar-other seg\" x=\"533.7\" y=\"205.0\" width=\"30.0\" height=\"85.5\"><title>2026, Other (Rob, NLP, DA, DM, Emb): 1 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"200.0\" text-anchor=\"middle\">2</text><text x=\"548.7\" y=\"393\" text-anchor=\"middle\">2026</text><text x=\"602.9\" y=\"393\" text-anchor=\"middle\">2027</text></svg>",
+  "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Ji Wang group: NNV papers per primary area\"><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 1 papers (50%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 320.0,312.0 Z\"><title>Probabilistic certification: 1 papers (50%)</title></path><polyline class=\"leader\" points=\"434.0,200.0 452.0,200.0 462.0,200.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"186.5\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"198.0\">Probabilistic certification</tspan><tspan x=\"466.0\" y=\"210.0\"><tspan class=\"value\">1 (50%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 1 papers (50%)\"><path class=\"slice\" d=\"M320,200 L320.0,312.0 A112,112 0 0 1 320.0,88.0 Z\"><title>NN control systems: 1 papers (50%)</title></path><polyline class=\"leader\" points=\"206.0,200.0 188.0,200.0 178.0,200.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"192.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"204.0\">NN control systems <tspan class=\"value\">1 (50%)</tspan></tspan></text></a></svg>",
+  "paper_list": [
+   {
+    "id": "liu2026precondition",
+    "key": "journals/pacmse/LiuXYW26",
+    "date": "2026-07",
+    "venue": "fse",
+    "venue_name": "FSE",
+    "year": 2026,
+    "field": "se",
+    "title": "Precondition Synthesis for Deep Neural Networks with Statistical Guarantees",
+    "url": "https://doi.org/10.1145/3797151",
+    "citations": 0,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "FSE",
+    "area": "probabilistic",
+    "area_name": "Probabilistic certification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Zengyu Liu",
+      "slug": ""
+     },
+     {
+      "name": "Bai Xue",
+      "slug": "bai-xue"
+     },
+     {
+      "name": "Pengfei Yang",
+      "slug": "pengfei-yang"
+     },
+     {
+      "name": "Ji Wang",
+      "slug": "ji-wang"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "hu2026provably",
+    "key": "conf/dac/HuZCYYW26",
+    "date": "2026-07",
+    "venue": "dac",
+    "venue_name": "DAC",
+    "year": 2026,
+    "field": "da",
+    "title": "Provably Probabilistic Safe Controller Synthesis for Vision-Based Neural Network Control Systems",
+    "url": "https://doi.org/10.1145/3770743.3804025",
+    "citations": null,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "control",
+    "area_name": "NN control systems",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Qianlong Hu",
+      "slug": ""
+     },
+     {
+      "name": "Hanrui Zhao",
+      "slug": "hanrui-zhao"
+     },
+     {
+      "name": "Liqian Chen",
+      "slug": "liqian-chen"
+     },
+     {
+      "name": "Zhengfeng Yang",
+      "slug": "zhengfeng-yang"
+     },
+     {
+      "name": "Banghu Yin",
+      "slug": ""
+     },
+     {
+      "name": "Ji Wang",
+      "slug": "ji-wang"
+     }
+    ],
+    "pres": ""
+   }
+  ],
+  "award_rank": 64,
+  "award_place": 0,
+  "award_tied": false,
+  "award_of": 23,
+  "color": "other",
+  "hue": 0,
+  "shape": "circle",
+  "filled": false,
+  "legend_order": null
+ },
+ {
   "recent_score": 1.04,
   "recent_papers": 2,
   "five_score": 1.449,
@@ -15110,7 +15292,7 @@
    {
     "slug": "si-liu",
     "name": "Si Liu",
-    "institution_short": "The Chinese University of Hong Kong",
+    "institution_short": "CUHK-Shenzhen",
     "papers": 5,
     "score": 0.91
    },
@@ -15131,7 +15313,7 @@
    {
     "slug": "peixin-wang",
     "name": "Peixin Wang",
-    "institution_short": "East China Normal University",
+    "institution_short": "ECNU",
     "papers": 4,
     "score": 0.783
    },
@@ -15865,7 +16047,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 83,
+  "award_rank": 84,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -15928,14 +16110,14 @@
    {
     "slug": "xia-zeng",
     "name": "Xia Zeng",
-    "institution_short": "Southwest University (SWU)",
+    "institution_short": "SWU",
     "papers": 5,
     "score": 0.877
    },
    {
     "slug": "hanrui-zhao",
     "name": "Hanrui Zhao",
-    "institution_short": "National University of Defense Technology (NUDT)",
+    "institution_short": "NUDT",
     "papers": 3,
     "score": 0.533
    },
@@ -16079,7 +16261,7 @@
      },
      {
       "name": "Liqian Chen",
-      "slug": ""
+      "slug": "liqian-chen"
      },
      {
       "name": "Zhengfeng Yang",
@@ -16478,7 +16660,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 129,
+  "award_rank": 130,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -17940,7 +18122,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 87,
+  "award_rank": 88,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -20069,7 +20251,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 98,
+  "award_rank": 99,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -20349,7 +20531,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 80,
+  "award_rank": 81,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -20761,7 +20943,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 121,
+  "award_rank": 122,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -21661,7 +21843,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 91,
+  "award_rank": 92,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -21894,7 +22076,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 81,
+  "award_rank": 82,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -22789,7 +22971,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 65,
+  "award_rank": 66,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -22999,7 +23181,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 130,
+  "award_rank": 131,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -24174,7 +24356,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 110,
+  "award_rank": 111,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -25441,7 +25623,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 133,
+  "award_rank": 134,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -25929,7 +26111,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 108,
+  "award_rank": 109,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -26173,7 +26355,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 114,
+  "award_rank": 115,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -27212,7 +27394,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 78,
+  "award_rank": 79,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -29523,7 +29705,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 104,
+  "award_rank": 105,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -29744,7 +29926,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 107,
+  "award_rank": 108,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -33156,7 +33338,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 106,
+  "award_rank": 107,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -37254,7 +37436,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 90,
+  "award_rank": 91,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -37949,7 +38131,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 94,
+  "award_rank": 95,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -38694,7 +38876,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 123,
+  "award_rank": 124,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -40052,7 +40234,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 79,
+  "award_rank": 80,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -40581,7 +40763,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 115,
+  "award_rank": 116,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -41373,7 +41555,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 117,
+  "award_rank": 118,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -41779,7 +41961,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 122,
+  "award_rank": 123,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -43571,7 +43753,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 71,
+  "award_rank": 72,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -43946,7 +44128,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 89,
+  "award_rank": 90,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -44734,7 +44916,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 70,
+  "award_rank": 71,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -45166,7 +45348,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 92,
+  "award_rank": 93,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -45518,7 +45700,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 76,
+  "award_rank": 77,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -46008,7 +46190,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 95,
+  "award_rank": 96,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -46677,7 +46859,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 97,
+  "award_rank": 98,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -47095,7 +47277,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 134,
+  "award_rank": 135,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -47103,7 +47285,7 @@
   "hue": 1,
   "shape": "triangle",
   "filled": false,
-  "legend_order": 54
+  "legend_order": 55
  },
  {
   "recent_score": 1.0,
@@ -47410,7 +47592,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 116,
+  "award_rank": 117,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -47970,7 +48152,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 82,
+  "award_rank": 83,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -48270,7 +48452,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 73,
+  "award_rank": 74,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -48529,7 +48711,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 86,
+  "award_rank": 87,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -49056,7 +49238,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 102,
+  "award_rank": 103,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -49883,7 +50065,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 120,
+  "award_rank": 121,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -50101,7 +50283,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 67,
+  "award_rank": 68,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -50109,7 +50291,7 @@
   "hue": 1,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 51
+  "legend_order": 52
  },
  {
   "recent_score": 1.0,
@@ -50314,7 +50496,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 84,
+  "award_rank": 85,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -50791,7 +50973,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 96,
+  "award_rank": 97,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -50799,7 +50981,7 @@
   "hue": 2,
   "shape": "triangle",
   "filled": true,
-  "legend_order": 52
+  "legend_order": 53
  },
  {
   "recent_score": 1.0,
@@ -50996,7 +51178,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 105,
+  "award_rank": 106,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -51892,7 +52074,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 128,
+  "award_rank": 129,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -52728,7 +52910,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 127,
+  "award_rank": 128,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -52970,7 +53152,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 77,
+  "award_rank": 78,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -53576,7 +53758,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 99,
+  "award_rank": 100,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -53772,7 +53954,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 109,
+  "award_rank": 110,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -53986,7 +54168,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 124,
+  "award_rank": 125,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -54299,7 +54481,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 88,
+  "award_rank": 89,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -54567,7 +54749,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 131,
+  "award_rank": 132,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -54773,7 +54955,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 64,
+  "award_rank": 65,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -54979,7 +55161,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 75,
+  "award_rank": 76,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -55379,7 +55561,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 74,
+  "award_rank": 75,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -55584,7 +55766,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 72,
+  "award_rank": 73,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -55789,7 +55971,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 93,
+  "award_rank": 94,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -55999,7 +56181,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 103,
+  "award_rank": 104,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -56204,7 +56386,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 111,
+  "award_rank": 112,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -56413,7 +56595,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 66,
+  "award_rank": 67,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -56618,7 +56800,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 85,
+  "award_rank": 86,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -56827,7 +57009,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 125,
+  "award_rank": 126,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -57112,7 +57294,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 69,
+  "award_rank": 70,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -57321,7 +57503,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 68,
+  "award_rank": 69,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -57530,7 +57712,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 101,
+  "award_rank": 102,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -57982,7 +58164,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 126,
+  "award_rank": 127,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -58208,7 +58390,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 132,
+  "award_rank": 133,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -58459,7 +58641,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 112,
+  "award_rank": 113,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,
@@ -58710,7 +58892,7 @@
     "pres": ""
    }
   ],
-  "award_rank": 113,
+  "award_rank": 114,
   "award_place": 0,
   "award_tied": false,
   "award_of": 23,

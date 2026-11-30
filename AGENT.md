@@ -288,7 +288,10 @@ the site uses.
   on nodes still open the researcher's page.
 - **Groups, not institutions** (the maintainer's choice): each person belongs to one research group named by its
   signature tool or line of work; the institution is shown only as information. A person's papers all count for
-  their current group.
+  their current group. Check a group against its head's own pages: someone who has moved on or now leads their own lab
+  stays in the group while they still share its tools or collaborate closely with it (Si Liu and Peixin Wang with Min
+  Zhang, Hanrui Zhao and Xia Zeng with Zhengfeng Yang); someone linked only by a paper or two goes to their own team
+  (Ji Wang, NUDT). The maintainer's rule, 2026-11-30.
 - **Citations** (the maintainer's request, 2026-11-26): per paper from OpenAlex; a researcher's total adds
   their NNV papers, a group's total counts each paper once. Citations are shown, never part of the score. A paper
   without a match shows a dash and adds nothing. Refresh them with `make citations` (add `--refresh` in the script
