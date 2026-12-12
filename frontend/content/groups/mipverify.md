@@ -1,4 +1,4 @@
 ---
-title: "MIPVerify"
+title: "Robot Locomotion Group"
 key: "mipverify"
 ---

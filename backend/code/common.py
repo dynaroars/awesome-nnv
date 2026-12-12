@@ -34,6 +34,7 @@ RESEARCHR_TRACKS = {"icse": ("icse-{y}/icse-{y}-research-track", "Research Track
 ROSTER = CSV_DIR / "roster.csv"
 TOPICS = CSV_DIR / "topics.csv"
 GROUPS_CSV = CSV_DIR / "groups.csv"
+TOOLS_CSV = CSV_DIR / "tools.csv"
 CANDIDATES = CSV_DIR / "candidates.csv"
 ACCEPTED = CSV_DIR / "accepted.csv"
 PEOPLE_JSON = JSON_DIR / "people.json"

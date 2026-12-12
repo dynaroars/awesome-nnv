@@ -9,7 +9,7 @@ import sys
 import charts
 import digest
 import graph
-from common import (COUNTRY_NAME, country_of, CSV_DIR, RESEARCHR_COVERAGE, ROBOTICS_COVERAGE, FIRST_YEAR, all_papers, display_title, conference_month, TRACK_MIN, LABEL_MIN, slugify, dblp_name, VIRTUAL_COVERAGE, AREA_KEYS, JSON_DIR, assign_ids, held, AREA_NAME, AREAS, CANDIDATES, FIELD_OF, FIELDS, FRONTEND, GROUPS_CSV, LAST_YEAR,
+from common import (COUNTRY_NAME, country_of, CSV_DIR, RESEARCHR_COVERAGE, ROBOTICS_COVERAGE, FIRST_YEAR, all_papers, display_title, conference_month, TRACK_MIN, LABEL_MIN, slugify, dblp_name, VIRTUAL_COVERAGE, AREA_KEYS, JSON_DIR, assign_ids, held, AREA_NAME, AREAS, CANDIDATES, FIELD_OF, FIELDS, FRONTEND, GROUPS_CSV, TOOLS_CSV, LAST_YEAR,
                     PAPERS, PEOPLE_JSON, ROSTER, SCORED_FIELDS, TOPICS, VENUE_KEYS, VENUE_NAME, VENUES, WORK, YEARS,
                     norm_name, read_csv, read_json, read_jsonl_gz, split_list, write_json)
 
@@ -441,7 +441,7 @@ def build_groups(groups, researchers, papers, names):
                     "country": country, "country_name": COUNTRY_NAME.get(country, country),
                     "institution": home, "institution_country": home_country,
                     "label": group_label(g["name"], home),
-                    "slug": slug, "name": g["name"], "tools": split_list(g["tools"]), "url": g["url"],
+                    "slug": slug, "name": g["name"], "tools": by_update(split_list(g["tools"])), "url": g["url"],
                     "description": g["description"],
                     "topic": g.get("topic", ""), "topic_source": g.get("topic_source", ""),
                     "members": [{"slug": r["slug"], "name": r["name"], "institution_short": r["institution_short"],
@@ -586,6 +586,17 @@ def overview(papers):
             "areas": charts.pie("NNV papers per primary area", areas), "area_trends": trends}
 
 
+def tool_links():
+    return {r["tool"]: {"url": r["url"], "code": r["code"] == "yes", "updated": r["updated"]}
+            for r in read_csv(TOOLS_CSV)}
+
+
+def by_update(ts):
+    u = {r["tool"]: r["updated"] for r in read_csv(TOOLS_CSV)}
+    d = sorted((t for t in ts if u.get(t)), key=lambda t: u[t], reverse=True)
+    return d + [t for t in ts if not u.get(t)]
+
+
 def write_stubs(section, items):
     folder = CONTENT / section
     folder.mkdir(parents=True, exist_ok=True)
@@ -682,6 +693,7 @@ def main():
     write_json(DATA / "meta.json", meta)
     write_json(DATA / "researchers.json", researchers)
     write_json(DATA / "groups.json", group_list)
+    write_json(DATA / "tools.json", tool_links())
     write_json(DATA / "areas.json", areas)
     write_json(DATA / "venues.json", venues)
     entries = [{**paper_entry(p, names), "tracked": bool(p["slugs"])} for p in papers]

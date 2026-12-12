@@ -1,4 +1,4 @@
 ---
-title: "Neurify"
+title: "Jana group"
 key: "neurify"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "NeuralVerification.jl"
+title: "SISL"
 key: "nv-jl"
 ---

@@ -1,0 +1,1 @@
+{{- range $i, $t := . }}{{ if $i }}, {{ end }}{{ with index hugo.Data.tools $t }}{{ if .url }}<a href="{{ .url }}">{{ $t }}</a>{{ else }}{{ $t }}{{ end }}{{ if not .code }}<sup class="nocode" title="Code unavailable">?</sup>{{ end }}{{ else }}{{ $t }}{{ end }}{{ end -}}

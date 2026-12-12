@@ -67,7 +67,7 @@
 	}
 
 	function hiddenRow(table, tr) {
-		return table.classList.contains("rows-collapsed") && tr.classList.contains("more-row");
+		return tr.classList.contains("flt") || (table.classList.contains("rows-collapsed") && tr.classList.contains("more-row"));
 	}
 	function renumber(table) {
 		var k = 0;
@@ -113,7 +113,7 @@
 		if (!table.classList.contains("podium")) return;
 		table.lastPodium = [column, ascending];
 		var rows = Array.prototype.filter.call(table.tBodies[0].rows, function (tr) { return !tr.classList.contains("total"); });
-		var place = -1, last = null, k = -1;
+		var place = -1, k = -1;
 		rows.forEach(function (tr) {
 			var slot = tr.querySelector(".cup");
 			if (!slot) return;
@@ -123,9 +123,7 @@
 			var key = column === undefined ? k : !cell || cell.hasAttribute("data-last") ? null : number(cell.textContent);
 
 			var nothing = column !== undefined && key === 0 && !ascending;
-			if (key === null && column !== undefined) { place = 99; }
-			else if (!nothing && (place < 0 || key !== last)) { place += 1; }
-			if (!nothing) last = key;
+			place = key === null && column !== undefined ? 99 : k;
 			slot.className = "cup";
 			slot.innerHTML = "";
 			slot.removeAttribute("title");
@@ -156,6 +154,7 @@
 					td.innerHTML = td.getAttribute("data-v" + k);
 					if (td.hasAttribute("data-s" + k)) td.setAttribute("data-sort", td.getAttribute("data-s" + k));
 				});
+				t.querySelectorAll("tr[data-n" + k + "]").forEach(function (tr) { tr.classList.toggle("flt", tr.getAttribute("data-n" + k) === "0"); });
 				t.querySelectorAll("th[aria-sort]").forEach(function (th) { th.removeAttribute("aria-sort"); });
 				if (col) sortBy(t, col[1], col[0]);
 			});
@@ -476,9 +475,133 @@
 })();
 
 (function () {
+	var all = [];
 	document.querySelectorAll("svg.net").forEach(function (svg) {
-		var base = svg.viewBox.baseVal, X0 = base.x, Y0 = base.y, W = base.width, H = base.height;
-		var v = { x: X0, y: Y0, w: W, h: H }, MAX = 6;
+		var host = svg.closest(".toc-body") || svg.parentNode, P = 24, G = 50, S = 0.7, C = 9.3, M = 4;
+		var ns = [], es = Array.prototype.slice.call(svg.querySelectorAll(".edge, .ew")), up = {}, cl = {}, cs = [], by = {};
+		function root(a) { while (up[a] !== a) a = up[a] = up[up[a]]; return a; }
+		function num(el, k) { return +el.getAttribute(k); }
+		svg.querySelectorAll(".node").forEach(function (el) { up[el.dataset.id] = el.dataset.id; });
+		es.forEach(function (e) { if (up[e.dataset.a] && up[e.dataset.b]) up[root(e.dataset.a)] = root(e.dataset.b); });
+		svg.querySelectorAll(".node").forEach(function (el) {
+			var s = el.querySelector(".shape"), t = el.querySelector("text:not(.deg)"), b;
+			if (s.tagName === "circle") { var x = num(s, "cx"), y = num(s, "cy"), r = num(s, "r") * 1.2; b = [x - r, y - r, x + r, y + r]; }
+			else if (s.tagName === "rect") { var x0 = num(s, "x"), y0 = num(s, "y"), d = num(s, "width"); b = [x0 - d * 0.1, y0 - d * 0.1, x0 + d * 1.1, y0 + d * 1.1]; }
+			else {
+				var p = s.getAttribute("points").trim().split(/[\s,]+/).map(Number);
+				b = [Infinity, Infinity, -Infinity, -Infinity];
+				for (var i = 0; i + 1 < p.length; i += 2) { b[0] = Math.min(b[0], p[i]); b[2] = Math.max(b[2], p[i]); b[1] = Math.min(b[1], p[i + 1]); b[3] = Math.max(b[3], p[i + 1]); }
+			}
+			var n = { el: el, x: (b[0] + b[2]) / 2, y: (b[1] + b[3]) / 2, k: root(el.dataset.id) };
+			if (t) {
+				var lx = num(t, "x"), ly = num(t, "y");
+				b = [Math.min(b[0], lx), Math.min(b[1], ly - 14), Math.max(b[2], lx + t.textContent.length * C), Math.max(b[3], ly + 4)];
+			}
+			n.b = b;
+			ns.push(n);
+			by[el.dataset.id] = n;
+			var c = cl[n.k];
+			if (!c) { c = cl[n.k] = { ns: [], o: cs.length }; cs.push(c); }
+			c.ns.push(n);
+		});
+		es.forEach(function (e) {
+			e.o = e.tagName === "line" ? [num(e, "x1"), num(e, "y1"), num(e, "x2"), num(e, "y2")] : [num(e, "x"), num(e, "y")];
+		});
+		function box(c, f) {
+			return c.ns.map(function (n) {
+				var ox = (f - 1) * (n.x - c.cx), oy = (f - 1) * (n.y - c.cy);
+				return [n.b[0] + ox, n.b[1] + oy, n.b[2] + ox, n.b[3] + oy];
+			});
+		}
+		function clash(bs) {
+			var k = 0;
+			for (var i = 0; i < bs.length; i++) for (var j = i + 1; j < bs.length; j++) {
+				var a = bs[i], b = bs[j];
+				if (a[0] < b[2] + M && b[0] < a[2] + M && a[1] < b[3] + M && b[1] < a[3] + M) k++;
+			}
+			return k;
+		}
+		cs.forEach(function (c) {
+			var x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+			c.ns.forEach(function (n) { x0 = Math.min(x0, n.x); x1 = Math.max(x1, n.x); y0 = Math.min(y0, n.y); y1 = Math.max(y1, n.y); });
+			c.cx = (x0 + x1) / 2;
+			c.cy = (y0 + y1) / 2;
+			c.f = 1;
+			var k0 = clash(box(c, 1));
+			for (var f = 0.95; f >= 0.5; f -= 0.05) { if (clash(box(c, f)) > k0) break; c.f = f; }
+			c.b = [Infinity, Infinity, -Infinity, -Infinity];
+			box(c, c.f).forEach(function (b) { c.b = [Math.min(c.b[0], b[0]), Math.min(c.b[1], b[1]), Math.max(c.b[2], b[2]), Math.max(c.b[3], b[3])]; });
+		});
+		cs.sort(function (a, b) { return b.ns.length - a.ns.length || a.o - b.o; });
+		var last = 0;
+		function pack() {
+			var px = host.clientWidth - 42;
+			if (!cs.length || px <= 0 || Math.abs(px - last) < 1) return;
+			last = px;
+			var w = Math.max(px / S, Math.max.apply(null, cs.map(function (c) { return c.b[2] - c.b[0]; })) + 2 * P);
+			var sk = [{ x: P, w: w - 2 * P + G, y: P }], R = P, B = P;
+			cs.forEach(function (c) {
+				var cw = c.b[2] - c.b[0], ch = c.b[3] - c.b[1], at = null;
+				sk.forEach(function (s, i) {
+					if (s.x + cw > w - P + 0.5) return;
+					var y = 0;
+					for (var j = i; j < sk.length && sk[j].x < s.x + cw + G; j++) y = Math.max(y, sk[j].y);
+					if (!at || y < at.y - 0.5) at = { x: s.x, y: y };
+				});
+				c.dx = at.x - c.b[0];
+				c.dy = at.y - c.b[1];
+				R = Math.max(R, at.x + cw);
+				B = Math.max(B, at.y + ch);
+				var e = at.x + cw + G, n = [];
+				sk.forEach(function (s) {
+					var se = s.x + s.w;
+					if (se <= at.x || s.x >= e) { n.push(s); return; }
+					if (s.x < at.x) n.push({ x: s.x, w: at.x - s.x, y: s.y });
+					if (se > e) n.push({ x: e, w: se - e, y: s.y });
+				});
+				n.push({ x: at.x, w: cw + G, y: at.y + ch + G });
+				n.sort(function (a, b) { return a.x - b.x; });
+				sk = n.filter(function (s, i) {
+					var p = n[i - 1];
+					if (p && Math.abs(p.y - s.y) < 0.5 && Math.abs(p.x + p.w - s.x) < 0.5) { p.w += s.w; n[i] = p; return false; }
+					return true;
+				});
+			});
+			function at(c, x, y) { return [c.cx + c.f * (x - c.cx) + c.dx, c.cy + c.f * (y - c.cy) + c.dy]; }
+			function tr(el, x, y, p) { el.setAttribute("transform", "translate(" + (p[0] - x).toFixed(1) + " " + (p[1] - y).toFixed(1) + ")"); }
+			ns.forEach(function (n) { tr(n.el, n.x, n.y, at(cl[n.k], n.x, n.y)); });
+			es.forEach(function (e) {
+				var c = cl[root(e.dataset.a)];
+				if (!c) return;
+				if (e.o.length === 2) { tr(e, e.o[0], e.o[1], at(c, e.o[0], e.o[1])); return; }
+				var a = at(c, e.o[0], e.o[1]), b = at(c, e.o[2], e.o[3]);
+				e.setAttribute("x1", a[0].toFixed(1)); e.setAttribute("y1", a[1].toFixed(1));
+				e.setAttribute("x2", b[0].toFixed(1)); e.setAttribute("y2", b[1].toFixed(1));
+			});
+			svg.setAttribute("viewBox", "0 0 " + (R + P).toFixed(1) + " " + (B + P).toFixed(1));
+			if (svg.zoomInit) svg.zoomInit();
+		}
+		pack();
+		all.push(pack);
+	});
+	var q = 0;
+	window.addEventListener("resize", function () {
+		cancelAnimationFrame(q);
+		q = requestAnimationFrame(function () { all.forEach(function (f) { f(); }); });
+	});
+})();
+
+(function () {
+	document.querySelectorAll("svg.net").forEach(function (svg) {
+		var X0, Y0, W, H, v, MAX = 6;
+		function init() {
+			var b = svg.viewBox.baseVal;
+			X0 = b.x; Y0 = b.y; W = b.width; H = b.height;
+			v = { x: X0, y: Y0, w: W, h: H };
+			svg.classList.remove("zoomed");
+		}
+		init();
+		svg.zoomInit = init;
 		function zoomed() { return v.w < W - 0.5; }
 		function apply() {
 			svg.setAttribute("viewBox", v.x + " " + v.y + " " + v.w + " " + v.h);
@@ -765,3 +888,12 @@
 	window.addEventListener("load", fit);
 	window.addEventListener("resize", fit);
 })();
+
+document.addEventListener("click", function (e) {
+	var b = e.target.closest && e.target.closest("button.more");
+	if (!b) return;
+	var x = b.previousElementSibling;
+	if (!b.dataset.t) b.dataset.t = b.textContent;
+	x.hidden = !x.hidden;
+	b.textContent = x.hidden ? b.dataset.t : "less";
+});

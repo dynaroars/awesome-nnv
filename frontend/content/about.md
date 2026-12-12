@@ -48,7 +48,7 @@ To find these papers, a broad keyword filter scans titles across all 32 conferen
 
 Every author with at least two NNV papers at the tracked venues is listed, from students to senior faculty and industry researchers; authors with a single paper are added once they reach two. Every researcher is matched by their dblp ID so authors with the same name do not get mixed up. Institutions come from manual checks or dblp profiles, and new researchers are first placed in the group of the listed co-author they share the most NNV papers with, then checked by hand.
 
-Rather than ranking by university, we organize people by **research group**, named after their signature tool or research focus (similar to how teams compete at [VNN-COMP](https://sites.google.com/view/vnn2025)). Institutions are shown for context only, and all of a researcher's papers count toward their current group.
+Rather than ranking by university, we organize people by **research group**, named as the lab names itself on its head's pages (or after its head when the lab has no name), with the tools it builds listed beside it. Institutions are shown for context only, and all of a researcher's papers count toward their current group.
 
 ## Monthly digest
 

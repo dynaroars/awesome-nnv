@@ -6,6 +6,9 @@
 	<title>{{ partial "page-title.html" . }}</title>
 	<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
 	<link rel="stylesheet" type="text/css" href="{{ "style.css" | relURL }}?v={{ readFile "static/style.css" | md5 | truncate 10 "" }}">
 	{{- $desc := partial "description.html" . }}
@@ -22,7 +25,7 @@
 <body>
 <nav>
 	<span class="lang"><button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
-	<a class="site" href="{{ "" | relURL }}"><img class="site-logo" src="{{ "favicon.svg" | relURL }}" alt="" width="22" height="22">{{ site.Title }}</a>
+	<a class="site" href="{{ "" | relURL }}"><img class="site-logo" src="{{ "favicon.svg" | relURL }}" alt="" width="22" height="22">{{ replace site.Title "NNV" "<em>NNV</em>" | safeHTML }}</a>
 	<span class="links">
 	{{- range site.Menus.main }}
 	{{- $current := cond (eq .Identifier "groups") (or $.IsHome (eq $.Section "groups")) (hasPrefix $.RelPermalink .URL) }}
@@ -35,7 +38,9 @@
 </nav>
 <main{{ if eq .Layout "graph" }} class="wide"{{ else if and (eq .Section "areas") .IsSection }} class="wider"{{ end }}>
 {{- if not (and (eq .Section "areas") .IsSection) }}
-<header><h1>{{ block "title" . }}{{ .Title }}{{ end }}</h1></header>
+{{- $eb := "Neural-network verification" }}
+{{- if .IsHome }}{{ $eb = "Leaderboard" }}{{ else if .IsPage }}{{ with index (dict "researchers" "Researcher" "groups" "Group" "areas" "Area" "conferences" "Conference" "digest" "Monthly digest") .Section }}{{ $eb = . }}{{ end }}{{ end }}
+<header><p class="eyebrow">{{ $eb }}</p><h1>{{ block "title" . }}{{ .Title }}{{ end }}</h1></header>
 {{- end }}
 <article>
 {{ block "main" . }}

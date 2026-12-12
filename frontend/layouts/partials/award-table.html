@@ -21,10 +21,10 @@
 	<tr{{ if ge $n 10 }} class="off-page"{{ end }}>
 		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
 		{{- if $g }}
-		<td class="l pin1">{{ partial "swatch.html" . }} <a href="{{ printf "groups/%s/" .slug | relURL }}" title="{{ .name }}">{{ .label }}</a></td>
+		<td class="l pin1"><a href="{{ printf "groups/%s/" .slug | relURL }}" title="{{ .name }}">{{ .label }}</a></td>
 		{{- else }}
 		<td class="l pin1"><a href="{{ printf "researchers/%s/" .slug | relURL }}">{{ .name }}</a></td>
-		<td class="l">{{ partial "swatch.html" . }} <a href="{{ printf "groups/%s/" .group | relURL }}" title="{{ .group_name }}">{{ cond site.Params.local .group_label_local .group_label }}</a></td>
+		<td class="l"><a href="{{ printf "groups/%s/" .group | relURL }}" title="{{ .group_name }}">{{ cond site.Params.local .group_label_local .group_label }}</a></td>
 		{{- end }}
 		<td class="total good" data-sort="{{ printf "%04d%04d%04d" .awards .oral .spotlight }}">{{ .awards }}</td>
 		<td class="aw-o">{{ with .oral }}{{ . }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>

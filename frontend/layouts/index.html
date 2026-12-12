@@ -2,6 +2,15 @@
 Neural-network verification groups, {{ hugo.Data.meta.first_year }}&ndash;{{ hugo.Data.meta.last_year }}
 {{- end }}
 {{ define "main" -}}
+{{- with hugo.Data.meta }}
+<div class="stats">
+<a class="stat s1" href="#groups-table"><b>{{ .groups }}</b><span>Groups</span></a>
+<a class="stat s2" href="{{ "researchers/" | relURL }}"><b>{{ .researchers }}</b><span>Researchers</span></a>
+<a class="stat s3" href="{{ "papers/" | relURL }}"><b>{{ .papers }}</b><span>NNV papers</span></a>
+<a class="stat s4" href="{{ "conferences/" | relURL }}"><b>{{ len .venues }}</b><span>Top conferences</span></a>
+<a class="stat s5" href="{{ "collaboration/" | relURL }}"><b>{{ len .countries }}</b><span>Countries</span></a>
+</div>
+{{- end }}
 {{ .Content }}
 {{ partial "groups-table.html" . }}
 {{ $aw := slice }}{{ range hugo.Data.groups }}{{ if and (gt (len .members) 1) (gt .awards 0) }}{{ $aw = $aw | append . }}{{ end }}{{ end }}

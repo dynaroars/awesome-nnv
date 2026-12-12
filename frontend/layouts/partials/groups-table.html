@@ -21,15 +21,15 @@
 	</tr>
 	</thead>
 	<tbody>
-	{{- /* Shown: groups of two or more listed researchers with an NNV paper this year (the maintainer's rules,
-	     2026-11-27). The others are still tracked and keep their pages. */}}
 	{{- $rows := slice }}{{ range hugo.Data.groups }}{{ if and (gt (len .members) 1) (gt .recent_papers 0) }}{{ $rows = $rows | append . }}{{ end }}{{ end }}
+	{{- $live := len $rows }}
+	{{- range hugo.Data.groups }}{{ if and (gt (len .members) 1) (eq .recent_papers 0) (gt .papers 0) }}{{ $rows = $rows | append . }}{{ end }}{{ end }}
 	{{- range $n, $g := $rows }}
-	<tr{{ if ge $n 10 }} class="off-page"{{ end }}>
-		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
-		<td class="l pin1">{{ partial "swatch.html" . }} <a href="{{ printf "groups/%s/" .slug | relURL }}" title="{{ .name }}{{ with .topic | default .description }}: {{ . }}{{ end }}">{{ .label }}</a>{{ with .logo }} <img class="mini" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}{{ with .institution }}<br><span class="group-home">{{ partial "flag.html" $g.institution_country }} {{ . }}</span>{{ end }}</td>
-		<td class="l tools">{{ delimit .tools ", " }}</td>
-		<td class="l members" data-sort="{{ len .members }}">{{ range $k, $m := first 3 .members }}{{ if $k }}, {{ end }}<a href="{{ printf "researchers/%s/" $m.slug | relURL }}">{{ $m.name }}</a>{{ end }}{{ with sub (len .members) 3 }}{{ if gt . 0 }}, <a class="more" href="{{ printf "groups/%s/" $g.slug | relURL }}">+{{ . }} more</a>{{ end }}{{ end }}</td>
+	<tr data-n0="{{ .recent_papers }}" data-n1="{{ .five_papers }}" data-n2="{{ .papers }}"{{ if ge $n $live }} class="flt"{{ else if ge $n 10 }} class="off-page"{{ end }}>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ if lt $n $live }}{{ add $n 1 }}{{ end }}</span></td>
+		<td class="l pin1"><a href="{{ printf "groups/%s/" .slug | relURL }}" title="{{ .name }}{{ with .topic | default .description }}: {{ . }}{{ end }}">{{ .label }}</a>{{ with .logo }} <img class="mini" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}{{ with .institution }}<br><span class="group-home">{{ partial "flag.html" $g.institution_country }} {{ . }}</span>{{ end }}</td>
+		<td class="l tools">{{ partial "tool-list.html" (first 3 .tools) }}{{ with after 3 .tools }}<span class="x" hidden>, {{ partial "tool-list.html" . }}</span> <button type="button" class="more">+{{ len . }} more</button>{{ end }}</td>
+		<td class="l members" data-sort="{{ len .members }}">{{ range $k, $m := first 3 .members }}{{ if $k }}, {{ end }}<a href="{{ printf "researchers/%s/" $m.slug | relURL }}">{{ $m.name }}</a>{{ end }}{{ with after 3 .members }}<span class="x" hidden>{{ range . }}, <a href="{{ printf "researchers/%s/" .slug | relURL }}">{{ .name }}</a>{{ end }}</span> <button type="button" class="more">+{{ len . }} more</button>{{ end }}</td>
 		{{ partial "field-cells.html" (dict "f" .fields "fl" hugo.Data.meta.fields) }}
 		<td class="total good" data-sort="{{ printf "%010.4f" (add (mul .recent_papers 1000.0) .recent_score) }}" data-v0="{{ .recent_papers }}" data-v1="{{ .five_papers }}" data-v2="{{ .papers }}" data-s0="{{ printf "%010.4f" (add (mul .recent_papers 1000.0) .recent_score) }}" data-s1="{{ printf "%010.4f" (add (mul .five_papers 1000.0) .five_score) }}" data-s2="{{ printf "%010.4f" (add (mul .papers 1000.0) .score) }}">{{ .recent_papers }}</td>
 		<td class="score" data-v0="{{ printf "%.2f" .recent_score }}" data-v1="{{ printf "%.2f" .five_score }}" data-v2="{{ printf "%.2f" .score }}">{{ printf "%.2f" .recent_score }}</td>
@@ -42,4 +42,4 @@
 <nav class="pager" aria-controls="groups-table" aria-label="Pages" data-prev="Previous" data-next="Next" hidden></nav>
 <noscript><style>#groups-table tr.off-page { display: table-row ; }</style></noscript>
 </div>
-<aside class="callout"><p>Groups represent research teams known for a signature tool or line of work, similar to teams at <a href="https://sites.google.com/view/vnn2025">VNN-COMP</a>. Each researcher belongs to one group, and their institution is shown on their individual row.</p></aside>
+<aside class="callout"><p>Groups are research labs, named as the lab names itself (or after its head when it has no name), with the tools they build listed beside them. Each researcher belongs to one group, and their institution is shown on their individual row.</p></aside>

@@ -1,0 +1,262 @@
+tool,url,code,updated,source,fetched
+(De)Randomized Smoothing,https://github.com/alevine0/patchSmoothing,yes,2022-08-22,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+AdaptDel,https://github.com/Dovermore/nlp-smoothing-software,yes,2025-04-15,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+AGNNCert,https://github.com/JetRichardLee/AGNNCert,yes,2025-02-10,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+AI2,https://doi.org/10.1109/sp.2018.00058,no,,paper; no public code found,2026-12-12
+AOL,https://github.com/berndprach/AOL,yes,2022-08-09,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+APRNN,https://github.com/95616ARG/APRNN,yes,2026-02-20,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+ARQ,https://github.com/uiuc-arc/ARQ,yes,2025-09-07,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+ARVerifier,https://www.ijcai.org/proceedings/2025/51,no,,paper; no public code found,2026-12-12
+ATKVerifier,https://doi.org/10.1007/978-3-032-32526-6_24,no,,paper; no public code found,2026-12-12
+auto_LiRPA,https://github.com/Verified-Intelligence/auto_LiRPA,yes,2026-12-09,"GitHub repository; α,β-CROWN's bound propagation library",2026-12-12
+BagCert,https://arxiv.org/abs/2102.04154,no,,paper; no public code found,2026-12-12
+BagFlip,https://github.com/ForeverZyh/defend_framework,yes,2022-12-27,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+BaVerLy,https://github.com/Saarts21/BaVerLy,yes,2025-10-23,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+BCP,https://github.com/sungyoon-lee/bcp,yes,2021-01-27,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+BDD4BNN,https://arxiv.org/abs/2103.07224,no,,paper; no public code found,2026-12-12
+BFAVerifier,https://github.com/zhangyedi/BFAVerifier,yes,2025-02-05,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+BICCOS,https://github.com/Verified-Intelligence/alpha-beta-CROWN,yes,2026-12-09,"part of α,β-CROWN, named in its README",2026-12-12
+BNN-DP,https://arxiv.org/abs/2306.10742,no,,paper; its code link (github.com/sjladams/BNN_DP) returns 404,2026-12-12
+BuFFeT,https://doi.org/10.5281/zenodo.19841667,yes,,Zenodo artifact cited by the paper,2026-12-12
+C-RAG,https://github.com/kangmintong/C-RAG,yes,2024-06-04,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+C-SafeGen,https://dblp.org/rec/conf/nips/KangCL25,no,,paper; no public code found,2026-12-12
+CAMP,https://github.com/NeuralSec/camp-robust-rl,yes,2026-05-18,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+CAST,https://github.com/Ryndalf/CAST,yes,2026-11-18,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+CBD,https://github.com/zhenxianglance/cbd,yes,2024-07-28,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+CC-CERT,https://arxiv.org/abs/2109.10696,no,,paper; no public code found,2026-12-12
+Center Smoothing,https://github.com/aounon/center-smoothing,yes,2024-02-25,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Cert-RNN,https://doi.org/10.1145/3460120.3484538,no,,paper; no public code found,2026-12-12
+CertiFair,https://arxiv.org/abs/2205.09927,no,,paper; no public code found,2026-12-12
+Charon,https://github.com/gavlegoat/charon,yes,2020-03-19,"GitHub repository, description checked",2026-12-12
+CITRUS,https://arxiv.org/abs/2405.09176,no,,paper; no public code found,2026-12-12
+CIVET,https://github.com/uiuc-focal-lab/civet,yes,2024-11-22,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+CLAPS,https://arxiv.org/abs/2312.01456,no,,paper; no public code found,2026-12-12
+Clip-and-Verify,https://github.com/Verified-Intelligence/alpha-beta-CROWN,yes,2026-12-09,"part of α,β-CROWN, named in its README",2026-12-12
+ClosedLoopReachability.jl,https://github.com/JuliaReach/ClosedLoopReachability.jl,yes,2026-12-08,"GitHub repository, description checked",2026-12-12
+CNN-Cert,https://github.com/IBM/CNN-Cert,yes,2021-06-23,"GitHub repository, the paper's reference implementation",2026-12-12
+COLEP,https://github.com/kangmintong/COLEP,yes,2024-10-24,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+COMET,https://github.com/AishwaryaSivaraman/COMET,yes,2020-06-14,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+COMMIT,https://arxiv.org/abs/2403.02329,no,,paper; no public code found,2026-12-12
+CoMPAQt,https://doi.org/10.1145/3763118,no,,paper; no public code found,2026-12-12
+COPA,https://github.com/AI-secure/COPA,yes,2022-04-05,GitHub repository,2026-12-12
+CoPur,https://github.com/AI-secure/CoPur,yes,2022-12-07,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+CORA,https://github.com/TUMcps/CORA,yes,2026-06-09,"GitHub repository, description checked",2026-12-12
+CoVeNN,https://github.com/hocdot/CoVeNN,yes,2025-05-19,"GitHub repository, README names the paper",2026-12-12
+CRAFT,https://github.com/eth-sri/craft,yes,2023-06-02,"GitHub repository, the paper's reference implementation",2026-12-12
+CRC,https://github.com/singlasahil14/so-robust,yes,2020-07-12,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+CRFL,https://github.com/AI-secure/CRFL,yes,2021-08-05,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+CROP,https://github.com/AI-secure/CROP,yes,2022-06-16,GitHub repository,2026-12-12
+CROWN,https://github.com/Verified-Intelligence/auto_LiRPA,yes,2026-12-09,"implemented in auto_LiRPA and α,β-CROWN",2026-12-12
+CROWN-IBP,https://github.com/huanzhang12/CROWN-IBP,yes,2021-06-07,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+CRT,https://github.com/singlasahil14/so-robust,yes,2020-07-12,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+CTBench,https://github.com/eth-sri/CTBench,yes,2026-10-15,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DeepCert,https://github.com/VivianWu0512/DeepCert,yes,2021-08-15,GitHub repository of the first author; not linked from the paper,2026-12-12
+DeepCheck,https://arxiv.org/abs/1807.10439,no,,paper; no public code found,2026-12-12
+DEEPG,https://github.com/eth-sri/deepg,yes,2021-07-15,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DeepGame,https://github.com/TrustAI/DeepGame,yes,2020-12-16,"GitHub repository, description checked",2026-12-12
+DeepJ,https://github.com/uiuc-arc/DeepJ,yes,2021-11-27,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DeepPAC,https://github.com/CAS-LRJ/DeepPAC,yes,2022-10-31,"GitHub repository, description checked",2026-12-12
+DeepPoly,https://github.com/eth-sri/eran,yes,2022-05-30,part of ERAN,2026-12-12
+DeepPrism,https://github.com/Olinvia/DeepPrism,yes,2025-11-11,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DEEPSPLIT,https://github.com/vas-group-imperial/VeriNet,yes,2023-07-02,"part of VeriNet, named in its README",2026-12-12
+DeepT,https://github.com/eth-sri/DeepT,yes,2021-10-03,"GitHub repository, the paper's reference implementation",2026-12-12
+DeepZ,https://github.com/eth-sri/eran,yes,2022-05-30,"part of ERAN, named in its README",2026-12-12
+DeformRS,https://github.com/MotasemAlfarra/DeformRS,yes,2022-02-20,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DensePure,https://github.com/Jayfeather1024/DensePure,yes,2023-01-15,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DetectorGuard,https://github.com/inspire-group/DetectorGuard,yes,2022-07-13,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DFV,https://github.com/less-lab-uva/DFV-Artifact,yes,2023-11-20,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DiffAI,https://github.com/eth-sri/diffai,yes,2021-01-06,GitHub repository,2026-12-12
+DiffSmooth,https://github.com/javyduck/DiffSmooth,yes,2024-04-08,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DLV,https://github.com/VeriDeep/DLV,yes,2018-02-05,"GitHub repository, description checked",2026-12-12
+DNNV,https://github.com/dlshriver/dnnv,yes,2022-08-02,GitHub repository,2026-12-12
+DPA,https://github.com/alevine0/DPA,yes,2022-08-22,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DRF,https://doi.org/10.1609/aaai.v38i14.29504,no,,paper; no public code found,2026-12-12
+DRS,https://github.com/xiasong0501/DRS,yes,2024-12-05,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DSRS,https://github.com/llylly/DSRS,yes,2023-05-16,GitHub repository,2026-12-12
+DSSN,https://github.com/alevine0/smoothingSplittingNoise,yes,2022-08-22,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+DualApp,https://github.com/13luoyu/DualApp,yes,2024-03-14,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+EnCP,https://researchr.org/publication/YangLFSW26,no,,paper; no public code found,2026-12-12
+EnsembleSHAP,https://github.com/Wang-Yanting/EnsembleSHAP,yes,2026-02-26,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+ERAN,https://github.com/eth-sri/eran,yes,2022-05-30,"GitHub repository, description checked",2026-12-12
+ExactLine,https://github.com/95616ARG/SyReNN,yes,2021-09-10,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Fairquant,https://github.com/briankim113/FairQuant-Artifact,yes,2025-02-19,"GitHub repository, the paper's artifact",2026-12-12
+FairSmooth,https://arxiv.org/abs/2206.11423,no,,paper; no public code found,2026-12-12
+FairSquare,https://github.com/sedrews/fairsquare,yes,2018-04-05,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+FAME,https://arxiv.org/abs/2603.10661,no,,paper; no public code found,2026-12-12
+FANC,https://github.com/uiuc-arc/FANC,yes,2026-08-20,GitHub repository of the authors' lab,2026-12-12
+FARE,https://github.com/eth-sri/fare,yes,2023-12-07,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Fast-Lin,https://github.com/huanzhang12/CertifiedReLURobustness,yes,2018-11-29,"GitHub repository, the paper's reference implementation",2026-12-12
+FCert,https://github.com/Wang-Yanting/FCert,yes,2024-04-22,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+FedGMark,https://github.com/Yuxin104/FedGMark,yes,2024-11-12,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Finite Aggregation,https://github.com/wangwenxiao/FiniteAggregation,yes,2023-03-07,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+FROWN,https://github.com/ZhaoyangLyu/FROWN,yes,2020-02-10,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+GAINS,https://github.com/eth-sri/GAINS,yes,2023-03-10,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+GCP-CROWN,https://github.com/Verified-Intelligence/alpha-beta-CROWN,yes,2026-12-09,"part of α,β-CROWN, named in its README",2026-12-12
+GenBaB,https://github.com/Verified-Intelligence/alpha-beta-CROWN,yes,2026-12-09,"part of α,β-CROWN, named in its README",2026-12-12
+GenProve,https://doi.org/10.1145/3453483.3454100,no,,paper; promised code never released (eth-sri/genprove returns 404),2026-12-12
+GeoCert,https://github.com/revbucket/geometric-certificates,yes,2019-11-11,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+GeoLIP,https://github.com/z1w/GeoLIP,yes,2022-10-15,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+GloRo,https://github.com/klasleino/gloro,yes,2025-08-07,GitHub repository,2026-12-12
+GNNCert,https://github.com/XiaFire/GNNCERT,yes,2024-04-04,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+GoTube,https://github.com/DatenVorsprung/GoTube,yes,2023-06-20,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+GPUPoly,https://github.com/eth-sri/ELINA,yes,2023-04-07,GitHub repository,2026-12-12
+GSmooth,https://arxiv.org/abs/2206.04310,no,,paper; no public code found,2026-12-12
+hash bagging,https://github.com/Emiyalzn/ICML22-CRB,yes,2022-09-06,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+HGM,https://github.com/haiphanNJIT/SecureSGD,yes,2021-04-16,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+IBP,https://github.com/google-deepmind/interval-bound-propagation,yes,2019-12-20,GitHub repository,2026-12-12
+INVPROP,https://github.com/Verified-Intelligence/alpha-beta-CROWN,yes,2026-12-09,"part of α,β-CROWN, named in its README",2026-12-12
+IoUCert,https://arxiv.org/abs/2603.03043,no,,paper; no public code found,2026-12-12
+IRS,https://github.com/uiuc-arc/Incremental-DNN-Verification,yes,2024-04-17,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+ISafeC,https://github.com/blliu6/ISafeC,yes,2024-11-19,GitHub repository,2026-12-12
+ISS,https://github.com/roy-ch/Input-Specific-Certification,yes,2021-12-07,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+IVAN,https://github.com/uiuc-focal-lab/IVAN,yes,2023-04-10,"GitHub repository, description checked",2026-12-12
+JuliaReach,https://github.com/JuliaReach,yes,2026-12-10,"GitHub repository, description checked",2026-12-12
+Justified Speculative Control,https://ojs.aaai.org/index.php/AAAI/article/view/12107,no,,paper; no public code found,2026-12-12
+KAN4BC,https://ojs.aaai.org/index.php/AAAI/article/view/32101,no,,paper; no public code found,2026-12-12
+KAN4CBC,https://www.ijcai.org/proceedings/2025/35,no,,paper; no public code found,2026-12-12
+kPoly,https://github.com/eth-sri/eran,yes,2022-05-30,"part of ERAN, named in its README",2026-12-12
+LASSI,https://github.com/eth-sri/lassi,yes,2022-11-04,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+lip-rcp,https://github.com/deel-ai-papers/lip-rcp,yes,2025-05-28,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+LipMIP,https://github.com/revbucket/lipMIP,yes,2022-10-24,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+LipNeXt,https://arxiv.org/abs/2601.18513,no,,paper; no public code found,2026-12-12
+LipSDP,https://github.com/arobey1/LipSDP,yes,2022-03-07,GitHub repository,2026-12-12
+LipSim,https://github.com/SaraGhazanfari/lipsim,yes,2024-02-26,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+LipsLev,https://github.com/LIONS-EPFL/LipsLev,yes,2025-02-19,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+LoFAST,https://proceedings.mlr.press/v235/havens24a.html,no,,paper; no public code found,2026-12-12
+logRASM,https://github.com/LAVA-LAB/logRASM,yes,2025-05-25,GitHub repository named by the CAV 2025 artifact,2026-12-12
+LOT,https://github.com/AI-secure/Layerwise-Orthogonal-Training,yes,2022-10-11,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+LR4BC,https://www.mdpi.com/2227-7390/13/5/848,no,,paper; no public code found,2026-12-12
+LUCID,https://arxiv.org/abs/2502.16519,no,,paper; no public code found,2026-12-12
+MACER,https://github.com/RuntianZ/macer,yes,2020-01-05,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Marabou,https://github.com/NeuralNetworkVerification/Marabou,yes,2026-11-06,"GitHub repository, description checked",2026-12-12
+MaRVeL,https://ddana.net.technion.ac.il/files/2023/04/Maximal_Robust_Neural_Network_Specifications_via_Oracle-guided_Numerical_Optimization.pdf,no,,paper; no public code found,2026-12-12
+MaxLin,https://github.com/xiaoyuanpigo/maxlin,yes,2024-08-04,"GitHub repository, the paper's reference implementation",2026-12-12
+Median Smoothing,https://github.com/Ping-C/CertifiedObjectDetection,yes,2020-10-21,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+MIBP-Cert,https://github.com/t-lorenz/MIBP-Cert,no,2025-10-23,paper; no public code found,2026-12-12
+MIPVerify,https://github.com/vtjeng/MIPVerify.jl,yes,2026-12-07,"GitHub repository, description checked",2026-12-12
+MMCert,https://github.com/Wang-Yanting/MultimodalCertification,yes,2024-04-22,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+MN-BaB,https://github.com/eth-sri/mn-bab,yes,2023-06-08,"GitHub repository, description checked",2026-12-12
+ModelVerification.jl,https://github.com/intelligent-control-lab/ModelVerification.jl,yes,2025-07-21,"GitHub repository, description checked",2026-12-12
+MT-NLP,https://www.ijcai.org/proceedings/2020/64,no,,paper; no public code found,2026-12-12
+MultiGuard,https://github.com/quwenjie/MultiGuard,yes,2022-09-16,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+NBCRL,https://github.com/mxrush129/NBCRL,yes,2025-04-25,GitHub repository,2026-12-12
+NDC,https://github.com/huanranchen/NoisedDiffusionClassifiers,yes,2024-02-02,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+NeuralSAT,https://github.com/dynaroars/neuralsat,yes,2026-08-13,"GitHub repository, description checked",2026-12-12
+NeuralVerification.jl,https://github.com/sisl/NeuralVerification.jl,yes,2025-05-01,"GitHub repository, description checked",2026-12-12
+Neurify,https://github.com/tcwangshiqi-columbia/Neurify,yes,2020-07-09,"GitHub repository, description checked",2026-12-12
+NEURODIFF,https://github.com/pauls658/NeuroDiff-ASE2020-Artifact,yes,2022-02-02,"GitHub repository, the paper's artifact",2026-12-12
+nn-dependability-kit,https://github.com/dependable-ai/nn-dependability-kit,yes,2020-09-02,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+nnenum,https://github.com/stanleybak/nnenum,yes,2026-01-08,"GitHub repository, description checked",2026-12-12
+NNrepair,https://github.com/muhammadusman93/nnrepair,yes,2021-10-11,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+NNV,https://github.com/verivital/nnv,yes,2026-12-02,"GitHub repository, description checked",2026-12-12
+node-aware bi-smoothing,https://arxiv.org/abs/2312.03979,no,,paper; its anonymous code link has expired,2026-12-12
+NPAQ,https://github.com/teobaluta/NPAQ,yes,2025-07-23,"GitHub repository, README names the paper",2026-12-12
+ObjectSeeker,https://github.com/inspire-group/ObjectSeeker,yes,2022-07-13,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+OCSDF,https://github.com/Algue-Rythme/OneClassMetricLearning,yes,2023-07-18,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+OVAL BaB,https://github.com/oval-group/oval-bab,yes,2026-05-08,"GitHub repository, description checked",2026-12-12
+PARADE,https://arxiv.org/abs/2007.12133,no,,paper; no public code found,2026-12-12
+PatchCleanser,https://github.com/inspire-group/PatchCleanser,yes,2023-05-17,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+PatchCURE,https://github.com/inspire-group/PatchCURE,yes,2024-08-03,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+PatchDEMUX,https://github.com/inspire-group/PatchDEMUX,yes,2025-09-01,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+PatchGuard,https://github.com/inspire-group/PatchGuard,yes,2022-07-13,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+PATROL,https://github.com/Henrygwb/rl_robust_minimax,yes,2023-05-29,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+PAVE,https://arxiv.org/abs/2512.20755,no,,paper; no public code found,2026-12-12
+PeregriNN,https://github.com/rcpsl/PeregriNN,yes,2021-05-05,"GitHub repository, description checked",2026-12-12
+PGNNCert,https://github.com/JetRichardLee/PGNNCert,yes,2025-06-16,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+PixelDP,https://github.com/columbia/pixeldp,yes,2019-07-30,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+PointCert,https://github.com/jzhang538/PointCert,yes,2023-04-04,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+PointGuard,https://arxiv.org/abs/2103.03046,no,,paper; no public code found,2026-12-12
+POLAR,https://github.com/ChaoHuang2018/POLAR_Tool,yes,2026-02-13,"GitHub repository of the first author, ATVA 2022",2026-12-12
+POLAR-Express,https://github.com/ChaoHuang2018/POLAR_Tool,yes,2026-02-13,"the POLAR_Tool repository, IEEE TCAD 2024",2026-12-12
+Policy Smoothing,https://arxiv.org/abs/2106.11420,no,,paper; its code link returns 404,2026-12-12
+POPQORN,https://github.com/ZhaoyangLyu/POPQORN,yes,2020-04-24,"GitHub repository, the paper's reference implementation",2026-12-12
+PORE,https://arxiv.org/abs/2303.14601,no,,paper; no public code found,2026-12-12
+PRDNN,https://github.com/95616ARG/PRDNN,yes,2022-02-17,GitHub repository,2026-12-12
+PREPARED,https://doi.org/10.52202/079017-3615,no,,paper; no public code found,2026-12-12
+PRIMA,https://github.com/eth-sri/eran,yes,2022-05-30,part of ERAN,2026-12-12
+ProF,https://github.com/nninjn/ProF,yes,2025-09-26,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Prophecy,https://github.com/safednn-nasa/DNN-Prophecy,yes,2025-11-18,GitHub repository,2026-12-12
+ProRepair,https://arxiv.org/abs/2511.07741,no,,paper; no public code found,2026-12-12
+PROVEN,https://github.com/lilyweng/PROVEN,yes,2018-12-18,"GitHub repository, the paper's reference implementation",2026-12-12
+ProveSound,https://github.com/uiuc-focal-lab/constraintflow,yes,2026-11-26,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+QEBVerif,https://github.com/S3L-official/QEBVerif,yes,2023-12-25,"GitHub repository, description checked",2026-12-12
+QVIP,https://github.com/S3L-official/QVIP,yes,2023-08-25,"GitHub repository, description checked",2026-12-12
+RAB,https://github.com/AI-secure/Robustness-Against-Backdoor-Attacks,yes,2020-03-20,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+RACoon,https://github.com/uiuc-focal-lab/RACoon,yes,2024-07-22,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Randomized Ablation,https://github.com/alevine0/randomizedAblation,yes,2022-08-22,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+RaVeN,https://github.com/uiuc-focal-lab/RaVeN,yes,2024-08-27,"GitHub repository, description checked",2026-12-12
+Reach-SDP,https://github.com/mahyarfazlyab/ReachSDP,yes,2021-01-19,"GitHub repository, description matches the CDC 2020 paper",2026-12-12
+ReachLipBnB,https://github.com/o4lc/ReachLipBnB,yes,2023-05-12,"GitHub repository, the paper's reference implementation",2026-12-12
+ReachNN,https://github.com/JmfanBU/ReachNNStar,yes,2023-03-08,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+ReachNN*,https://github.com/JmfanBU/ReachNNStar,yes,2023-03-08,"GitHub repository of the first author, ATVA 2020 tool paper",2026-12-12
+RefineZono,https://github.com/eth-sri/eran,yes,2022-05-30,"part of ERAN, named in its README",2026-12-12
+REGLO,https://github.com/BU-DEPEND-Lab/REGLO,yes,2023-12-19,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+ReluDiff,https://github.com/pauls658/ReluDiff-ICSE2020-Artifact,yes,2022-02-01,"GitHub repository, the paper's artifact",2026-12-12
+Reluplex,https://github.com/guykatzz/ReluplexCav2017,yes,2020-07-08,"GitHub repository, the CAV 2017 artifact",2026-12-12
+ReluVal,https://github.com/tcwangshiqi-columbia/ReluVal,yes,2019-12-11,"GitHub repository, description checked",2026-12-12
+RF-ProVe,https://github.com/lmarza/ProbVerNet,yes,2026-01-06,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+RNN-ProVe,https://arxiv.org/abs/2605.14758,no,,paper; no public code found,2026-12-12
+Rob-FCP,https://github.com/kangmintong/Rob-FCP,yes,2024-10-24,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+RobEn,https://github.com/ejones313/roben,yes,2021-03-07,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Robustra,https://github.com/llylly/Robustra,yes,2019-09-03,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+ROE,https://github.com/k1rezaei/Run-Off-Election,yes,2023-05-16,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+ROMAX,https://arxiv.org/abs/2109.06795,no,,paper; no public code found,2026-12-12
+RPS,https://github.com/yascho/reliable_conformal_prediction,yes,2025-12-27,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+RS-Del,https://github.com/Dovermore/randomized-deletion,yes,2023-11-02,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+RSCP,https://github.com/Asafgendler/RSCP,yes,2022-02-04,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+RSCP+,https://github.com/Trustworthy-ML-Lab/Provably-Robust-Conformal-Prediction,yes,2024-04-03,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+rtreach,https://github.com/verivital/rtreach,yes,2015-07-12,"GitHub repository, listed on the VeriVITAL software page",2026-12-12
+RVCL,https://github.com/wzekai99/RVCL,yes,2025-11-23,"GitHub repository, the paper's reference implementation",2026-12-12
+S-CROWN,https://github.com/liangling76/certify_snn,yes,2022-10-06,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+S-IBP,https://github.com/liangling76/certify_snn,yes,2022-10-06,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+SABR,https://github.com/eth-sri/sabr,yes,2023-04-21,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+SAFER,https://github.com/lushleaf/Structure-free-certified-NLP,yes,2021-01-27,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+SAIL,https://github.com/uiuc-focal-lab/SAIL,yes,2026-04-15,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+SDP-cert,https://worksheets.codalab.org/worksheets/0x6933b8cdbbfd424584062cdf40865f30/,yes,,CodaLab worksheet linked from the paper,2026-12-12
+SDP-CROWN,https://github.com/Verified-Intelligence/alpha-beta-CROWN,yes,2026-12-09,"part of α,β-CROWN, named in its README",2026-12-12
+SEEV,https://github.com/HongchaoZhang-HZ/SEEV,yes,2026-07-23,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Semantify-NN,https://github.com/JeetMo/Semantify-NN,yes,2020-06-15,"GitHub repository, the paper's reference implementation",2026-12-12
+SmoothMix,https://github.com/jh-jeong/smoothmix,yes,2022-09-27,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+SOC,https://github.com/singlasahil14/SOC,yes,2022-02-20,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+SRLBC,https://doi.org/10.1007/978-3-030-81685-8_22,no,,paper; no public code found,2026-12-12
+SS-DPA,https://github.com/alevine0/DPA,yes,2022-08-22,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+ST-GPA,https://github.com/p-CXTN/ST-GPA,yes,2026-08-30,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+StarV,https://github.com/V2A2/StarV,yes,2026-11-10,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+StatPre,https://doi.org/10.1145/3797151,no,,paper; no public code found,2026-12-12
+StoBatch,https://github.com/haiphanNJIT/StoBatch,yes,2020-09-17,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+TAPS,https://github.com/eth-sri/taps,yes,2023-10-25,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Temporal Aggregation,https://arxiv.org/abs/2302.03684,no,,paper; no public code found,2026-12-12
+Text-CRS,https://github.com/Eyr3/TextCRS,yes,2025-06-29,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+TextGuard,https://github.com/AI-secure/TextGuard,yes,2023-11-07,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Ti-Lin,https://github.com/xiaoyuanpigo/Ti-Lin-Hybrid-Lin,yes,2025-05-03,"GitHub repository, the paper's reference implementation",2026-12-12
+TPC,https://github.com/chuwd19/Point-Cloud-Smoothing,yes,2022-06-16,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Trainify,https://github.com/aptx4869tjx/RL_verification,yes,2022-06-16,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+TrajPAC,https://github.com/ZL-Helios/TrajPAC,yes,2025-10-22,"GitHub repository, the paper's reference implementation",2026-12-12
+TSS,https://github.com/AI-secure/semantic-randomized-smoothing,yes,2022-08-11,GitHub repository,2026-12-12
+UniCR,https://arxiv.org/abs/2207.02152,no,,paper; no public code found,2026-12-12
+UniQQ,https://arxiv.org/abs/2404.01769,no,,paper; no public code found,2026-12-12
+VAE-MDP,https://github.com/florentdelgrange/vae_mdp,yes,2022-07-05,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+VALID,https://github.com/cemde/Domain-Certification,yes,2025-06-22,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Vehicle,https://github.com/vehicle-lang/vehicle,yes,2026-12-12,"GitHub repository, description checked",2026-12-12
+VELM,https://github.com/RU-Automated-Reasoning-Group/VELM,yes,2024-05-17,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+Venus,https://github.com/vas-group-imperial/venus,yes,2021-11-05,"GitHub repository, description checked",2026-12-12
+VeRe,https://conf.researchr.org/details/icse-2024/icse-2024-research-track/50/VeRe-Verification-Guided-Synthesis-for-Repairing-Deep-Neural-Networks,no,,paper; no public code found,2026-12-12
+VeriDou,https://github.com/dynaroars/VeriDou,yes,2026-04-15,"GitHub repository, README names the paper",2026-12-12
+VeriNet,https://github.com/vas-group-imperial/VeriNet,yes,2023-07-02,"GitHub repository, description checked",2026-12-12
+VeriS,https://github.com/dynaroars/VeriS,yes,2026-04-15,"GitHub repository, README names the paper",2026-12-12
+Verisig,https://github.com/Verisig/verisig,yes,2024-09-27,"GitHub repository, description checked",2026-12-12
+VeriStable,https://github.com/veristable/veristable,yes,2023-09-28,"GitHub repository, README names the paper",2026-12-12
+VeriX,https://github.com/NeuralNetworkVerification/VeriX,yes,2026-08-05,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+VerSAILLE,https://github.com/samysweb/NCubeV,yes,2025-11-10,GitHub repository of the paper's verifier N3V (NCubeV),2026-12-12
+VHAGaR,https://arxiv.org/abs/2402.19322,no,,paper; no public code found,2026-12-12
+VRCP,https://github.com/ddv-lab/Verifiably_Robust_CP,yes,2026-07-26,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+VRL,https://github.com/RU-Automated-Reasoning-Group/VRL_CodeReview,yes,2019-04-19,GitHub repository,2026-12-12
+VSRL,https://github.com/jlwu002/VSRL,yes,2025-02-04,GitHub repository,2026-12-12
+WAE-MDP,https://github.com/florentdelgrange/wae_mdp,yes,2025-08-06,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+WordDP,https://aclanthology.org/2021.naacl-main.87,no,,paper; no public code found,2026-12-12
+WraAct,https://github.com/Trusted-System-Lab/WraAct,yes,2026-05-08,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+WraLU,https://github.com/Trusted-System-Lab/WraLU,yes,2025-10-04,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+XGNNCert,https://github.com/JetRichardLee/XGNNCert,yes,2025-02-07,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+ZO-AE-DS,https://github.com/damon-demon/Black-Box-Defense,yes,2023-01-29,"GitHub repository, linked from the paper or naming it in its README",2026-12-12
+"α,β-CROWN",https://github.com/Verified-Intelligence/alpha-beta-CROWN,yes,2026-12-09,"GitHub repository, description checked",2026-12-12
+∂-CROWN,https://arxiv.org/abs/2305.10157,no,,paper; no public code found,2026-12-12

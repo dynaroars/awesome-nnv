@@ -25,7 +25,7 @@
 	<tr{{ if and $page (ge $n $page) }} class="off-page"{{ end }}>
 		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
 		<td class="l pin1"><a href="{{ printf "researchers/%s/" .slug | relURL }}">{{ .name }}</a></td>
-		{{- if $group }}<td class="l pin2">{{ partial "swatch.html" . }} <a href="{{ printf "groups/%s/" .group | relURL }}" title="{{ .group_name }}">{{ cond site.Params.local .group_label_local .group_label }}</a></td>{{ end }}
+		{{- if $group }}<td class="l pin2"><a href="{{ printf "groups/%s/" .group | relURL }}" title="{{ .group_name }}">{{ cond site.Params.local .group_label_local .group_label }}</a></td>{{ end }}
 		<td class="l">{{ if site.Params.local }}{{ partial "flag.html" .country_local }} {{ .institution_local_name }}{{ with .institution_local_via }}<span class="note" title="Institution of {{ . }}, their likely supervisor">*</span>{{ end }}{{ else }}{{ partial "flag.html" .country }} {{ .institution_name }}{{ with .institution_via }}<span class="note" title="Institution of {{ . }}, their likely supervisor">*</span>{{ end }}{{ end }}</td>
 		{{ partial "field-cells.html" (dict "f" .fields "fl" $fl) }}
 		<td class="total good" data-sort="{{ printf "%010.4f" (add (mul .recent_papers 1000.0) .recent_score) }}" data-v0="{{ .recent_papers }}" data-v1="{{ .five_papers }}" data-v2="{{ .papers }}" data-s0="{{ printf "%010.4f" (add (mul .recent_papers 1000.0) .recent_score) }}" data-s1="{{ printf "%010.4f" (add (mul .five_papers 1000.0) .five_score) }}" data-s2="{{ printf "%010.4f" (add (mul .papers 1000.0) .score) }}">{{ .recent_papers }}</td>

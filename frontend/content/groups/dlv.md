@@ -1,4 +1,4 @@
 ---
-title: "DLV / DeepGame"
+title: "Kwiatkowska group"
 key: "dlv"
 ---

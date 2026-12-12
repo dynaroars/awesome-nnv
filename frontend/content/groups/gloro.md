@@ -1,4 +1,4 @@
 ---
-title: "GloRo"
+title: "Fredrikson group"
 key: "gloro"
 ---

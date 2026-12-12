@@ -1,0 +1,1307 @@
+{
+ "(De)Randomized Smoothing": {
+  "url": "https://github.com/alevine0/patchSmoothing",
+  "code": true,
+  "updated": "2022-08-22"
+ },
+ "AdaptDel": {
+  "url": "https://github.com/Dovermore/nlp-smoothing-software",
+  "code": true,
+  "updated": "2025-04-15"
+ },
+ "AGNNCert": {
+  "url": "https://github.com/JetRichardLee/AGNNCert",
+  "code": true,
+  "updated": "2025-02-10"
+ },
+ "AI2": {
+  "url": "https://doi.org/10.1109/sp.2018.00058",
+  "code": false,
+  "updated": ""
+ },
+ "AOL": {
+  "url": "https://github.com/berndprach/AOL",
+  "code": true,
+  "updated": "2022-08-09"
+ },
+ "APRNN": {
+  "url": "https://github.com/95616ARG/APRNN",
+  "code": true,
+  "updated": "2026-02-20"
+ },
+ "ARQ": {
+  "url": "https://github.com/uiuc-arc/ARQ",
+  "code": true,
+  "updated": "2025-09-07"
+ },
+ "ARVerifier": {
+  "url": "https://www.ijcai.org/proceedings/2025/51",
+  "code": false,
+  "updated": ""
+ },
+ "ATKVerifier": {
+  "url": "https://doi.org/10.1007/978-3-032-32526-6_24",
+  "code": false,
+  "updated": ""
+ },
+ "auto_LiRPA": {
+  "url": "https://github.com/Verified-Intelligence/auto_LiRPA",
+  "code": true,
+  "updated": "2026-12-09"
+ },
+ "BagCert": {
+  "url": "https://arxiv.org/abs/2102.04154",
+  "code": false,
+  "updated": ""
+ },
+ "BagFlip": {
+  "url": "https://github.com/ForeverZyh/defend_framework",
+  "code": true,
+  "updated": "2022-12-27"
+ },
+ "BaVerLy": {
+  "url": "https://github.com/Saarts21/BaVerLy",
+  "code": true,
+  "updated": "2025-10-23"
+ },
+ "BCP": {
+  "url": "https://github.com/sungyoon-lee/bcp",
+  "code": true,
+  "updated": "2021-01-27"
+ },
+ "BDD4BNN": {
+  "url": "https://arxiv.org/abs/2103.07224",
+  "code": false,
+  "updated": ""
+ },
+ "BFAVerifier": {
+  "url": "https://github.com/zhangyedi/BFAVerifier",
+  "code": true,
+  "updated": "2025-02-05"
+ },
+ "BICCOS": {
+  "url": "https://github.com/Verified-Intelligence/alpha-beta-CROWN",
+  "code": true,
+  "updated": "2026-12-09"
+ },
+ "BNN-DP": {
+  "url": "https://arxiv.org/abs/2306.10742",
+  "code": false,
+  "updated": ""
+ },
+ "BuFFeT": {
+  "url": "https://doi.org/10.5281/zenodo.19841667",
+  "code": true,
+  "updated": ""
+ },
+ "C-RAG": {
+  "url": "https://github.com/kangmintong/C-RAG",
+  "code": true,
+  "updated": "2024-06-04"
+ },
+ "C-SafeGen": {
+  "url": "https://dblp.org/rec/conf/nips/KangCL25",
+  "code": false,
+  "updated": ""
+ },
+ "CAMP": {
+  "url": "https://github.com/NeuralSec/camp-robust-rl",
+  "code": true,
+  "updated": "2026-05-18"
+ },
+ "CAST": {
+  "url": "https://github.com/Ryndalf/CAST",
+  "code": true,
+  "updated": "2026-11-18"
+ },
+ "CBD": {
+  "url": "https://github.com/zhenxianglance/cbd",
+  "code": true,
+  "updated": "2024-07-28"
+ },
+ "CC-CERT": {
+  "url": "https://arxiv.org/abs/2109.10696",
+  "code": false,
+  "updated": ""
+ },
+ "Center Smoothing": {
+  "url": "https://github.com/aounon/center-smoothing",
+  "code": true,
+  "updated": "2024-02-25"
+ },
+ "Cert-RNN": {
+  "url": "https://doi.org/10.1145/3460120.3484538",
+  "code": false,
+  "updated": ""
+ },
+ "CertiFair": {
+  "url": "https://arxiv.org/abs/2205.09927",
+  "code": false,
+  "updated": ""
+ },
+ "Charon": {
+  "url": "https://github.com/gavlegoat/charon",
+  "code": true,
+  "updated": "2020-03-19"
+ },
+ "CITRUS": {
+  "url": "https://arxiv.org/abs/2405.09176",
+  "code": false,
+  "updated": ""
+ },
+ "CIVET": {
+  "url": "https://github.com/uiuc-focal-lab/civet",
+  "code": true,
+  "updated": "2024-11-22"
+ },
+ "CLAPS": {
+  "url": "https://arxiv.org/abs/2312.01456",
+  "code": false,
+  "updated": ""
+ },
+ "Clip-and-Verify": {
+  "url": "https://github.com/Verified-Intelligence/alpha-beta-CROWN",
+  "code": true,
+  "updated": "2026-12-09"
+ },
+ "ClosedLoopReachability.jl": {
+  "url": "https://github.com/JuliaReach/ClosedLoopReachability.jl",
+  "code": true,
+  "updated": "2026-12-08"
+ },
+ "CNN-Cert": {
+  "url": "https://github.com/IBM/CNN-Cert",
+  "code": true,
+  "updated": "2021-06-23"
+ },
+ "COLEP": {
+  "url": "https://github.com/kangmintong/COLEP",
+  "code": true,
+  "updated": "2024-10-24"
+ },
+ "COMET": {
+  "url": "https://github.com/AishwaryaSivaraman/COMET",
+  "code": true,
+  "updated": "2020-06-14"
+ },
+ "COMMIT": {
+  "url": "https://arxiv.org/abs/2403.02329",
+  "code": false,
+  "updated": ""
+ },
+ "CoMPAQt": {
+  "url": "https://doi.org/10.1145/3763118",
+  "code": false,
+  "updated": ""
+ },
+ "COPA": {
+  "url": "https://github.com/AI-secure/COPA",
+  "code": true,
+  "updated": "2022-04-05"
+ },
+ "CoPur": {
+  "url": "https://github.com/AI-secure/CoPur",
+  "code": true,
+  "updated": "2022-12-07"
+ },
+ "CORA": {
+  "url": "https://github.com/TUMcps/CORA",
+  "code": true,
+  "updated": "2026-06-09"
+ },
+ "CoVeNN": {
+  "url": "https://github.com/hocdot/CoVeNN",
+  "code": true,
+  "updated": "2025-05-19"
+ },
+ "CRAFT": {
+  "url": "https://github.com/eth-sri/craft",
+  "code": true,
+  "updated": "2023-06-02"
+ },
+ "CRC": {
+  "url": "https://github.com/singlasahil14/so-robust",
+  "code": true,
+  "updated": "2020-07-12"
+ },
+ "CRFL": {
+  "url": "https://github.com/AI-secure/CRFL",
+  "code": true,
+  "updated": "2021-08-05"
+ },
+ "CROP": {
+  "url": "https://github.com/AI-secure/CROP",
+  "code": true,
+  "updated": "2022-06-16"
+ },
+ "CROWN": {
+  "url": "https://github.com/Verified-Intelligence/auto_LiRPA",
+  "code": true,
+  "updated": "2026-12-09"
+ },
+ "CROWN-IBP": {
+  "url": "https://github.com/huanzhang12/CROWN-IBP",
+  "code": true,
+  "updated": "2021-06-07"
+ },
+ "CRT": {
+  "url": "https://github.com/singlasahil14/so-robust",
+  "code": true,
+  "updated": "2020-07-12"
+ },
+ "CTBench": {
+  "url": "https://github.com/eth-sri/CTBench",
+  "code": true,
+  "updated": "2026-10-15"
+ },
+ "DeepCert": {
+  "url": "https://github.com/VivianWu0512/DeepCert",
+  "code": true,
+  "updated": "2021-08-15"
+ },
+ "DeepCheck": {
+  "url": "https://arxiv.org/abs/1807.10439",
+  "code": false,
+  "updated": ""
+ },
+ "DEEPG": {
+  "url": "https://github.com/eth-sri/deepg",
+  "code": true,
+  "updated": "2021-07-15"
+ },
+ "DeepGame": {
+  "url": "https://github.com/TrustAI/DeepGame",
+  "code": true,
+  "updated": "2020-12-16"
+ },
+ "DeepJ": {
+  "url": "https://github.com/uiuc-arc/DeepJ",
+  "code": true,
+  "updated": "2021-11-27"
+ },
+ "DeepPAC": {
+  "url": "https://github.com/CAS-LRJ/DeepPAC",
+  "code": true,
+  "updated": "2022-10-31"
+ },
+ "DeepPoly": {
+  "url": "https://github.com/eth-sri/eran",
+  "code": true,
+  "updated": "2022-05-30"
+ },
+ "DeepPrism": {
+  "url": "https://github.com/Olinvia/DeepPrism",
+  "code": true,
+  "updated": "2025-11-11"
+ },
+ "DEEPSPLIT": {
+  "url": "https://github.com/vas-group-imperial/VeriNet",
+  "code": true,
+  "updated": "2023-07-02"
+ },
+ "DeepT": {
+  "url": "https://github.com/eth-sri/DeepT",
+  "code": true,
+  "updated": "2021-10-03"
+ },
+ "DeepZ": {
+  "url": "https://github.com/eth-sri/eran",
+  "code": true,
+  "updated": "2022-05-30"
+ },
+ "DeformRS": {
+  "url": "https://github.com/MotasemAlfarra/DeformRS",
+  "code": true,
+  "updated": "2022-02-20"
+ },
+ "DensePure": {
+  "url": "https://github.com/Jayfeather1024/DensePure",
+  "code": true,
+  "updated": "2023-01-15"
+ },
+ "DetectorGuard": {
+  "url": "https://github.com/inspire-group/DetectorGuard",
+  "code": true,
+  "updated": "2022-07-13"
+ },
+ "DFV": {
+  "url": "https://github.com/less-lab-uva/DFV-Artifact",
+  "code": true,
+  "updated": "2023-11-20"
+ },
+ "DiffAI": {
+  "url": "https://github.com/eth-sri/diffai",
+  "code": true,
+  "updated": "2021-01-06"
+ },
+ "DiffSmooth": {
+  "url": "https://github.com/javyduck/DiffSmooth",
+  "code": true,
+  "updated": "2024-04-08"
+ },
+ "DLV": {
+  "url": "https://github.com/VeriDeep/DLV",
+  "code": true,
+  "updated": "2018-02-05"
+ },
+ "DNNV": {
+  "url": "https://github.com/dlshriver/dnnv",
+  "code": true,
+  "updated": "2022-08-02"
+ },
+ "DPA": {
+  "url": "https://github.com/alevine0/DPA",
+  "code": true,
+  "updated": "2022-08-22"
+ },
+ "DRF": {
+  "url": "https://doi.org/10.1609/aaai.v38i14.29504",
+  "code": false,
+  "updated": ""
+ },
+ "DRS": {
+  "url": "https://github.com/xiasong0501/DRS",
+  "code": true,
+  "updated": "2024-12-05"
+ },
+ "DSRS": {
+  "url": "https://github.com/llylly/DSRS",
+  "code": true,
+  "updated": "2023-05-16"
+ },
+ "DSSN": {
+  "url": "https://github.com/alevine0/smoothingSplittingNoise",
+  "code": true,
+  "updated": "2022-08-22"
+ },
+ "DualApp": {
+  "url": "https://github.com/13luoyu/DualApp",
+  "code": true,
+  "updated": "2024-03-14"
+ },
+ "EnCP": {
+  "url": "https://researchr.org/publication/YangLFSW26",
+  "code": false,
+  "updated": ""
+ },
+ "EnsembleSHAP": {
+  "url": "https://github.com/Wang-Yanting/EnsembleSHAP",
+  "code": true,
+  "updated": "2026-02-26"
+ },
+ "ERAN": {
+  "url": "https://github.com/eth-sri/eran",
+  "code": true,
+  "updated": "2022-05-30"
+ },
+ "ExactLine": {
+  "url": "https://github.com/95616ARG/SyReNN",
+  "code": true,
+  "updated": "2021-09-10"
+ },
+ "Fairquant": {
+  "url": "https://github.com/briankim113/FairQuant-Artifact",
+  "code": true,
+  "updated": "2025-02-19"
+ },
+ "FairSmooth": {
+  "url": "https://arxiv.org/abs/2206.11423",
+  "code": false,
+  "updated": ""
+ },
+ "FairSquare": {
+  "url": "https://github.com/sedrews/fairsquare",
+  "code": true,
+  "updated": "2018-04-05"
+ },
+ "FAME": {
+  "url": "https://arxiv.org/abs/2603.10661",
+  "code": false,
+  "updated": ""
+ },
+ "FANC": {
+  "url": "https://github.com/uiuc-arc/FANC",
+  "code": true,
+  "updated": "2026-08-20"
+ },
+ "FARE": {
+  "url": "https://github.com/eth-sri/fare",
+  "code": true,
+  "updated": "2023-12-07"
+ },
+ "Fast-Lin": {
+  "url": "https://github.com/huanzhang12/CertifiedReLURobustness",
+  "code": true,
+  "updated": "2018-11-29"
+ },
+ "FCert": {
+  "url": "https://github.com/Wang-Yanting/FCert",
+  "code": true,
+  "updated": "2024-04-22"
+ },
+ "FedGMark": {
+  "url": "https://github.com/Yuxin104/FedGMark",
+  "code": true,
+  "updated": "2024-11-12"
+ },
+ "Finite Aggregation": {
+  "url": "https://github.com/wangwenxiao/FiniteAggregation",
+  "code": true,
+  "updated": "2023-03-07"
+ },
+ "FROWN": {
+  "url": "https://github.com/ZhaoyangLyu/FROWN",
+  "code": true,
+  "updated": "2020-02-10"
+ },
+ "GAINS": {
+  "url": "https://github.com/eth-sri/GAINS",
+  "code": true,
+  "updated": "2023-03-10"
+ },
+ "GCP-CROWN": {
+  "url": "https://github.com/Verified-Intelligence/alpha-beta-CROWN",
+  "code": true,
+  "updated": "2026-12-09"
+ },
+ "GenBaB": {
+  "url": "https://github.com/Verified-Intelligence/alpha-beta-CROWN",
+  "code": true,
+  "updated": "2026-12-09"
+ },
+ "GenProve": {
+  "url": "https://doi.org/10.1145/3453483.3454100",
+  "code": false,
+  "updated": ""
+ },
+ "GeoCert": {
+  "url": "https://github.com/revbucket/geometric-certificates",
+  "code": true,
+  "updated": "2019-11-11"
+ },
+ "GeoLIP": {
+  "url": "https://github.com/z1w/GeoLIP",
+  "code": true,
+  "updated": "2022-10-15"
+ },
+ "GloRo": {
+  "url": "https://github.com/klasleino/gloro",
+  "code": true,
+  "updated": "2025-08-07"
+ },
+ "GNNCert": {
+  "url": "https://github.com/XiaFire/GNNCERT",
+  "code": true,
+  "updated": "2024-04-04"
+ },
+ "GoTube": {
+  "url": "https://github.com/DatenVorsprung/GoTube",
+  "code": true,
+  "updated": "2023-06-20"
+ },
+ "GPUPoly": {
+  "url": "https://github.com/eth-sri/ELINA",
+  "code": true,
+  "updated": "2023-04-07"
+ },
+ "GSmooth": {
+  "url": "https://arxiv.org/abs/2206.04310",
+  "code": false,
+  "updated": ""
+ },
+ "hash bagging": {
+  "url": "https://github.com/Emiyalzn/ICML22-CRB",
+  "code": true,
+  "updated": "2022-09-06"
+ },
+ "HGM": {
+  "url": "https://github.com/haiphanNJIT/SecureSGD",
+  "code": true,
+  "updated": "2021-04-16"
+ },
+ "IBP": {
+  "url": "https://github.com/google-deepmind/interval-bound-propagation",
+  "code": true,
+  "updated": "2019-12-20"
+ },
+ "INVPROP": {
+  "url": "https://github.com/Verified-Intelligence/alpha-beta-CROWN",
+  "code": true,
+  "updated": "2026-12-09"
+ },
+ "IoUCert": {
+  "url": "https://arxiv.org/abs/2603.03043",
+  "code": false,
+  "updated": ""
+ },
+ "IRS": {
+  "url": "https://github.com/uiuc-arc/Incremental-DNN-Verification",
+  "code": true,
+  "updated": "2024-04-17"
+ },
+ "ISafeC": {
+  "url": "https://github.com/blliu6/ISafeC",
+  "code": true,
+  "updated": "2024-11-19"
+ },
+ "ISS": {
+  "url": "https://github.com/roy-ch/Input-Specific-Certification",
+  "code": true,
+  "updated": "2021-12-07"
+ },
+ "IVAN": {
+  "url": "https://github.com/uiuc-focal-lab/IVAN",
+  "code": true,
+  "updated": "2023-04-10"
+ },
+ "JuliaReach": {
+  "url": "https://github.com/JuliaReach",
+  "code": true,
+  "updated": "2026-12-10"
+ },
+ "Justified Speculative Control": {
+  "url": "https://ojs.aaai.org/index.php/AAAI/article/view/12107",
+  "code": false,
+  "updated": ""
+ },
+ "KAN4BC": {
+  "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32101",
+  "code": false,
+  "updated": ""
+ },
+ "KAN4CBC": {
+  "url": "https://www.ijcai.org/proceedings/2025/35",
+  "code": false,
+  "updated": ""
+ },
+ "kPoly": {
+  "url": "https://github.com/eth-sri/eran",
+  "code": true,
+  "updated": "2022-05-30"
+ },
+ "LASSI": {
+  "url": "https://github.com/eth-sri/lassi",
+  "code": true,
+  "updated": "2022-11-04"
+ },
+ "lip-rcp": {
+  "url": "https://github.com/deel-ai-papers/lip-rcp",
+  "code": true,
+  "updated": "2025-05-28"
+ },
+ "LipMIP": {
+  "url": "https://github.com/revbucket/lipMIP",
+  "code": true,
+  "updated": "2022-10-24"
+ },
+ "LipNeXt": {
+  "url": "https://arxiv.org/abs/2601.18513",
+  "code": false,
+  "updated": ""
+ },
+ "LipSDP": {
+  "url": "https://github.com/arobey1/LipSDP",
+  "code": true,
+  "updated": "2022-03-07"
+ },
+ "LipSim": {
+  "url": "https://github.com/SaraGhazanfari/lipsim",
+  "code": true,
+  "updated": "2024-02-26"
+ },
+ "LipsLev": {
+  "url": "https://github.com/LIONS-EPFL/LipsLev",
+  "code": true,
+  "updated": "2025-02-19"
+ },
+ "LoFAST": {
+  "url": "https://proceedings.mlr.press/v235/havens24a.html",
+  "code": false,
+  "updated": ""
+ },
+ "logRASM": {
+  "url": "https://github.com/LAVA-LAB/logRASM",
+  "code": true,
+  "updated": "2025-05-25"
+ },
+ "LOT": {
+  "url": "https://github.com/AI-secure/Layerwise-Orthogonal-Training",
+  "code": true,
+  "updated": "2022-10-11"
+ },
+ "LR4BC": {
+  "url": "https://www.mdpi.com/2227-7390/13/5/848",
+  "code": false,
+  "updated": ""
+ },
+ "LUCID": {
+  "url": "https://arxiv.org/abs/2502.16519",
+  "code": false,
+  "updated": ""
+ },
+ "MACER": {
+  "url": "https://github.com/RuntianZ/macer",
+  "code": true,
+  "updated": "2020-01-05"
+ },
+ "Marabou": {
+  "url": "https://github.com/NeuralNetworkVerification/Marabou",
+  "code": true,
+  "updated": "2026-11-06"
+ },
+ "MaRVeL": {
+  "url": "https://ddana.net.technion.ac.il/files/2023/04/Maximal_Robust_Neural_Network_Specifications_via_Oracle-guided_Numerical_Optimization.pdf",
+  "code": false,
+  "updated": ""
+ },
+ "MaxLin": {
+  "url": "https://github.com/xiaoyuanpigo/maxlin",
+  "code": true,
+  "updated": "2024-08-04"
+ },
+ "Median Smoothing": {
+  "url": "https://github.com/Ping-C/CertifiedObjectDetection",
+  "code": true,
+  "updated": "2020-10-21"
+ },
+ "MIBP-Cert": {
+  "url": "https://github.com/t-lorenz/MIBP-Cert",
+  "code": false,
+  "updated": "2025-10-23"
+ },
+ "MIPVerify": {
+  "url": "https://github.com/vtjeng/MIPVerify.jl",
+  "code": true,
+  "updated": "2026-12-07"
+ },
+ "MMCert": {
+  "url": "https://github.com/Wang-Yanting/MultimodalCertification",
+  "code": true,
+  "updated": "2024-04-22"
+ },
+ "MN-BaB": {
+  "url": "https://github.com/eth-sri/mn-bab",
+  "code": true,
+  "updated": "2023-06-08"
+ },
+ "ModelVerification.jl": {
+  "url": "https://github.com/intelligent-control-lab/ModelVerification.jl",
+  "code": true,
+  "updated": "2025-07-21"
+ },
+ "MT-NLP": {
+  "url": "https://www.ijcai.org/proceedings/2020/64",
+  "code": false,
+  "updated": ""
+ },
+ "MultiGuard": {
+  "url": "https://github.com/quwenjie/MultiGuard",
+  "code": true,
+  "updated": "2022-09-16"
+ },
+ "NBCRL": {
+  "url": "https://github.com/mxrush129/NBCRL",
+  "code": true,
+  "updated": "2025-04-25"
+ },
+ "NDC": {
+  "url": "https://github.com/huanranchen/NoisedDiffusionClassifiers",
+  "code": true,
+  "updated": "2024-02-02"
+ },
+ "NeuralSAT": {
+  "url": "https://github.com/dynaroars/neuralsat",
+  "code": true,
+  "updated": "2026-08-13"
+ },
+ "NeuralVerification.jl": {
+  "url": "https://github.com/sisl/NeuralVerification.jl",
+  "code": true,
+  "updated": "2025-05-01"
+ },
+ "Neurify": {
+  "url": "https://github.com/tcwangshiqi-columbia/Neurify",
+  "code": true,
+  "updated": "2020-07-09"
+ },
+ "NEURODIFF": {
+  "url": "https://github.com/pauls658/NeuroDiff-ASE2020-Artifact",
+  "code": true,
+  "updated": "2022-02-02"
+ },
+ "nn-dependability-kit": {
+  "url": "https://github.com/dependable-ai/nn-dependability-kit",
+  "code": true,
+  "updated": "2020-09-02"
+ },
+ "nnenum": {
+  "url": "https://github.com/stanleybak/nnenum",
+  "code": true,
+  "updated": "2026-01-08"
+ },
+ "NNrepair": {
+  "url": "https://github.com/muhammadusman93/nnrepair",
+  "code": true,
+  "updated": "2021-10-11"
+ },
+ "NNV": {
+  "url": "https://github.com/verivital/nnv",
+  "code": true,
+  "updated": "2026-12-02"
+ },
+ "node-aware bi-smoothing": {
+  "url": "https://arxiv.org/abs/2312.03979",
+  "code": false,
+  "updated": ""
+ },
+ "NPAQ": {
+  "url": "https://github.com/teobaluta/NPAQ",
+  "code": true,
+  "updated": "2025-07-23"
+ },
+ "ObjectSeeker": {
+  "url": "https://github.com/inspire-group/ObjectSeeker",
+  "code": true,
+  "updated": "2022-07-13"
+ },
+ "OCSDF": {
+  "url": "https://github.com/Algue-Rythme/OneClassMetricLearning",
+  "code": true,
+  "updated": "2023-07-18"
+ },
+ "OVAL BaB": {
+  "url": "https://github.com/oval-group/oval-bab",
+  "code": true,
+  "updated": "2026-05-08"
+ },
+ "PARADE": {
+  "url": "https://arxiv.org/abs/2007.12133",
+  "code": false,
+  "updated": ""
+ },
+ "PatchCleanser": {
+  "url": "https://github.com/inspire-group/PatchCleanser",
+  "code": true,
+  "updated": "2023-05-17"
+ },
+ "PatchCURE": {
+  "url": "https://github.com/inspire-group/PatchCURE",
+  "code": true,
+  "updated": "2024-08-03"
+ },
+ "PatchDEMUX": {
+  "url": "https://github.com/inspire-group/PatchDEMUX",
+  "code": true,
+  "updated": "2025-09-01"
+ },
+ "PatchGuard": {
+  "url": "https://github.com/inspire-group/PatchGuard",
+  "code": true,
+  "updated": "2022-07-13"
+ },
+ "PATROL": {
+  "url": "https://github.com/Henrygwb/rl_robust_minimax",
+  "code": true,
+  "updated": "2023-05-29"
+ },
+ "PAVE": {
+  "url": "https://arxiv.org/abs/2512.20755",
+  "code": false,
+  "updated": ""
+ },
+ "PeregriNN": {
+  "url": "https://github.com/rcpsl/PeregriNN",
+  "code": true,
+  "updated": "2021-05-05"
+ },
+ "PGNNCert": {
+  "url": "https://github.com/JetRichardLee/PGNNCert",
+  "code": true,
+  "updated": "2025-06-16"
+ },
+ "PixelDP": {
+  "url": "https://github.com/columbia/pixeldp",
+  "code": true,
+  "updated": "2019-07-30"
+ },
+ "PointCert": {
+  "url": "https://github.com/jzhang538/PointCert",
+  "code": true,
+  "updated": "2023-04-04"
+ },
+ "PointGuard": {
+  "url": "https://arxiv.org/abs/2103.03046",
+  "code": false,
+  "updated": ""
+ },
+ "POLAR": {
+  "url": "https://github.com/ChaoHuang2018/POLAR_Tool",
+  "code": true,
+  "updated": "2026-02-13"
+ },
+ "POLAR-Express": {
+  "url": "https://github.com/ChaoHuang2018/POLAR_Tool",
+  "code": true,
+  "updated": "2026-02-13"
+ },
+ "Policy Smoothing": {
+  "url": "https://arxiv.org/abs/2106.11420",
+  "code": false,
+  "updated": ""
+ },
+ "POPQORN": {
+  "url": "https://github.com/ZhaoyangLyu/POPQORN",
+  "code": true,
+  "updated": "2020-04-24"
+ },
+ "PORE": {
+  "url": "https://arxiv.org/abs/2303.14601",
+  "code": false,
+  "updated": ""
+ },
+ "PRDNN": {
+  "url": "https://github.com/95616ARG/PRDNN",
+  "code": true,
+  "updated": "2022-02-17"
+ },
+ "PREPARED": {
+  "url": "https://doi.org/10.52202/079017-3615",
+  "code": false,
+  "updated": ""
+ },
+ "PRIMA": {
+  "url": "https://github.com/eth-sri/eran",
+  "code": true,
+  "updated": "2022-05-30"
+ },
+ "ProF": {
+  "url": "https://github.com/nninjn/ProF",
+  "code": true,
+  "updated": "2025-09-26"
+ },
+ "Prophecy": {
+  "url": "https://github.com/safednn-nasa/DNN-Prophecy",
+  "code": true,
+  "updated": "2025-11-18"
+ },
+ "ProRepair": {
+  "url": "https://arxiv.org/abs/2511.07741",
+  "code": false,
+  "updated": ""
+ },
+ "PROVEN": {
+  "url": "https://github.com/lilyweng/PROVEN",
+  "code": true,
+  "updated": "2018-12-18"
+ },
+ "ProveSound": {
+  "url": "https://github.com/uiuc-focal-lab/constraintflow",
+  "code": true,
+  "updated": "2026-11-26"
+ },
+ "QEBVerif": {
+  "url": "https://github.com/S3L-official/QEBVerif",
+  "code": true,
+  "updated": "2023-12-25"
+ },
+ "QVIP": {
+  "url": "https://github.com/S3L-official/QVIP",
+  "code": true,
+  "updated": "2023-08-25"
+ },
+ "RAB": {
+  "url": "https://github.com/AI-secure/Robustness-Against-Backdoor-Attacks",
+  "code": true,
+  "updated": "2020-03-20"
+ },
+ "RACoon": {
+  "url": "https://github.com/uiuc-focal-lab/RACoon",
+  "code": true,
+  "updated": "2024-07-22"
+ },
+ "Randomized Ablation": {
+  "url": "https://github.com/alevine0/randomizedAblation",
+  "code": true,
+  "updated": "2022-08-22"
+ },
+ "RaVeN": {
+  "url": "https://github.com/uiuc-focal-lab/RaVeN",
+  "code": true,
+  "updated": "2024-08-27"
+ },
+ "Reach-SDP": {
+  "url": "https://github.com/mahyarfazlyab/ReachSDP",
+  "code": true,
+  "updated": "2021-01-19"
+ },
+ "ReachLipBnB": {
+  "url": "https://github.com/o4lc/ReachLipBnB",
+  "code": true,
+  "updated": "2023-05-12"
+ },
+ "ReachNN": {
+  "url": "https://github.com/JmfanBU/ReachNNStar",
+  "code": true,
+  "updated": "2023-03-08"
+ },
+ "ReachNN*": {
+  "url": "https://github.com/JmfanBU/ReachNNStar",
+  "code": true,
+  "updated": "2023-03-08"
+ },
+ "RefineZono": {
+  "url": "https://github.com/eth-sri/eran",
+  "code": true,
+  "updated": "2022-05-30"
+ },
+ "REGLO": {
+  "url": "https://github.com/BU-DEPEND-Lab/REGLO",
+  "code": true,
+  "updated": "2023-12-19"
+ },
+ "ReluDiff": {
+  "url": "https://github.com/pauls658/ReluDiff-ICSE2020-Artifact",
+  "code": true,
+  "updated": "2022-02-01"
+ },
+ "Reluplex": {
+  "url": "https://github.com/guykatzz/ReluplexCav2017",
+  "code": true,
+  "updated": "2020-07-08"
+ },
+ "ReluVal": {
+  "url": "https://github.com/tcwangshiqi-columbia/ReluVal",
+  "code": true,
+  "updated": "2019-12-11"
+ },
+ "RF-ProVe": {
+  "url": "https://github.com/lmarza/ProbVerNet",
+  "code": true,
+  "updated": "2026-01-06"
+ },
+ "RNN-ProVe": {
+  "url": "https://arxiv.org/abs/2605.14758",
+  "code": false,
+  "updated": ""
+ },
+ "Rob-FCP": {
+  "url": "https://github.com/kangmintong/Rob-FCP",
+  "code": true,
+  "updated": "2024-10-24"
+ },
+ "RobEn": {
+  "url": "https://github.com/ejones313/roben",
+  "code": true,
+  "updated": "2021-03-07"
+ },
+ "Robustra": {
+  "url": "https://github.com/llylly/Robustra",
+  "code": true,
+  "updated": "2019-09-03"
+ },
+ "ROE": {
+  "url": "https://github.com/k1rezaei/Run-Off-Election",
+  "code": true,
+  "updated": "2023-05-16"
+ },
+ "ROMAX": {
+  "url": "https://arxiv.org/abs/2109.06795",
+  "code": false,
+  "updated": ""
+ },
+ "RPS": {
+  "url": "https://github.com/yascho/reliable_conformal_prediction",
+  "code": true,
+  "updated": "2025-12-27"
+ },
+ "RS-Del": {
+  "url": "https://github.com/Dovermore/randomized-deletion",
+  "code": true,
+  "updated": "2023-11-02"
+ },
+ "RSCP": {
+  "url": "https://github.com/Asafgendler/RSCP",
+  "code": true,
+  "updated": "2022-02-04"
+ },
+ "RSCP+": {
+  "url": "https://github.com/Trustworthy-ML-Lab/Provably-Robust-Conformal-Prediction",
+  "code": true,
+  "updated": "2024-04-03"
+ },
+ "rtreach": {
+  "url": "https://github.com/verivital/rtreach",
+  "code": true,
+  "updated": "2015-07-12"
+ },
+ "RVCL": {
+  "url": "https://github.com/wzekai99/RVCL",
+  "code": true,
+  "updated": "2025-11-23"
+ },
+ "S-CROWN": {
+  "url": "https://github.com/liangling76/certify_snn",
+  "code": true,
+  "updated": "2022-10-06"
+ },
+ "S-IBP": {
+  "url": "https://github.com/liangling76/certify_snn",
+  "code": true,
+  "updated": "2022-10-06"
+ },
+ "SABR": {
+  "url": "https://github.com/eth-sri/sabr",
+  "code": true,
+  "updated": "2023-04-21"
+ },
+ "SAFER": {
+  "url": "https://github.com/lushleaf/Structure-free-certified-NLP",
+  "code": true,
+  "updated": "2021-01-27"
+ },
+ "SAIL": {
+  "url": "https://github.com/uiuc-focal-lab/SAIL",
+  "code": true,
+  "updated": "2026-04-15"
+ },
+ "SDP-cert": {
+  "url": "https://worksheets.codalab.org/worksheets/0x6933b8cdbbfd424584062cdf40865f30/",
+  "code": true,
+  "updated": ""
+ },
+ "SDP-CROWN": {
+  "url": "https://github.com/Verified-Intelligence/alpha-beta-CROWN",
+  "code": true,
+  "updated": "2026-12-09"
+ },
+ "SEEV": {
+  "url": "https://github.com/HongchaoZhang-HZ/SEEV",
+  "code": true,
+  "updated": "2026-07-23"
+ },
+ "Semantify-NN": {
+  "url": "https://github.com/JeetMo/Semantify-NN",
+  "code": true,
+  "updated": "2020-06-15"
+ },
+ "SmoothMix": {
+  "url": "https://github.com/jh-jeong/smoothmix",
+  "code": true,
+  "updated": "2022-09-27"
+ },
+ "SOC": {
+  "url": "https://github.com/singlasahil14/SOC",
+  "code": true,
+  "updated": "2022-02-20"
+ },
+ "SRLBC": {
+  "url": "https://doi.org/10.1007/978-3-030-81685-8_22",
+  "code": false,
+  "updated": ""
+ },
+ "SS-DPA": {
+  "url": "https://github.com/alevine0/DPA",
+  "code": true,
+  "updated": "2022-08-22"
+ },
+ "ST-GPA": {
+  "url": "https://github.com/p-CXTN/ST-GPA",
+  "code": true,
+  "updated": "2026-08-30"
+ },
+ "StarV": {
+  "url": "https://github.com/V2A2/StarV",
+  "code": true,
+  "updated": "2026-11-10"
+ },
+ "StatPre": {
+  "url": "https://doi.org/10.1145/3797151",
+  "code": false,
+  "updated": ""
+ },
+ "StoBatch": {
+  "url": "https://github.com/haiphanNJIT/StoBatch",
+  "code": true,
+  "updated": "2020-09-17"
+ },
+ "TAPS": {
+  "url": "https://github.com/eth-sri/taps",
+  "code": true,
+  "updated": "2023-10-25"
+ },
+ "Temporal Aggregation": {
+  "url": "https://arxiv.org/abs/2302.03684",
+  "code": false,
+  "updated": ""
+ },
+ "Text-CRS": {
+  "url": "https://github.com/Eyr3/TextCRS",
+  "code": true,
+  "updated": "2025-06-29"
+ },
+ "TextGuard": {
+  "url": "https://github.com/AI-secure/TextGuard",
+  "code": true,
+  "updated": "2023-11-07"
+ },
+ "Ti-Lin": {
+  "url": "https://github.com/xiaoyuanpigo/Ti-Lin-Hybrid-Lin",
+  "code": true,
+  "updated": "2025-05-03"
+ },
+ "TPC": {
+  "url": "https://github.com/chuwd19/Point-Cloud-Smoothing",
+  "code": true,
+  "updated": "2022-06-16"
+ },
+ "Trainify": {
+  "url": "https://github.com/aptx4869tjx/RL_verification",
+  "code": true,
+  "updated": "2022-06-16"
+ },
+ "TrajPAC": {
+  "url": "https://github.com/ZL-Helios/TrajPAC",
+  "code": true,
+  "updated": "2025-10-22"
+ },
+ "TSS": {
+  "url": "https://github.com/AI-secure/semantic-randomized-smoothing",
+  "code": true,
+  "updated": "2022-08-11"
+ },
+ "UniCR": {
+  "url": "https://arxiv.org/abs/2207.02152",
+  "code": false,
+  "updated": ""
+ },
+ "UniQQ": {
+  "url": "https://arxiv.org/abs/2404.01769",
+  "code": false,
+  "updated": ""
+ },
+ "VAE-MDP": {
+  "url": "https://github.com/florentdelgrange/vae_mdp",
+  "code": true,
+  "updated": "2022-07-05"
+ },
+ "VALID": {
+  "url": "https://github.com/cemde/Domain-Certification",
+  "code": true,
+  "updated": "2025-06-22"
+ },
+ "Vehicle": {
+  "url": "https://github.com/vehicle-lang/vehicle",
+  "code": true,
+  "updated": "2026-12-12"
+ },
+ "VELM": {
+  "url": "https://github.com/RU-Automated-Reasoning-Group/VELM",
+  "code": true,
+  "updated": "2024-05-17"
+ },
+ "Venus": {
+  "url": "https://github.com/vas-group-imperial/venus",
+  "code": true,
+  "updated": "2021-11-05"
+ },
+ "VeRe": {
+  "url": "https://conf.researchr.org/details/icse-2024/icse-2024-research-track/50/VeRe-Verification-Guided-Synthesis-for-Repairing-Deep-Neural-Networks",
+  "code": false,
+  "updated": ""
+ },
+ "VeriDou": {
+  "url": "https://github.com/dynaroars/VeriDou",
+  "code": true,
+  "updated": "2026-04-15"
+ },
+ "VeriNet": {
+  "url": "https://github.com/vas-group-imperial/VeriNet",
+  "code": true,
+  "updated": "2023-07-02"
+ },
+ "VeriS": {
+  "url": "https://github.com/dynaroars/VeriS",
+  "code": true,
+  "updated": "2026-04-15"
+ },
+ "Verisig": {
+  "url": "https://github.com/Verisig/verisig",
+  "code": true,
+  "updated": "2024-09-27"
+ },
+ "VeriStable": {
+  "url": "https://github.com/veristable/veristable",
+  "code": true,
+  "updated": "2023-09-28"
+ },
+ "VeriX": {
+  "url": "https://github.com/NeuralNetworkVerification/VeriX",
+  "code": true,
+  "updated": "2026-08-05"
+ },
+ "VerSAILLE": {
+  "url": "https://github.com/samysweb/NCubeV",
+  "code": true,
+  "updated": "2025-11-10"
+ },
+ "VHAGaR": {
+  "url": "https://arxiv.org/abs/2402.19322",
+  "code": false,
+  "updated": ""
+ },
+ "VRCP": {
+  "url": "https://github.com/ddv-lab/Verifiably_Robust_CP",
+  "code": true,
+  "updated": "2026-07-26"
+ },
+ "VRL": {
+  "url": "https://github.com/RU-Automated-Reasoning-Group/VRL_CodeReview",
+  "code": true,
+  "updated": "2019-04-19"
+ },
+ "VSRL": {
+  "url": "https://github.com/jlwu002/VSRL",
+  "code": true,
+  "updated": "2025-02-04"
+ },
+ "WAE-MDP": {
+  "url": "https://github.com/florentdelgrange/wae_mdp",
+  "code": true,
+  "updated": "2025-08-06"
+ },
+ "WordDP": {
+  "url": "https://aclanthology.org/2021.naacl-main.87",
+  "code": false,
+  "updated": ""
+ },
+ "WraAct": {
+  "url": "https://github.com/Trusted-System-Lab/WraAct",
+  "code": true,
+  "updated": "2026-05-08"
+ },
+ "WraLU": {
+  "url": "https://github.com/Trusted-System-Lab/WraLU",
+  "code": true,
+  "updated": "2025-10-04"
+ },
+ "XGNNCert": {
+  "url": "https://github.com/JetRichardLee/XGNNCert",
+  "code": true,
+  "updated": "2025-02-07"
+ },
+ "ZO-AE-DS": {
+  "url": "https://github.com/damon-demon/Black-Box-Defense",
+  "code": true,
+  "updated": "2023-01-29"
+ },
+ "α,β-CROWN": {
+  "url": "https://github.com/Verified-Intelligence/alpha-beta-CROWN",
+  "code": true,
+  "updated": "2026-12-09"
+ },
+ "∂-CROWN": {
+  "url": "https://arxiv.org/abs/2305.10157",
+  "code": false,
+  "updated": ""
+ }
+}

@@ -1,4 +1,4 @@
 ---
-title: "VeRe / ProRepair"
+title: "IS2 Lab"
 key: "vere"
 ---

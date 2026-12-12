@@ -1,4 +1,4 @@
 ---
-title: "Marabou"
+title: "Katz Lab"
 key: "marabou"
 ---
