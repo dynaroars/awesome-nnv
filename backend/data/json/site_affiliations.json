@@ -1200,7 +1200,7 @@
   "paper": "carlini2023certified"
  },
  "minhui-xue": {
-  "institution": "Data61, CSIRO",
+  "institution": "CSIRO",
   "year": 2026,
   "venue": "NeurIPS",
   "paper": "zhao2026cast"
@@ -1592,8 +1592,8 @@
  "soroush-h-zargarbashi": {
   "institution": "CISPA",
   "year": 2026,
-  "venue": "ICML",
-  "paper": "zargarbashi2026front"
+  "venue": "NeurIPS",
+  "paper": "zargarbashi2026should"
  },
  "stefan-leue": {
   "institution": "University of Konstanz",

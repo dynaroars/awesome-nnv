@@ -454,7 +454,7 @@
        "room": "Hall C1",
        "when": "Wed 9 Dec, 10:00–13:00",
        "zone": "Atlanta time",
-       "total": 1523
+       "total": 1522
       }
      ],
      "multi": true,
@@ -1127,7 +1127,7 @@
        "room": "Hall C1",
        "when": "Wed 9 Dec, 10:00–13:00",
        "zone": "Atlanta time",
-       "total": 1523
+       "total": 1522
       }
      ],
      "multi": true,
@@ -1485,7 +1485,7 @@
        "room": "Hall C1",
        "when": "Wed 9 Dec, 10:00–13:00",
        "zone": "Atlanta time",
-       "total": 1523
+       "total": 1522
       }
      ],
      "multi": true,
@@ -1515,8 +1515,8 @@
      "tags": [],
      "authors": [
       {
-       "name": "Sayed Soroush Haj Zargarbashi",
-       "slug": ""
+       "name": "Soroush H. Zargarbashi",
+       "slug": "soroush-h-zargarbashi"
       },
       {
        "name": "Mohammad Sadegh Akhondzadeh",
@@ -1710,7 +1710,7 @@
        "room": "Hall C1",
        "when": "Fri 11 Dec, 16:30–19:30",
        "zone": "Atlanta time",
-       "total": 1523
+       "total": 1522
       }
      ],
      "multi": true,
@@ -1820,8 +1820,8 @@
        "tags": [],
        "authors": [
         {
-         "name": "Sayed Soroush Haj Zargarbashi",
-         "slug": ""
+         "name": "Soroush H. Zargarbashi",
+         "slug": "soroush-h-zargarbashi"
         },
         {
          "name": "Mohammad Sadegh Akhondzadeh",
@@ -3210,7 +3210,7 @@
      "name": "Atlanta",
      "city": "Atlanta",
      "flag": "US",
-     "total": 1523,
+     "total": 1522,
      "label": "NeurIPS 2026",
      "papers": [
       {
@@ -3275,7 +3275,7 @@
          "room": "Hall C1",
          "when": "Wed 9 Dec, 10:00–13:00",
          "zone": "Atlanta time",
-         "total": 1523
+         "total": 1522
         }
        ],
        "multi": true,
@@ -3339,7 +3339,7 @@
          "room": "Hall C1",
          "when": "Wed 9 Dec, 10:00–13:00",
          "zone": "Atlanta time",
-         "total": 1523
+         "total": 1522
         }
        ],
        "multi": true,
@@ -3400,7 +3400,7 @@
          "room": "Hall C1",
          "when": "Wed 9 Dec, 10:00–13:00",
          "zone": "Atlanta time",
-         "total": 1523
+         "total": 1522
         }
        ],
        "multi": true,
@@ -3456,7 +3456,7 @@
          "room": "Hall C1",
          "when": "Fri 11 Dec, 16:30–19:30",
          "zone": "Atlanta time",
-         "total": 1523
+         "total": 1522
         }
        ],
        "multi": true,
@@ -86241,5 +86241,5 @@
    "late": ""
   }
  ],
- "generated": "2026-11-30"
+ "generated": "2026-12-13"
 }

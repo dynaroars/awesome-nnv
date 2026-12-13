@@ -70,7 +70,7 @@ yes,russ-tedrake,Russ Tedrake,73/1296,,mipverify,faculty,Massachusetts Institute
 yes,fu-song,Fu Song,09/10016,,fu-song,faculty,"Institute of Software, Chinese Academy of Sciences",ISCAS,,,"seed list, Claude 2026-11-26"
 yes,yuhao-mao,Yuhao Mao,245/5901,,eran,student,ETH Zurich,ETH Zurich,,current post,"tracked at the maintainer's request, 2026-11-26"
 yes,mark-niklas-muller,Mark Niklas Müller,287/4254,,eran,industry,LogicStar AI,LogicStar AI,,current post,"tracked at the maintainer's request, 2026-11-26"
-yes,hai-duong,Hai Duong,322/8139,,neuralsat,researcher,George Mason University,GMU,,current post,"tracked at the maintainer's request, 2026-11-26"
+yes,hai-duong,Hai Duong,322/8139;322/8139-2,,neuralsat,researcher,George Mason University,GMU,,current post,"tracked at the maintainer's request, 2026-11-26; dblp moved his 2025-26 papers (NeuralSAT CAV 2025, NeurIPS 2025, CVPR 2026, FSE 2026, all with ThanhVu Nguyen) to a second record 322/8139-2, added 2026-12-13"
 yes,shiqi-wang,Shiqi Wang,58/9145-2,,abcrown,industry,,,,"current post and group (β-CROWN, ReluVal, Neurify)","tracked at the maintainer's request, 2026-11-26"
 yes,anan-kabaha,Anan Kabaha,329/4874,,drachsler-cohen,student,Technion,Technion,,current post,"tracked at the maintainer's request, 2026-11-26"
 yes,thanh-le,Thanh Le,230/9643;61/7969,Thanh Tien Le,neuralsat,researcher,"National Institute of Information and Communications Technology (NICT), Japan",NICT,https://thanhle.xyz,,"the maintainer, tracked at their request, 2026-11-26; dblp pid 61/7969 is the unresolved Thanh Le: its NNV paper (CVPR 2026, dual perturbations) is theirs; re-check new NNV papers there; post from thanhle.xyz (researcher, Wireless Systems Laboratory, NICT, Japan, since 05/2025), 2026-11-26; dblp still lists NII"
