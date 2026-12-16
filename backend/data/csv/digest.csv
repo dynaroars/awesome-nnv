@@ -712,3 +712,4 @@ emsoft,2019,Safety Verification of Cyber-Physical Systems with Reinforcement Lea
 kdd,2019,Certifiable Robustness and Robust Training for Graph Convolutional Networks,,,,,,2026-11-27
 icml,2022,On Collective Robustness of Bagging Against Data Poisoning,,,"Certifies general bagging collectively against global data poisoning by solving a binary integer linear program for the maximum number of simultaneously changed predictions, bounds the tolerable poison budget for vanilla bagging, and proposes hash bagging, a deterministic hash-based subsampling that improves robustness almost for free.",https://arxiv.org/abs/2205.13176,"2026-11-28 (Claude, from the abstract)",2026-11-27
 oopsla,2019,Probabilistic verification of fairness properties via concentration,,,,,,2026-11-27
+emnlp,2026,CRICO: A Certified Robustness Framework via Input-Dependent Covariance Optimization,,,,,,2026-12-16

@@ -1113,6 +1113,53 @@
   "tracked": true
  },
  {
+  "id": "guo2026crico",
+  "key": "conf/emnlp/GuoLWSLL26",
+  "date": "2026-11",
+  "venue": "emnlp",
+  "venue_name": "EMNLP",
+  "year": 2026,
+  "field": "nlp",
+  "title": "CRICO: A Certified Robustness Framework via Input-Dependent Covariance Optimization",
+  "url": "https://dblp.org/rec/conf/emnlp/GuoLWSLL26",
+  "citations": null,
+  "arxiv": "",
+  "source": "dblp.org",
+  "unofficial": false,
+  "issue": "",
+  "area": "probabilistic",
+  "area_name": "Probabilistic certification",
+  "tags": [],
+  "authors": [
+   {
+    "name": "Shudi Guo",
+    "slug": ""
+   },
+   {
+    "name": "Bin Liu",
+    "slug": ""
+   },
+   {
+    "name": "Shihai Wang",
+    "slug": ""
+   },
+   {
+    "name": "Tengfei Shi",
+    "slug": ""
+   },
+   {
+    "name": "Yu Liu",
+    "slug": ""
+   },
+   {
+    "name": "Haoran Li",
+    "slug": ""
+   }
+  ],
+  "pres": "",
+  "tracked": false
+ },
+ {
   "id": "massena2026fast",
   "key": "conf/eccv/MassenaFMS26",
   "date": "2026-10",

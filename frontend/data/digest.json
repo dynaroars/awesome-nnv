@@ -2,6 +2,150 @@
  "first_year": 2017,
  "months": [
   {
+   "month": "2026-11",
+   "label": "November 2026",
+   "in_progress": false,
+   "intro": "",
+   "papers": [
+    {
+     "id": "guo2026crico",
+     "key": "conf/emnlp/GuoLWSLL26",
+     "date": "2026-11",
+     "venue": "emnlp",
+     "venue_name": "EMNLP",
+     "year": 2026,
+     "field": "nlp",
+     "title": "CRICO: A Certified Robustness Framework via Input-Dependent Covariance Optimization",
+     "url": "https://dblp.org/rec/conf/emnlp/GuoLWSLL26",
+     "citations": null,
+     "arxiv": "",
+     "source": "dblp.org",
+     "unofficial": false,
+     "issue": "",
+     "area": "probabilistic",
+     "area_name": "Probabilistic certification",
+     "tags": [],
+     "authors": [
+      {
+       "name": "Shudi Guo",
+       "slug": ""
+      },
+      {
+       "name": "Bin Liu",
+       "slug": ""
+      },
+      {
+       "name": "Shihai Wang",
+       "slug": ""
+      },
+      {
+       "name": "Tengfei Shi",
+       "slug": ""
+      },
+      {
+       "name": "Yu Liu",
+       "slug": ""
+      },
+      {
+       "name": "Haoran Li",
+       "slug": ""
+      }
+     ],
+     "pres": "",
+     "tracked": false,
+     "summary": "",
+     "basis": "",
+     "by_conf": true,
+     "accepted": "2026-11-01",
+     "approx": true,
+     "cycle": "",
+     "accepted_source": "",
+     "late": "2026-12-16"
+    }
+   ],
+   "count": 1,
+   "by_conf": 1,
+   "groups": [
+    {
+     "name": "EMNLP 2026",
+     "city": "",
+     "flag": "",
+     "total": 0,
+     "label": "EMNLP 2026",
+     "papers": [
+      {
+       "id": "guo2026crico",
+       "key": "conf/emnlp/GuoLWSLL26",
+       "date": "2026-11",
+       "venue": "emnlp",
+       "venue_name": "EMNLP",
+       "year": 2026,
+       "field": "nlp",
+       "title": "CRICO: A Certified Robustness Framework via Input-Dependent Covariance Optimization",
+       "url": "https://dblp.org/rec/conf/emnlp/GuoLWSLL26",
+       "citations": null,
+       "arxiv": "",
+       "source": "dblp.org",
+       "unofficial": false,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [],
+       "authors": [
+        {
+         "name": "Shudi Guo",
+         "slug": ""
+        },
+        {
+         "name": "Bin Liu",
+         "slug": ""
+        },
+        {
+         "name": "Shihai Wang",
+         "slug": ""
+        },
+        {
+         "name": "Tengfei Shi",
+         "slug": ""
+        },
+        {
+         "name": "Yu Liu",
+         "slug": ""
+        },
+        {
+         "name": "Haoran Li",
+         "slug": ""
+        }
+       ],
+       "pres": "",
+       "tracked": false,
+       "summary": "",
+       "basis": "",
+       "by_conf": true,
+       "accepted": "2026-11-01",
+       "approx": true,
+       "cycle": "",
+       "accepted_source": "",
+       "late": "2026-12-16"
+      }
+     ]
+    }
+   ],
+   "venues": [
+    "EMNLP 2026"
+   ],
+   "vlist": [
+    {
+     "key": "emnlp",
+     "name": "EMNLP",
+     "year": 2026,
+     "n": 1,
+     "logo": "img/venues/emnlp.png"
+    }
+   ],
+   "summarised": 0
+  },
+  {
    "month": "2026-10",
    "label": "October 2026",
    "in_progress": false,
@@ -84506,6 +84650,7 @@
   {
    "year": "2026",
    "months": [
+    "2026-11",
     "2026-10",
     "2026-09",
     "2026-08",
@@ -84517,7 +84662,7 @@
     "2026-02",
     "2026-01"
    ],
-   "count": 81
+   "count": 82
   },
   {
    "year": "2025",
@@ -85239,6 +85384,61 @@
    "cycle": "",
    "accepted_source": "",
    "late": ""
+  },
+  {
+   "id": "guo2026crico",
+   "key": "conf/emnlp/GuoLWSLL26",
+   "date": "2026-11",
+   "venue": "emnlp",
+   "venue_name": "EMNLP",
+   "year": 2026,
+   "field": "nlp",
+   "title": "CRICO: A Certified Robustness Framework via Input-Dependent Covariance Optimization",
+   "url": "https://dblp.org/rec/conf/emnlp/GuoLWSLL26",
+   "citations": null,
+   "arxiv": "",
+   "source": "dblp.org",
+   "unofficial": false,
+   "issue": "",
+   "area": "probabilistic",
+   "area_name": "Probabilistic certification",
+   "tags": [],
+   "authors": [
+    {
+     "name": "Shudi Guo",
+     "slug": ""
+    },
+    {
+     "name": "Bin Liu",
+     "slug": ""
+    },
+    {
+     "name": "Shihai Wang",
+     "slug": ""
+    },
+    {
+     "name": "Tengfei Shi",
+     "slug": ""
+    },
+    {
+     "name": "Yu Liu",
+     "slug": ""
+    },
+    {
+     "name": "Haoran Li",
+     "slug": ""
+    }
+   ],
+   "pres": "",
+   "tracked": false,
+   "summary": "",
+   "basis": "",
+   "by_conf": true,
+   "accepted": "2026-11-01",
+   "approx": true,
+   "cycle": "",
+   "accepted_source": "",
+   "late": "2026-12-16"
   },
   {
    "id": "jia2019certified",
@@ -86241,5 +86441,5 @@
    "late": ""
   }
  ],
- "generated": "2026-12-13"
+ "generated": "2026-12-16"
 }

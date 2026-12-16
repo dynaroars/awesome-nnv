@@ -31259,10 +31259,10 @@
   "full_name": "Conference on Empirical Methods in Natural Language Processing",
   "field": "nlp",
   "field_name": "NLP",
-  "papers": 6,
+  "papers": 7,
   "citations": 0,
   "venues": {
-   "emnlp": 6
+   "emnlp": 7
   },
   "fields": {
    "ml": 0,
@@ -31273,7 +31273,7 @@
    "ai": 0,
    "sec": 0,
    "ro": 0,
-   "nlp": 6,
+   "nlp": 7,
    "da": 0,
    "dm": 0,
    "emb": 0
@@ -31281,7 +31281,7 @@
   "areas": {
    "complete": 0,
    "bounds": 0,
-   "probabilistic": 2,
+   "probabilistic": 3,
    "training": 3,
    "repair": 0,
    "explanations": 0,
@@ -31303,7 +31303,7 @@
    "2023": 0,
    "2024": 0,
    "2025": 1,
-   "2026": 0,
+   "2026": 1,
    "2027": 0
   },
   "all_years": {
@@ -31320,11 +31320,57 @@
    "2027": 0
   },
   "all_papers": 10766,
-  "share": 0.06,
+  "share": 0.07,
   "missing": [],
   "not_held": [],
   "researchers": [],
   "paper_list": [
+   {
+    "id": "guo2026crico",
+    "key": "conf/emnlp/GuoLWSLL26",
+    "date": "2026-11",
+    "venue": "emnlp",
+    "venue_name": "EMNLP",
+    "year": 2026,
+    "field": "nlp",
+    "title": "CRICO: A Certified Robustness Framework via Input-Dependent Covariance Optimization",
+    "url": "https://dblp.org/rec/conf/emnlp/GuoLWSLL26",
+    "citations": null,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "probabilistic",
+    "area_name": "Probabilistic certification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Shudi Guo",
+      "slug": ""
+     },
+     {
+      "name": "Bin Liu",
+      "slug": ""
+     },
+     {
+      "name": "Shihai Wang",
+      "slug": ""
+     },
+     {
+      "name": "Tengfei Shi",
+      "slug": ""
+     },
+     {
+      "name": "Yu Liu",
+      "slug": ""
+     },
+     {
+      "name": "Haoran Li",
+      "slug": ""
+     }
+    ],
+    "pres": ""
+   },
    {
     "id": "seferis2025randomized",
     "key": "conf/emnlp/SeferisWKBC25",
@@ -31570,7 +31616,7 @@
     "pres": ""
    }
   ],
-  "panel": "<svg class=\"chart mini\" viewBox=\"0 0 240 96\" role=\"img\" aria-label=\"EMNLP: NNV papers per year\"><line class=\"grid\" x1=\"22\" y1=\"8\" x2=\"234\" y2=\"8\"/><text x=\"18\" y=\"12\" text-anchor=\"end\">4</text><line class=\"axis\" x1=\"22\" y1=\"78\" x2=\"234\" y2=\"78\"/><text x=\"18\" y=\"82\" text-anchor=\"end\">0</text><rect class=\"hit\" x=\"22.0\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2017: 0 of 316 papers (0.0%)</title></rect><rect class=\"hit\" x=\"41.3\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2018: 0 of 533 papers (0.0%)</title></rect><path class=\"ar-nlp\" d=\"M64.2,78 V45.5 Q64.2,43.0 66.7,43.0 H73.7 Q76.2,43.0 76.2,45.5 V78 Z\"/><rect class=\"hit\" x=\"60.5\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2019: 2 of 668 papers (0.3%)</title></rect><rect class=\"hit\" x=\"79.8\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2020: 0 of 750 papers (0.0%)</title></rect><path class=\"ar-nlp\" d=\"M102.8,78 V28.0 Q102.8,25.5 105.3,25.5 H112.2 Q114.7,25.5 114.7,28.0 V78 Z\"/><rect class=\"hit\" x=\"99.1\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2021: 3 of 845 papers (0.4%)</title></rect><rect class=\"hit\" x=\"118.4\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2022: 0 of 828 papers (0.0%)</title></rect><rect class=\"hit\" x=\"137.6\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2023: 0 of 1,046 papers (0.0%)</title></rect><rect class=\"hit\" x=\"156.9\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2024: 0 of 1,267 papers (0.0%)</title></rect><path class=\"ar-nlp\" d=\"M179.8,78 V63.0 Q179.8,60.5 182.3,60.5 H189.3 Q191.8,60.5 191.8,63.0 V78 Z\"/><rect class=\"hit\" x=\"176.2\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2025: 1 of 1,809 papers (0.1%)</title></rect><rect class=\"hit\" x=\"195.5\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2026: 0 of 2,704 papers (0.0%)</title></rect><rect class=\"hit\" x=\"214.7\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2027: 0 of 0 papers</title></rect><text x=\"31.6\" y=\"92\" text-anchor=\"middle\">2017</text><text x=\"224.4\" y=\"92\" text-anchor=\"middle\">2027</text></svg>",
+  "panel": "<svg class=\"chart mini\" viewBox=\"0 0 240 96\" role=\"img\" aria-label=\"EMNLP: NNV papers per year\"><line class=\"grid\" x1=\"22\" y1=\"8\" x2=\"234\" y2=\"8\"/><text x=\"18\" y=\"12\" text-anchor=\"end\">4</text><line class=\"axis\" x1=\"22\" y1=\"78\" x2=\"234\" y2=\"78\"/><text x=\"18\" y=\"82\" text-anchor=\"end\">0</text><rect class=\"hit\" x=\"22.0\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2017: 0 of 316 papers (0.0%)</title></rect><rect class=\"hit\" x=\"41.3\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2018: 0 of 533 papers (0.0%)</title></rect><path class=\"ar-nlp\" d=\"M64.2,78 V45.5 Q64.2,43.0 66.7,43.0 H73.7 Q76.2,43.0 76.2,45.5 V78 Z\"/><rect class=\"hit\" x=\"60.5\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2019: 2 of 668 papers (0.3%)</title></rect><rect class=\"hit\" x=\"79.8\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2020: 0 of 750 papers (0.0%)</title></rect><path class=\"ar-nlp\" d=\"M102.8,78 V28.0 Q102.8,25.5 105.3,25.5 H112.2 Q114.7,25.5 114.7,28.0 V78 Z\"/><rect class=\"hit\" x=\"99.1\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2021: 3 of 845 papers (0.4%)</title></rect><rect class=\"hit\" x=\"118.4\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2022: 0 of 828 papers (0.0%)</title></rect><rect class=\"hit\" x=\"137.6\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2023: 0 of 1,046 papers (0.0%)</title></rect><rect class=\"hit\" x=\"156.9\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2024: 0 of 1,267 papers (0.0%)</title></rect><path class=\"ar-nlp\" d=\"M179.8,78 V63.0 Q179.8,60.5 182.3,60.5 H189.3 Q191.8,60.5 191.8,63.0 V78 Z\"/><rect class=\"hit\" x=\"176.2\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2025: 1 of 1,809 papers (0.1%)</title></rect><path class=\"ar-nlp\" d=\"M199.1,78 V63.0 Q199.1,60.5 201.6,60.5 H208.6 Q211.1,60.5 211.1,63.0 V78 Z\"/><rect class=\"hit\" x=\"195.5\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2026: 1 of 2,704 papers (0.0%)</title></rect><rect class=\"hit\" x=\"214.7\" y=\"8\" width=\"19.3\" height=\"70\"><title>EMNLP 2027: 0 of 0 papers</title></rect><text x=\"31.6\" y=\"92\" text-anchor=\"middle\">2017</text><text x=\"224.4\" y=\"92\" text-anchor=\"middle\">2027</text></svg>",
   "panel_top": 4
  },
  {
