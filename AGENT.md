@@ -77,10 +77,20 @@ The top level holds only `backend/`, `frontend/`, `README.md`, `makefile`, `AGEN
     scale in bold on top), a "Builds on" line (the established technique the paper extends and its own addition) and
     the experimental result under it, from the columns `input`, `output`, `network`, `scale`, `method`, `result` of
     `digest.csv` (the maintainer's request of 2026-12-18); a paper without them shows its one-line `summary`. The six
-    fields of the 20 ICLR 2027 papers were read from their PDFs, not their abstracts, and every number was checked
-    against the paper's text by a second reading: state only what the paper states ("not stated" otherwise), the
-    threat model as the input property, the verified or certified property as the output property, the scale as
-    numbers (parameters, layers, widths) or model names, never a size judgement.
+    fields of the 20 ICLR 2027 papers were read from their PDFs, not their abstracts, and audited against the raw
+    paper text: state only what the paper states ("not stated" otherwise), the threat model as the input property,
+    the verified or certified property as the output property, the scale as numbers (parameters, layers, widths) or
+    model names, never a size judgement. The other five fields and the topic TLDRs use concise American-English prose
+    and standard NNV terminology directly from the raw papers (`ℓ0`/`ℓ1`/`ℓ2`/`ℓ∞`/`ℓp`, `W[1]-hard`, `f-divergence`,
+    `top-1`, `8-bit`, `LUT6`, exact method/baseline/benchmark names), without math formulas, benchmark-table number
+    dumps, or verbose verbal-fraction substitutes; the scale line and the review scores keep their numbers. Keep
+    strict column separation (no repeating scale in network, no method mechanics in output, no meta-commentary). One
+    concrete NNV phrase per field is wrapped in `**...**` and rendered as a highlight (`markdownify`, `strong` in
+    `.digest-facts` and `.digest-result`). When a topic-grouped month also fills `short`, `params` and `params_note`
+    in `digest.csv`, `charts.scale_bars` renders a log-scale horizontal bar chart of the largest verified or certified
+    network per paper (colored by primary area, clicking a bar opens its topic dropdown and jumps to the paper) beside
+    the topic pie chart in `.fig-row.digest-charts` (hollow bar for LUT6 circuits, dashed marker for partial-block LLM
+    enclosures).
   - `fetch_pdfs.py` (`make pdfs`): a PDF of every NNV paper in `backend/data/pdf/<area>/<paper id>.pdf` (git-ignored;
     the area is the primary area, the id the Scholar-style id). Copied from the maintainer's `~/Area/llmwiki/raw` when
     a PDF there has the paper's title on its first page (matched by title, never by file name: ids clash), downloaded

@@ -897,3 +897,18 @@ document.addEventListener("click", function (e) {
 	x.hidden = !x.hidden;
 	b.textContent = x.hidden ? b.dataset.t : "less";
 });
+
+(function () {
+	function open(h) {
+		var el = h ? document.getElementById(decodeURIComponent(h.slice(1))) : null;
+		var d = el && el.closest("details");
+		if (d) d.open = true;
+		if (el) el.scrollIntoView({ block: "center" });
+	}
+	open(location.hash);
+	window.addEventListener("hashchange", function () { open(location.hash); });
+	document.addEventListener("click", function (e) {
+		var a = e.target.closest && e.target.closest("a.scale-item");
+		if (a) open(a.getAttribute("href"));
+	});
+})();

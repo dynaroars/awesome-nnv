@@ -857,47 +857,47 @@ td.tools a, td.tools sup { white-space: nowrap ; }
 .chart.pie:has(.pie-item:hover, .pie-item:focus-visible, .pie-item.hl) .pie-item:not(:hover):not(:focus-visible):not(.hl) { opacity: 0.25 ; }
 .chart.pie .pie-item:hover .leader, .chart.pie .pie-item:focus-visible .leader, .chart.pie .pie-item.hl .leader { stroke: var(--chart-value) ; }
 .chart.pie .pie-item:hover .pie-label, .chart.pie .pie-item:focus-visible .pie-label, .chart.pie .pie-item.hl .pie-label { fill: var(--chart-value) ; font-weight: 600 ; }
-.chart.pie .pie-probabilistic .slice { fill: #257de0 ; }
-.chart.pie .pie-training .slice { fill: #f47230 ; }
-.chart.pie .pie-control .slice { fill: #00b894 ; }
-.chart.pie .pie-bounds .slice { fill: #f2a600 ; }
-.chart.pie .pie-other .slice { fill: #ee7fac ; }
-.chart.pie .pie-complete .slice { fill: #008a17 ; }
-.chart.pie .pie-explanations .slice { fill: #6a4ce2 ; }
-.chart.pie .pie-architectures .slice { fill: #257de0 ; }
-.chart.pie .pie-relational .slice { fill: #ec4647 ; }
-.chart.pie .pie-inputs .slice { fill: #f47230 ; }
-.chart.pie .pie-quantized .slice { fill: #00b894 ; }
-.chart.pie .pie-repair .slice { fill: #f2a600 ; }
-.chart.pie .pie-outputs .slice { fill: #ee7fac ; }
+.chart.pie .pie-probabilistic .slice, .chart.scale .pie-probabilistic .bar { fill: #257de0 ; }
+.chart.pie .pie-training .slice, .chart.scale .pie-training .bar { fill: #f47230 ; }
+.chart.pie .pie-control .slice, .chart.scale .pie-control .bar { fill: #00b894 ; }
+.chart.pie .pie-bounds .slice, .chart.scale .pie-bounds .bar { fill: #f2a600 ; }
+.chart.pie .pie-other .slice, .chart.scale .pie-other .bar { fill: #ee7fac ; }
+.chart.pie .pie-complete .slice, .chart.scale .pie-complete .bar { fill: #008a17 ; }
+.chart.pie .pie-explanations .slice, .chart.scale .pie-explanations .bar { fill: #6a4ce2 ; }
+.chart.pie .pie-architectures .slice, .chart.scale .pie-architectures .bar { fill: #257de0 ; }
+.chart.pie .pie-relational .slice, .chart.scale .pie-relational .bar { fill: #ec4647 ; }
+.chart.pie .pie-inputs .slice, .chart.scale .pie-inputs .bar { fill: #f47230 ; }
+.chart.pie .pie-quantized .slice, .chart.scale .pie-quantized .bar { fill: #00b894 ; }
+.chart.pie .pie-repair .slice, .chart.scale .pie-repair .bar { fill: #f2a600 ; }
+.chart.pie .pie-outputs .slice, .chart.scale .pie-outputs .bar { fill: #ee7fac ; }
 @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) .chart.pie .pie-probabilistic .slice { fill: #338ced ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-training .slice { fill: #e76624 ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-control .slice { fill: #00a888 ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-bounds .slice { fill: #d28e05 ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-other .slice { fill: #e24d8b ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-complete .slice { fill: #0aac23 ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-explanations .slice { fill: #9887ef ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-architectures .slice { fill: #338ced ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-relational .slice { fill: #eb6263 ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-inputs .slice { fill: #e76624 ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-quantized .slice { fill: #00a888 ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-repair .slice { fill: #d28e05 ; }
-    :root:not([data-theme="light"]) .chart.pie .pie-outputs .slice { fill: #e24d8b ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-probabilistic .slice, :root:not([data-theme="light"]) .chart.scale .pie-probabilistic .bar { fill: #338ced ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-training .slice, :root:not([data-theme="light"]) .chart.scale .pie-training .bar { fill: #e76624 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-control .slice, :root:not([data-theme="light"]) .chart.scale .pie-control .bar { fill: #00a888 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-bounds .slice, :root:not([data-theme="light"]) .chart.scale .pie-bounds .bar { fill: #d28e05 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-other .slice, :root:not([data-theme="light"]) .chart.scale .pie-other .bar { fill: #e24d8b ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-complete .slice, :root:not([data-theme="light"]) .chart.scale .pie-complete .bar { fill: #0aac23 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-explanations .slice, :root:not([data-theme="light"]) .chart.scale .pie-explanations .bar { fill: #9887ef ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-architectures .slice, :root:not([data-theme="light"]) .chart.scale .pie-architectures .bar { fill: #338ced ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-relational .slice, :root:not([data-theme="light"]) .chart.scale .pie-relational .bar { fill: #eb6263 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-inputs .slice, :root:not([data-theme="light"]) .chart.scale .pie-inputs .bar { fill: #e76624 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-quantized .slice, :root:not([data-theme="light"]) .chart.scale .pie-quantized .bar { fill: #00a888 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-repair .slice, :root:not([data-theme="light"]) .chart.scale .pie-repair .bar { fill: #d28e05 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-outputs .slice, :root:not([data-theme="light"]) .chart.scale .pie-outputs .bar { fill: #e24d8b ; }
 }
-:root[data-theme="dark"] .chart.pie .pie-probabilistic .slice { fill: #338ced ; }
-:root[data-theme="dark"] .chart.pie .pie-training .slice { fill: #e76624 ; }
-:root[data-theme="dark"] .chart.pie .pie-control .slice { fill: #00a888 ; }
-:root[data-theme="dark"] .chart.pie .pie-bounds .slice { fill: #d28e05 ; }
-:root[data-theme="dark"] .chart.pie .pie-other .slice { fill: #e24d8b ; }
-:root[data-theme="dark"] .chart.pie .pie-complete .slice { fill: #0aac23 ; }
-:root[data-theme="dark"] .chart.pie .pie-explanations .slice { fill: #9887ef ; }
-:root[data-theme="dark"] .chart.pie .pie-architectures .slice { fill: #338ced ; }
-:root[data-theme="dark"] .chart.pie .pie-relational .slice { fill: #eb6263 ; }
-:root[data-theme="dark"] .chart.pie .pie-inputs .slice { fill: #e76624 ; }
-:root[data-theme="dark"] .chart.pie .pie-quantized .slice { fill: #00a888 ; }
-:root[data-theme="dark"] .chart.pie .pie-repair .slice { fill: #d28e05 ; }
-:root[data-theme="dark"] .chart.pie .pie-outputs .slice { fill: #e24d8b ; }
+:root[data-theme="dark"] .chart.pie .pie-probabilistic .slice, :root[data-theme="dark"] .chart.scale .pie-probabilistic .bar { fill: #338ced ; }
+:root[data-theme="dark"] .chart.pie .pie-training .slice, :root[data-theme="dark"] .chart.scale .pie-training .bar { fill: #e76624 ; }
+:root[data-theme="dark"] .chart.pie .pie-control .slice, :root[data-theme="dark"] .chart.scale .pie-control .bar { fill: #00a888 ; }
+:root[data-theme="dark"] .chart.pie .pie-bounds .slice, :root[data-theme="dark"] .chart.scale .pie-bounds .bar { fill: #d28e05 ; }
+:root[data-theme="dark"] .chart.pie .pie-other .slice, :root[data-theme="dark"] .chart.scale .pie-other .bar { fill: #e24d8b ; }
+:root[data-theme="dark"] .chart.pie .pie-complete .slice, :root[data-theme="dark"] .chart.scale .pie-complete .bar { fill: #0aac23 ; }
+:root[data-theme="dark"] .chart.pie .pie-explanations .slice, :root[data-theme="dark"] .chart.scale .pie-explanations .bar { fill: #9887ef ; }
+:root[data-theme="dark"] .chart.pie .pie-architectures .slice, :root[data-theme="dark"] .chart.scale .pie-architectures .bar { fill: #338ced ; }
+:root[data-theme="dark"] .chart.pie .pie-relational .slice, :root[data-theme="dark"] .chart.scale .pie-relational .bar { fill: #eb6263 ; }
+:root[data-theme="dark"] .chart.pie .pie-inputs .slice, :root[data-theme="dark"] .chart.scale .pie-inputs .bar { fill: #e76624 ; }
+:root[data-theme="dark"] .chart.pie .pie-quantized .slice, :root[data-theme="dark"] .chart.scale .pie-quantized .bar { fill: #00a888 ; }
+:root[data-theme="dark"] .chart.pie .pie-repair .slice, :root[data-theme="dark"] .chart.scale .pie-repair .bar { fill: #d28e05 ; }
+:root[data-theme="dark"] .chart.pie .pie-outputs .slice, :root[data-theme="dark"] .chart.scale .pie-outputs .bar { fill: #e24d8b ; }
 
 /* Monthly digest */
 .digest-years { display: flex ; flex-wrap: wrap ; gap: 0.4em ; margin: 1em 0 ; }
@@ -1005,6 +1005,25 @@ tr.flt, li.flt { display: none ; }
     :root:not([data-theme="light"]) .chart.pie .pie-g15 .slice { fill: #eb6263 ; }
 }
 .digest-topic { margin: 1.4em 0 ; }
+.digest-charts { margin: 0.6em 0 1.4em ; }
+.digest-charts figure { background: var(--surface) ; border: 1px solid var(--line) ; border-radius: var(--radius) ; padding: 0.8em 1em ; box-shadow: var(--shadow) ; }
+.chart.scale .scale-hit { fill: transparent ; }
+.chart.scale .scale-name { font-size: 10.5px ; fill: var(--chart-text) ; }
+.chart.scale .value { font-size: 10px ; fill: var(--chart-value) ; font-weight: 600 ; }
+.chart.scale .scale-sub { font-size: 9.5px ; fill: var(--chart-text) ; }
+.chart.scale .scale-none { font-size: 10px ; fill: var(--muted) ; font-style: italic ; }
+.chart.scale .scale-item { cursor: pointer ; outline: none ; transition: opacity 0.12s ; }
+.chart.scale:has(.scale-item:hover, .scale-item:focus-visible) .scale-item:not(:hover):not(:focus-visible) { opacity: 0.28 ; }
+.chart.scale .scale-item:hover .scale-name, .chart.scale .scale-item:focus-visible .scale-name { fill: var(--chart-value) ; font-weight: 600 ; }
+.chart.scale .bar.hollow { fill-opacity: 0.22 ; stroke: #f2a600 ; stroke-width: 1.4 ; }
+.chart.scale .part-line { stroke: #257de0 ; stroke-width: 1.4 ; stroke-dasharray: 3 2.5 ; }
+.chart.scale .part-dot { fill: var(--surface) ; stroke: #257de0 ; stroke-width: 1.6 ; }
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .chart.scale .bar.hollow { stroke: #d28e05 ; }
+    :root:not([data-theme="light"]) .chart.scale .part-line, :root:not([data-theme="light"]) .chart.scale .part-dot { stroke: #338ced ; }
+}
+:root[data-theme="dark"] .chart.scale .bar.hollow { stroke: #d28e05 ; }
+:root[data-theme="dark"] .chart.scale .part-line, :root[data-theme="dark"] .chart.scale .part-dot { stroke: #338ced ; }
 .digest-tldr { margin: 0.3em 0 0.5em ; max-width: 48rem ; }
 .digest-more > summary { cursor: pointer ; color: var(--hi) ; }
 .digest-more[open] > summary { margin-bottom: 0.6em ; }
@@ -1016,6 +1035,7 @@ tr.flt, li.flt { display: none ; }
 .digest-facts tbody tr:hover { background: none ; }
 .digest-facts .scale { display: block ; margin-bottom: 0.25em ; }
 .digest-result { margin: 0.3em 0 0.1em ; }
+.digest-facts strong, .digest-result strong { font-weight: 600 ; background: color-mix(in srgb, var(--hi) 15%, transparent) ; border-radius: 3px ; padding: 0 0.15em ; }
 @media (max-width: 768px) {
     .digest-facts, .digest-facts tbody, .digest-facts tr, .digest-facts td { display: block ; width: 100% ; }
     .digest-facts thead { display: none ; }

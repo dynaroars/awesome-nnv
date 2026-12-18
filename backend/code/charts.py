@@ -249,3 +249,54 @@ def multi_lines(label, years, series):
         out.append("</g>")
     out.append("</svg>")
     return "".join(out)
+
+
+def scale_bars(label, rows):
+    import math
+    l, r, top, bot, rh, bh = 144, 72, 12, 26, 18, 11
+    lo, hi = 3.0, 10.35
+    pw = WIDTH - l - r
+    h = top + rh * len(rows) + bot
+    xs = lambda v: l + pw * (math.log10(max(v, 10 ** lo)) - lo) / (hi - lo)
+    tks = [(3, "1K"), (4, "10K"), (5, "100K"), (6, "1M"), (7, "10M"), (8, "100M"), (9, "1B"), (10, "10B")]
+    rows = sorted(rows, key=lambda x: (-x["params"], x["short"].lower()))
+    out = [f'<svg class="chart scale" viewBox="0 0 {WIDTH} {h}" role="img" aria-label="{_esc(label)}">']
+    by = top + rh * len(rows)
+    for e, t in tks:
+        x = xs(10 ** e)
+        out.append(f'<line class="{"axis" if e == 3 else "grid"}" x1="{x:.1f}" y1="{top}" x2="{x:.1f}" y2="{by}"/>'
+                   f'<text x="{x:.1f}" y="{by + 16}" text-anchor="middle">{t}</text>')
+    out.append(f'<line class="axis" x1="{l}" y1="{by}" x2="{WIDTH - r}" y2="{by}"/>')
+    for k, d in enumerate(rows):
+        y = top + k * rh
+        cy = y + rh / 2
+        by0 = cy - bh / 2
+        ps = (d.get("params_note") or "").split("|")
+        lbl = ps[0]
+        hol = "hollow" in ps[1:]
+        p2, l2 = (int(ps[1]), ps[2]) if len(ps) >= 3 and ps[1].isdigit() else (0, "")
+        tip = _esc(f'{d["title"]} ({d["area_name"]}): {d["scale"]}')
+        out.append(f'<a class="scale-item pie-{_esc(d["area"])}" href="#{_esc(d["id"])}" aria-label="{tip}">')
+        out.append(f'<title>{tip}</title>')
+        out.append(f'<rect class="scale-hit" x="0" y="{y}" width="{WIDTH}" height="{rh}"/>')
+        out.append(f'<text class="scale-name" x="{l - 8}" y="{cy + 3.5:.1f}" text-anchor="end">{_esc(d["short"])}</text>')
+        v = d["params"]
+        if v > 0:
+            x1 = max(xs(v), l + 4)
+            w = x1 - l
+            cls = "bar hollow" if hol else "bar"
+            out.append(f'<rect class="{cls}" x="{l}" y="{by0:.1f}" width="{w:.1f}" height="{bh}" rx="2"/>')
+            if p2 > v:
+                x2 = xs(p2)
+                lx = x1 + 6 + 6.4 * len(lbl)
+                out.append(f'<text class="scale-sub" x="{x1 + 5:.1f}" y="{cy + 3.5:.1f}">{_esc(lbl)}</text>'
+                           f'<line class="part-line" x1="{lx + 4:.1f}" y1="{cy:.1f}" x2="{x2 - 4:.1f}" y2="{cy:.1f}"/>'
+                           f'<circle class="part-dot" cx="{x2:.1f}" cy="{cy:.1f}" r="3.5"/>'
+                           f'<text class="value" x="{x2 + 7:.1f}" y="{cy + 3.5:.1f}">{_esc(l2)}</text>')
+            else:
+                out.append(f'<text class="value" x="{x1 + 6:.1f}" y="{cy + 3.5:.1f}">{_esc(lbl)}</text>')
+        else:
+            out.append(f'<text class="scale-none" x="{l + 6}" y="{cy + 3.5:.1f}">{_esc(lbl or "Theory")}</text>')
+        out.append("</a>")
+    out.append("</svg>")
+    return "".join(out)
