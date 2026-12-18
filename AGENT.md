@@ -73,6 +73,14 @@ The top level holds only `backend/`, `frontend/`, `README.md`, `makefile`, `AGEN
     and its papers in a dropdown, areas by average review score (then paper count), papers by average score, each
     with its scores as "score (confidence)" (`areas` in `digest.json`). Such a month has no month summary (the
     maintainer did not want it) and the automatic update leaves it alone.
+    The papers of such a month show a three-column table (input property, output property, network, with the model's
+    scale in bold on top), a "Builds on" line (the established technique the paper extends and its own addition) and
+    the experimental result under it, from the columns `input`, `output`, `network`, `scale`, `method`, `result` of
+    `digest.csv` (the maintainer's request of 2026-12-18); a paper without them shows its one-line `summary`. The six
+    fields of the 20 ICLR 2027 papers were read from their PDFs, not their abstracts, and every number was checked
+    against the paper's text by a second reading: state only what the paper states ("not stated" otherwise), the
+    threat model as the input property, the verified or certified property as the output property, the scale as
+    numbers (parameters, layers, widths) or model names, never a size judgement.
   - `fetch_pdfs.py` (`make pdfs`): a PDF of every NNV paper in `backend/data/pdf/<area>/<paper id>.pdf` (git-ignored;
     the area is the primary area, the id the Scholar-style id). Copied from the maintainer's `~/Area/llmwiki/raw` when
     a PDF there has the paper's title on its first page (matched by title, never by file name: ids clash), downloaded

@@ -36,7 +36,8 @@ ACCEPTED = CSV_DIR / "accepted.csv"
 # month and the launch say "added later".
 FIRST_YEAR = 2017
 LAUNCH = datetime.date(2026, 11, 27)
-DIGEST_FIELDS = ["venue", "year", "title", "accepted", "accepted_source", "summary", "basis", "written", "added"]
+DIGEST_FIELDS = ["venue", "year", "title", "accepted", "accepted_source", "summary", "basis", "written", "added", "input",
+                 "output", "network", "scale", "method", "result"]
 
 
 def ident(venue, year, title):
@@ -253,7 +254,8 @@ def build(papers, warn=lambda text: None, today=None):
             warn(f"digest: no digest.csv row for {p['key']} (run digest.py)")
         when = resolve(p["venue"], p["year"], row, cycles.get((p["venue"], p["year"])), seen.get(k), today,
                        p.get("issue", ""))
-        entry = {**p, "summary": (row or {}).get("summary", ""), "basis": (row or {}).get("basis", ""), "pres": pr.get(k, "")}
+        entry = {**p, "summary": (row or {}).get("summary", ""), "basis": (row or {}).get("basis", ""), "pres": pr.get(k, ""),
+                 **{f: (row or {}).get(f, "") for f in ("input", "output", "network", "scale", "method", "result")}}
         vy = (p["venue"], p["year"])
         if vy not in sw:
             sw[vy] = sites(*vy)

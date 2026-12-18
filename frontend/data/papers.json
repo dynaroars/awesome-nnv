@@ -1,6 +1,6 @@
 [
  {
-  "id": "anon2027certified",
+  "id": "rose2027certified",
   "key": "accepted/iclr2027/acertifiedrobustnessframeworkforbackdoorpoisoningattacksusin",
   "date": "2027-05",
   "venue": "iclr",
@@ -17,7 +17,16 @@
   "area": "probabilistic",
   "area_name": "Probabilistic certification",
   "tags": [],
-  "authors": [],
+  "authors": [
+   {
+    "name": "Evan Rose",
+    "slug": ""
+   },
+   {
+    "name": "Alina Oprea",
+    "slug": ""
+   }
+  ],
   "pres": "",
   "tracked": false
  },
@@ -115,7 +124,7 @@
   "tracked": false
  },
  {
-  "id": "anon2027foserl",
+  "id": "taheri2027foserl",
   "key": "accepted/iclr2027/foserlformalsequentialrobustnesscertificationforreinforcemen",
   "date": "2027-05",
   "venue": "iclr",
@@ -132,7 +141,24 @@
   "area": "control",
   "area_name": "NN control systems",
   "tags": [],
-  "authors": [],
+  "authors": [
+   {
+    "name": "Sara Taheri",
+    "slug": ""
+   },
+   {
+    "name": "Deep Kumar Ganguly",
+    "slug": ""
+   },
+   {
+    "name": "Jan Křetínský",
+    "slug": ""
+   },
+   {
+    "name": "Majid Zamani",
+    "slug": ""
+   }
+  ],
   "pres": "",
   "tracked": false
  },
@@ -191,7 +217,7 @@
   "tracked": false
  },
  {
-  "id": "anon2027parameterized",
+  "id": "das2027parameterized",
   "key": "accepted/iclr2027/parameterizedcomplexityoflplipschitzconstantsforinputconvexn",
   "date": "2027-05",
   "venue": "iclr",
@@ -208,7 +234,44 @@
   "area": "bounds",
   "area_name": "Bound propagation & abstract interpretation",
   "tags": [],
-  "authors": [],
+  "authors": [
+   {
+    "name": "Aritra Das",
+    "slug": ""
+   },
+   {
+    "name": "Vincent Froese",
+    "slug": ""
+   },
+   {
+    "name": "Moritz Grillo",
+    "slug": ""
+   },
+   {
+    "name": "Debayan Gupta",
+    "slug": ""
+   },
+   {
+    "name": "Christoph Hertrich",
+    "slug": ""
+   },
+   {
+    "name": "Tharrshann Jayan Logarajah",
+    "slug": ""
+   },
+   {
+    "name": "Georg Loho",
+    "slug": ""
+   },
+   {
+    "name": "Mihir More",
+    "slug": ""
+   },
+   {
+    "name": "Moritz Stargalla",
+    "slug": ""
+   }
+  ],
   "pres": "",
   "tracked": false
  },
@@ -364,12 +427,12 @@
   "source": "author page",
   "unofficial": true,
   "issue": "",
-  "area": "bounds",
-  "area_name": "Bound propagation & abstract interpretation",
+  "area": "architectures",
+  "area_name": "Beyond feed-forward nets",
   "tags": [
    {
-    "key": "architectures",
-    "name": "Beyond feed-forward nets"
+    "key": "bounds",
+    "name": "Bound propagation & abstract interpretation"
    }
   ],
   "authors": [],
@@ -456,7 +519,7 @@
   "tracked": true
  },
  {
-  "id": "anon2027verification",
+  "id": "kresse2027verification",
   "key": "accepted/iclr2027/verificationguidedsafetyrepairoflearnedcontrollers",
   "date": "2027-05",
   "venue": "iclr",
@@ -478,9 +541,34 @@
     "name": "NN control systems"
    }
   ],
-  "authors": [],
+  "authors": [
+   {
+    "name": "Fabian Kresse",
+    "slug": ""
+   },
+   {
+    "name": "Sobhan Gharanfoli",
+    "slug": ""
+   },
+   {
+    "name": "Nikolaus Vertovec",
+    "slug": ""
+   },
+   {
+    "name": "Alessandro Abate",
+    "slug": ""
+   },
+   {
+    "name": "Thomas A. Henzinger",
+    "slug": "thomas-a-henzinger"
+   },
+   {
+    "name": "Christoph H. Lampert",
+    "slug": "christoph-h-lampert"
+   }
+  ],
   "pres": "",
-  "tracked": false
+  "tracked": true
  },
  {
   "id": "duong2027zonogpt",
