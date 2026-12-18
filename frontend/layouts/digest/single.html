@@ -7,7 +7,7 @@
 {{- with $m.intro }}<p class="digest-intro">{{ . }}</p>{{ end }}
 <p>{{ $m.count }} NNV paper{{ if ne (int $m.count) 1 }}s{{ end }} {{ if eq (int $m.by_conf) (int $m.count) }}listed{{ else }}accepted{{ end }} in {{ $m.label }}, at {{ delimit $m.venues ", " " and " }}.{{ with $m.by_conf }} {{ if eq (int .) (int $m.count) }}{{ if eq (int .) 1 }}It is{{ else }}They are{{ end }}{{ else }}{{ . }} of them {{ if eq (int .) 1 }}is{{ else }}are{{ end }}{{ end }} placed by conference date, as the notification date is not recorded.{{ end }}</p>
 {{- if $m.areas }}
-<p class="note">Grouped by topic, topics and papers ordered by average review score, highest first. Open a topic to read its papers.</p>
+<p class="note">Grouped by topic, {{ if $m.scored }}topics and papers ordered by average review score, highest first{{ else }}largest topic first{{ end }}. Open a topic to read its papers.</p>
 {{- if $m.scale_chart }}
 <div class="fig-row digest-charts">
 <figure>
@@ -16,7 +16,7 @@
 </figure>
 <figure>
 {{ $m.scale_chart | safeHTML }}
-<figcaption>Largest verified or certified network scale.</figcaption>
+<figcaption>Verified scale by input radius (marker size encodes verified rate or tightness).</figcaption>
 </figure>
 </div>
 {{- else }}

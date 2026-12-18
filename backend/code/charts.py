@@ -1,4 +1,5 @@
 import html
+import zlib
 
 WIDTH = 640
 
@@ -19,6 +20,12 @@ PATS = ('<defs><pattern id="pat-hash" width="6" height="6" patternUnits="userSpa
         '<path d="M0 3H6M3 0V6" class="pat-line"/></pattern>'
         '<pattern id="pat-stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
         '<path d="M0 0V6" class="pat-line"/></pattern></defs>')
+AREA_PAT = {"architectures": "s", "inputs": "s", "quantized": "s", "repair": "s", "outputs": "s"}
+
+
+def _apdef(pid):
+    return (f'<defs><pattern id="{pid}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+            '<path d="M0 0V5" class="pat-area"/></pattern></defs>')
 
 
 def _pat(cls, x, y, w, h):
@@ -115,7 +122,8 @@ def pie(label, rows, unit="papers", cx=320, cy=200, r=112, link="areas/{key}/"):
     import math
     rows = sorted([r for r in rows if r[2]], key=lambda x: (x[0] == "rest", -x[2]))
     total = sum(r[2] for r in rows) or 1
-    out = [f'<svg class="chart pie" viewBox="0 0 {WIDTH} {2 * cy}" role="img" aria-label="{_esc(label)}">']
+    pid = f"ap-pie-{zlib.crc32(label.encode()) % 99991}"
+    out = [f'<svg class="chart pie" viewBox="0 0 {WIDTH} {2 * cy}" role="img" aria-label="{_esc(label)}">', _apdef(pid)]
     labels, start, slices = [], 0.0, {}
     for k, (key, name, value, *href) in enumerate(rows):
         sweep = 2 * math.pi * value / total
@@ -125,10 +133,12 @@ def pie(label, rows, unit="papers", cx=320, cy=200, r=112, link="areas/{key}/"):
         share = 100 * value / total
         tip = _esc(f"{name}: {_fmt(value)} {unit} ({share:.0f}%)")
         if len(rows) == 1:
-            slices[key] = (f'<circle class="slice" cx="{cx}" cy="{cy}" r="{r}"><title>{tip}</title></circle>', tip)
+            ov = f'<circle class="pat" cx="{cx}" cy="{cy}" r="{r}" fill="url(#{pid})"/>' if key in AREA_PAT else ""
+            slices[key] = (f'<circle class="slice" cx="{cx}" cy="{cy}" r="{r}"><title>{tip}</title></circle>{ov}', tip)
         else:
-            slices[key] = (f'<path class="slice" d="M{cx},{cy} L{p0[0]:.1f},{p0[1]:.1f} A{r},{r} 0 '
-                           f'{1 if sweep > math.pi else 0} 1 {p1[0]:.1f},{p1[1]:.1f} Z"><title>{tip}</title></path>', tip)
+            d = f'M{cx},{cy} L{p0[0]:.1f},{p0[1]:.1f} A{r},{r} 0 {1 if sweep > math.pi else 0} 1 {p1[0]:.1f},{p1[1]:.1f} Z'
+            ov = f'<path class="pat" d="{d}" fill="url(#{pid})"/>' if key in AREA_PAT else ""
+            slices[key] = (f'<path class="slice" d="{d}"><title>{tip}</title></path>{ov}', tip)
         mid = (a0 + a1) / 2
         count = f"{_fmt(value)} ({share:.0f}%)"
         lines = _wrap(name, 34)
@@ -251,52 +261,144 @@ def multi_lines(label, years, series):
     return "".join(out)
 
 
-def scale_bars(label, rows):
+def _mk(nm, x, y, r=5.2, hol=False, pid=""):
+    cls = "bar hollow" if hol else "bar"
+    if nm == "linf":
+        s = r * 1.78
+        sh = f'<rect class="{{c}}" x="{x - s / 2:.1f}" y="{y - s / 2:.1f}" width="{s:.1f}" height="{s:.1f}" rx="1.4"{{f}}/>'
+    elif nm == "l1":
+        d = r * 1.24
+        sh = f'<polygon class="{{c}}" points="{x:.1f},{y - d:.1f} {x + d:.1f},{y:.1f} {x:.1f},{y + d:.1f} {x - d:.1f},{y:.1f}"{{f}}/>'
+    elif nm == "l0":
+        a, b, c = r * 1.18, r * 1.12, r * 0.88
+        sh = f'<polygon class="{{c}}" points="{x:.1f},{y - a:.1f} {x + b:.1f},{y + c:.1f} {x - b:.1f},{y + c:.1f}"{{f}}/>'
+    else:
+        sh = f'<circle class="{{c}}" cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}"{{f}}/>'
+    return sh.format(c=cls, f="") + (sh.format(c="pat", f=f' fill="url(#{pid})"') if pid else "")
+
+
+def scale_scatter(label, rows):
     import math
-    l, r, top, bot, rh, bh = 144, 72, 12, 26, 18, 11
-    lo, hi = 3.0, 10.35
-    pw = WIDTH - l - r
-    h = top + rh * len(rows) + bot
-    xs = lambda v: l + pw * (math.log10(max(v, 10 ** lo)) - lo) / (hi - lo)
-    tks = [(3, "1K"), (4, "10K"), (5, "100K"), (6, "1M"), (7, "10M"), (8, "100M"), (9, "1B"), (10, "10B")]
-    rows = sorted(rows, key=lambda x: (-x["params"], x["short"].lower()))
-    out = [f'<svg class="chart scale" viewBox="0 0 {WIDTH} {h}" role="img" aria-label="{_esc(label)}">']
-    by = top + rh * len(rows)
-    for e, t in tks:
-        x = xs(10 ** e)
-        out.append(f'<line class="{"axis" if e == 3 else "grid"}" x1="{x:.1f}" y1="{top}" x2="{x:.1f}" y2="{by}"/>'
-                   f'<text x="{x:.1f}" y="{by + 16}" text-anchor="middle">{t}</text>')
-    out.append(f'<line class="axis" x1="{l}" y1="{by}" x2="{WIDTH - r}" y2="{by}"/>')
-    for k, d in enumerate(rows):
-        y = top + k * rh
-        cy = y + rh / 2
-        by0 = cy - bh / 2
-        ps = (d.get("params_note") or "").split("|")
-        lbl = ps[0]
-        hol = "hollow" in ps[1:]
-        p2, l2 = (int(ps[1]), ps[2]) if len(ps) >= 3 and ps[1].isdigit() else (0, "")
-        tip = _esc(f'{d["title"]} ({d["area_name"]}): {d["scale"]}')
+    l, fx, bx, ox, top, bot = 54, 524, 536, 586, 30, 42
+    h = 400
+    by = h - bot
+    fr = []
+    for d in rows:
+        rn = (d.get("radius_norm") or "").split("|")[0].split(":", 1)[0]
+        rv = (d.get("radius") or "").strip().lower()
+        if rn != "theory" and d["params"] > 0 and rv and rv != "inf":
+            fr.append(float(rv))
+    lox = min(-3.3, math.floor(math.log10(min(fr))) - 0.2) if fr and min(fr) < 10 ** -3.05 else -3.3
+    hix = max(1.25, math.ceil(math.log10(max(fr))) + 0.25) if fr else 2.25
+    loy, hiy = 3.0, 10.45
+    xf = lambda v: l + (fx - l) * (math.log10(v) - lox) / (hix - lox)
+    yf = lambda v: by - (by - top) * (math.log10(max(v, 10 ** loy)) - loy) / (hiy - loy)
+    all_xt = [(-5, "10⁻⁵"), (-4, "10⁻⁴"), (-3, "10⁻³"), (-2, "10⁻²"), (-1, "10⁻¹"), (0, "1"), (1, "10"), (2, "10²"), (3, "10³")]
+    xt = [(e, t) for e, t in all_xt if lox + 0.05 <= e <= hix - 0.05]
+    yt = [(3, "1K"), (4, "10K"), (5, "100K"), (6, "1M"), (7, "10M"), (8, "100M"), (9, "1B"), (10, "10B")]
+    pid = f"ap-sc-{zlib.crc32(label.encode()) % 99991}"
+    out = [f'<svg class="chart scale scatter" viewBox="0 0 {WIDTH} {h}" role="img" aria-label="{_esc(label)}">', _apdef(pid)]
+    for e, t in yt:
+        y = yf(10 ** e)
+        out.append(f'<line class="{"axis" if e == 3 else "grid"}" x1="{l}" y1="{y:.1f}" x2="{ox + 20}" y2="{y:.1f}"/>'
+                   f'<text x="{l - 6}" y="{y + 3.5:.1f}" text-anchor="end">{t}</text>')
+    for e, t in xt:
+        x = xf(10 ** e)
+        out.append(f'<line class="grid" x1="{x:.1f}" y1="{top}" x2="{x:.1f}" y2="{by}"/>'
+                   f'<text x="{x:.1f}" y="{by + 15}" text-anchor="middle">{t}</text>')
+    out.append(f'<line class="axis" x1="{l}" y1="{top}" x2="{l}" y2="{by}"/>'
+               f'<line class="grid" x1="{ox}" y1="{top}" x2="{ox}" y2="{by}"/>'
+               f'<text x="{ox}" y="{by + 15}" text-anchor="middle">∞</text>'
+               f'<line class="axis" x1="{l}" y1="{by}" x2="{bx}" y2="{by}"/>'
+               f'<line class="axis" x1="{bx + 12}" y1="{by}" x2="{ox + 20}" y2="{by}"/>'
+               f'<path class="axis" d="M{bx - 2},{by + 4} L{bx + 3},{by - 4} M{bx + 9},{by + 4} L{bx + 14},{by - 4}"/>'
+               f'<text class="axis-title" x="{(l + fx) / 2:.1f}" y="{h - 6}" text-anchor="middle">Input perturbation radius (ℓp equivalent)</text>'
+               f'<text class="axis-title" x="14" y="{(top + by) / 2:.1f}" text-anchor="middle" transform="rotate(-90 14 {(top + by) / 2:.1f})">Model parameters</text>')
+    lg = [("l2", "ℓ2", 62), ("linf", "ℓ∞", 104), ("l1", "ℓ1", 146), ("l0", "ℓ0", 188)]
+    for nm, t, gx in lg:
+        out.append(f'<g class="norm-key">{_mk(nm, gx, 13, 4.4)}<text x="{gx + 8}" y="16.5">{t}</text></g>')
+    out.append('<g class="norm-key"><text x="352" y="16.5">Verified / tight:</text>'
+               '<circle class="bar" cx="446" cy="13" r="3.1"/><text x="453" y="16.5">10%</text>'
+               '<circle class="bar" cx="496" cy="13" r="5.4"/><text x="505" y="16.5">50%</text>'
+               '<circle class="bar" cx="552" cy="13" r="7.8"/><text x="563" y="16.5">95%</text></g>')
+    pts, th, un = [], [], []
+    for d in rows:
+        rn = (d.get("radius_norm") or "").split("|")
+        head = rn[0].split(":", 1)
+        nm, rlbl = head[0], (head[1] if len(head) > 1 else "")
+        hol = "hollow" in rn[1:]
+        rv = (d.get("radius") or "").strip().lower()
+        if nm == "theory":
+            th.append(d)
+            continue
+        if d["params"] <= 0 or not rv:
+            un.append(d)
+            continue
+        px = ox if rv == "inf" else xf(float(rv))
+        py = yf(d["params"])
+        ts = (d.get("tightness") or "").split("|", 1)
+        tv = float(ts[0]) if ts[0] else 0.5
+        tlbl = ts[1] if len(ts) > 1 else ""
+        mr = 2.8 + 5.2 * tv
+        pts.append((d, nm, rlbl, hol, px, py, mr, tlbl))
+    nfn = (1 if th else 0) + (1 if un else 0)
+    bmax = by - 2 - (13 * nfn + 2 if nfn else 0)
+    obs = [(px - mr - 2, py - mr - 2, px + mr + 2, py + mr + 2) for _, _, _, _, px, py, mr, _ in pts]
+    placed = []
+    def ov(a, b):
+        return a[0] < b[2] and a[2] > b[0] and a[1] < b[3] and a[3] > b[1]
+    def place(px, py, mr, txt, right_lane=False):
+        w = 5.7 * len(txt) + 4
+        o = 13 if right_lane else mr + 4
+        cands = ([(-o, 3.5 + k, "end") for k in sorted(range(-44, 45, 2), key=abs)] if right_lane else
+                 ([(-o, 3.5, "end"), (o, 3.5, "start")] if px > fx - 55 else [(o, 3.5, "start"), (-o, 3.5, "end")])
+                 + [(0, -o - 1, "middle"), (0, o + 8, "middle"), (o, -o, "start"), (-o, -o, "end"),
+                    (o, o + 7, "start"), (-o, o + 7, "end"), (o + 4, -o - 6, "start"), (-o - 4, -o - 6, "end"),
+                    (o + 4, o + 13, "start"), (-o - 4, o + 13, "end"), (0, -o - 11, "middle"), (0, o + 18, "middle"),
+                    (o + 8, -o - 12, "start"), (-o - 8, -o - 12, "end"), (o + 8, o + 19, "start"), (-o - 8, o + 19, "end")])
+        best = None
+        for dx, dy, anc in cands:
+            tx, ty = px + dx, py + dy
+            x0 = tx if anc == "start" else (tx - w if anc == "end" else tx - w / 2)
+            box = (x0, ty - 9.5, x0 + w, ty + 2.5)
+            if box[0] < l + 2 or box[2] > WIDTH - 4 or box[1] < top - 2 or box[3] > bmax:
+                continue
+            if any(ov(box, b) for b in placed) or any(ov(box, b) for b in obs):
+                if best is None:
+                    best = (tx, ty, anc, box)
+                continue
+            placed.append(box)
+            return tx, ty, anc
+        if best is None:
+            tx, ty, anc = px + o, py + 3.5, "start"
+            box = (tx, ty - 9.5, tx + w, ty + 2.5)
+        else:
+            tx, ty, anc, box = best
+        placed.append(box)
+        return tx, ty, anc
+    for d, nm, rlbl, hol, px, py, mr, tlbl in sorted(pts, key=lambda z: (-z[6], -z[5], z[4])):
+        tip = _esc(f'{d["title"]} ({d["area_name"]}): {d["scale"]}' + (f' | radius {rlbl}' if rlbl else '') + (f' | {tlbl}' if tlbl else ''))
         out.append(f'<a class="scale-item pie-{_esc(d["area"])}" href="#{_esc(d["id"])}" aria-label="{tip}">')
         out.append(f'<title>{tip}</title>')
-        out.append(f'<rect class="scale-hit" x="0" y="{y}" width="{WIDTH}" height="{rh}"/>')
-        out.append(f'<text class="scale-name" x="{l - 8}" y="{cy + 3.5:.1f}" text-anchor="end">{_esc(d["short"])}</text>')
-        v = d["params"]
-        if v > 0:
-            x1 = max(xs(v), l + 4)
-            w = x1 - l
-            cls = "bar hollow" if hol else "bar"
-            out.append(f'<rect class="{cls}" x="{l}" y="{by0:.1f}" width="{w:.1f}" height="{bh}" rx="2"/>')
-            if p2 > v:
-                x2 = xs(p2)
-                lx = x1 + 6 + 6.4 * len(lbl)
-                out.append(f'<text class="scale-sub" x="{x1 + 5:.1f}" y="{cy + 3.5:.1f}">{_esc(lbl)}</text>'
-                           f'<line class="part-line" x1="{lx + 4:.1f}" y1="{cy:.1f}" x2="{x2 - 4:.1f}" y2="{cy:.1f}"/>'
-                           f'<circle class="part-dot" cx="{x2:.1f}" cy="{cy:.1f}" r="3.5"/>'
-                           f'<text class="value" x="{x2 + 7:.1f}" y="{cy + 3.5:.1f}">{_esc(l2)}</text>')
-            else:
-                out.append(f'<text class="value" x="{x1 + 6:.1f}" y="{cy + 3.5:.1f}">{_esc(lbl)}</text>')
-        else:
-            out.append(f'<text class="scale-none" x="{l + 6}" y="{cy + 3.5:.1f}">{_esc(lbl or "Theory")}</text>')
+        out.append(f'<circle class="scale-hit" cx="{px:.1f}" cy="{py:.1f}" r="{max(mr + 4, 11):.1f}"/>')
+        out.append(_mk(nm, px, py, mr, hol, pid if d["area"] in AREA_PAT else ""))
+        tx, ty, anc = place(px, py, mr, d["short"], px == ox)
+        out.append(f'<text class="scale-name" x="{tx:.1f}" y="{ty:.1f}" text-anchor="{anc}">{_esc(d["short"])}</text>')
         out.append("</a>")
+    def note_row(pfx, items, ty):
+        parts = [f'<text class="scale-none" x="{l + 8}" y="{ty:.1f}">{_esc(pfx)} ']
+        for i, d in enumerate(items):
+            lbl = d["short"] + (f' ({d["params_note"]})' if d["params"] > 0 and d.get("params_note") else "")
+            tip = _esc(f'{d["title"]} ({d["area_name"]}): {d["scale"]}')
+            parts.append(f'<a class="scale-item pie-{_esc(d["area"])}" href="#{_esc(d["id"])}" aria-label="{tip}">'
+                         f'<title>{tip}</title><tspan>{_esc(lbl)}</tspan></a>' + (", " if i + 1 < len(items) else ""))
+        parts.append("</text>")
+        out.append("".join(parts))
+    fy = by - 6
+    if un:
+        note_row("Unstated radius/size:", un, fy)
+        fy -= 13
+    if th:
+        note_row("Theory only:", th, fy)
     out.append("</svg>")
     return "".join(out)

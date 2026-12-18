@@ -37,7 +37,7 @@ ACCEPTED = CSV_DIR / "accepted.csv"
 FIRST_YEAR = 2017
 LAUNCH = datetime.date(2026, 11, 27)
 DIGEST_FIELDS = ["venue", "year", "title", "accepted", "accepted_source", "summary", "basis", "written", "added", "input",
-                 "output", "network", "scale", "method", "result", "short", "params", "params_note"]
+                 "output", "network", "scale", "method", "result", "short", "params", "params_note", "radius", "radius_norm", "tightness"]
 
 
 def ident(venue, year, title):
@@ -255,7 +255,7 @@ def build(papers, warn=lambda text: None, today=None):
         when = resolve(p["venue"], p["year"], row, cycles.get((p["venue"], p["year"])), seen.get(k), today,
                        p.get("issue", ""))
         entry = {**p, "summary": (row or {}).get("summary", ""), "basis": (row or {}).get("basis", ""), "pres": pr.get(k, ""),
-                 **{f: (row or {}).get(f, "") for f in ("input", "output", "network", "scale", "method", "result", "short", "params", "params_note")}}
+                 **{f: (row or {}).get(f, "") for f in ("input", "output", "network", "scale", "method", "result", "short", "params", "params_note", "radius", "radius_norm", "tightness")}}
         vy = (p["venue"], p["year"])
         if vy not in sw:
             sw[vy] = sites(*vy)
@@ -319,11 +319,15 @@ def build(papers, warn=lambda text: None, today=None):
         pie = charts.pie(f"{month_label(month)}: papers per primary area", [(a["key"], a["name"], len(a["papers"])) for a in ar.values()],
                          r=96, link="../../areas/{key}/") if tl else ""
         sr = [{"id": e["id"], "title": e["title"], "area": e["area"], "area_name": e["area_name"], "scale": e["scale"],
-               "short": e["short"], "params": int(e["params"] or 0), "params_note": e["params_note"]}
+               "short": e["short"], "params": int(e["params"] or 0), "params_note": e["params_note"],
+               "radius": e["radius"], "radius_norm": e["radius_norm"], "tightness": e["tightness"]}
               for e in items if e.get("short")]
-        sc = charts.scale_bars(f"{month_label(month)}: largest verified network scale per paper", sr) if tl and sr else ""
+        sc = charts.scale_scatter(f"{month_label(month)}: largest verified network scale vs input perturbation radius", sr) if tl and sr else ""
+        if tl:
+            for e in items:
+                e.pop("where", None)
         intro = intros.get(month, {})
-        out.append({"month": month, "pie": pie, "scale_chart": sc, "areas": sorted(ar.values(), key=lambda a: (-a["mean"], -len(a["papers"]), a["name"])) if tl else [], "label": month_label(month), "in_progress": month == today.strftime("%Y-%m"),
+        out.append({"month": month, "pie": pie, "scored": any("mean" in e for e in items), "scale_chart": sc, "areas": sorted(ar.values(), key=lambda a: (-a["mean"], -len(a["papers"]), a["name"])) if tl else [], "label": month_label(month), "in_progress": month == today.strftime("%Y-%m"),
                     "intro": intro.get("intro", ""), "papers": items, "count": len(items),
                     "by_conf": sum(1 for e in items if e.get("by_conf")),
                     "groups": sorted(gs.values(), key=lambda g: -len(g["papers"])),

@@ -933,6 +933,7 @@ html { overflow-anchor: none ; }
 .chart .ar-other { fill: #8c8c8c ; }
 .chart .pat { pointer-events: none ; }
 .chart .pat-line { stroke: #ffffff ; stroke-opacity: 0.55 ; stroke-width: 1.4 ; }
+.chart .pat-area { stroke: var(--surface) ; stroke-opacity: 0.72 ; stroke-width: 1.5 ; }
 .chart .vs0 { fill: #257de0 ; } .chart .vs1 { fill: #f47230 ; } .chart .vs2 { fill: #00b894 ; } .chart .vs3 { fill: #f2a600 ; } .chart .vs4 { fill: #ee7fac ; }
 :root[data-theme="dark"] .chart .vs0 { fill: #338ced ; } :root[data-theme="dark"] .chart .vs1 { fill: #e76624 ; } :root[data-theme="dark"] .chart .vs2 { fill: #00a888 ; } :root[data-theme="dark"] .chart .vs3 { fill: #d28e05 ; } :root[data-theme="dark"] .chart .vs4 { fill: #e24d8b ; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chart .vs0 { fill: #338ced ; } :root:not([data-theme="light"]) .chart .vs1 { fill: #e76624 ; } :root:not([data-theme="light"]) .chart .vs2 { fill: #00a888 ; } :root:not([data-theme="light"]) .chart .vs3 { fill: #d28e05 ; } :root:not([data-theme="light"]) .chart .vs4 { fill: #e24d8b ; } }
@@ -1012,18 +1013,19 @@ tr.flt, li.flt { display: none ; }
 .chart.scale .value { font-size: 10px ; fill: var(--chart-value) ; font-weight: 600 ; }
 .chart.scale .scale-sub { font-size: 9.5px ; fill: var(--chart-text) ; }
 .chart.scale .scale-none { font-size: 10px ; fill: var(--muted) ; font-style: italic ; }
+.chart.scale .axis-title { font-size: 10.5px ; fill: var(--muted) ; font-weight: 500 ; }
+.chart.scale .norm-key .bar { fill: var(--muted) ; opacity: 0.7 ; }
+.chart.scale .norm-key text { font-size: 10px ; fill: var(--chart-text) ; }
+.chart.scale.scatter .bar { stroke: var(--surface) ; stroke-width: 1.2 ; }
+.chart.scale.scatter .bar.hollow { stroke: #f2a600 ; stroke-width: 1.5 ; }
 .chart.scale .scale-item { cursor: pointer ; outline: none ; transition: opacity 0.12s ; }
-.chart.scale:has(.scale-item:hover, .scale-item:focus-visible) .scale-item:not(:hover):not(:focus-visible) { opacity: 0.28 ; }
-.chart.scale .scale-item:hover .scale-name, .chart.scale .scale-item:focus-visible .scale-name { fill: var(--chart-value) ; font-weight: 600 ; }
+.chart.scale:has(.scale-item:hover, .scale-item:focus-visible, .scale-item.hl) .scale-item:not(:hover):not(:focus-visible):not(.hl) { opacity: 0.28 ; }
+.chart.scale .scale-item:hover .scale-name, .chart.scale .scale-item:focus-visible .scale-name, .chart.scale .scale-item.hl .scale-name { fill: var(--chart-value) ; font-weight: 600 ; }
 .chart.scale .bar.hollow { fill-opacity: 0.22 ; stroke: #f2a600 ; stroke-width: 1.4 ; }
-.chart.scale .part-line { stroke: #257de0 ; stroke-width: 1.4 ; stroke-dasharray: 3 2.5 ; }
-.chart.scale .part-dot { fill: var(--surface) ; stroke: #257de0 ; stroke-width: 1.6 ; }
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) .chart.scale .bar.hollow { stroke: #d28e05 ; }
-    :root:not([data-theme="light"]) .chart.scale .part-line, :root:not([data-theme="light"]) .chart.scale .part-dot { stroke: #338ced ; }
 }
 :root[data-theme="dark"] .chart.scale .bar.hollow { stroke: #d28e05 ; }
-:root[data-theme="dark"] .chart.scale .part-line, :root[data-theme="dark"] .chart.scale .part-dot { stroke: #338ced ; }
 .digest-tldr { margin: 0.3em 0 0.5em ; max-width: 48rem ; }
 .digest-more > summary { cursor: pointer ; color: var(--hi) ; }
 .digest-more[open] > summary { margin-bottom: 0.6em ; }

@@ -911,4 +911,26 @@ document.addEventListener("click", function (e) {
 		var a = e.target.closest && e.target.closest("a.scale-item");
 		if (a) open(a.getAttribute("href"));
 	});
+	document.querySelectorAll(".digest-charts").forEach(function (box) {
+		var p = box.querySelector(".chart.pie"), s = box.querySelector(".chart.scale");
+		if (!p || !s) return;
+		var key = function (el) { return Array.prototype.find.call(el.classList, function (c) { return c.indexOf("pie-") === 0 && c !== "pie-item"; }); };
+		var clr = function () { box.querySelectorAll(".hl").forEach(function (x) { x.classList.remove("hl"); }); };
+		var link = function (src, dst, sel) {
+			src.querySelectorAll(sel).forEach(function (el) {
+				var k = key(el);
+				if (!k) return;
+				var on = function () {
+					clr();
+					dst.querySelectorAll("." + k).forEach(function (x) { x.classList.add("hl"); });
+				};
+				el.addEventListener("mouseenter", on);
+				el.addEventListener("focus", on);
+				el.addEventListener("mouseleave", clr);
+				el.addEventListener("blur", clr);
+			});
+		};
+		link(p, s, ".pie-item");
+		link(s, p, ".scale-item");
+	});
 })();

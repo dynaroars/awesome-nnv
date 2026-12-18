@@ -69,15 +69,17 @@ The top level holds only `backend/`, `frontend/`, `README.md`, `makefile`, `AGEN
     The reviewers' scores and confidences of the accepted in-scope papers (public reviews; numbers only, never review
     text) go to `backend/data/json/review_scores.json`, keyed by forum (the maintainer's request, 2026-12-18). A
     digest month with rows in `backend/data/csv/digest_topics.csv` (month, area, tldr, written; the maintainer's
-    request of 2026-12-18, December 2026) is grouped by topic instead of by conference: each area shows a short TLDR
+    request of 2026-12-18, December and September 2026) is grouped by topic instead of by conference: each area shows a short TLDR
     and its papers in a dropdown, areas by average review score (then paper count), papers by average score, each
     with its scores as "score (confidence)" (`areas` in `digest.json`). Such a month has no month summary (the
     maintainer did not want it) and the automatic update leaves it alone.
+    Its papers show no session, time or city (the conference is over), and a month without review scores (September
+    2026, NeurIPS) orders topics by paper count then name and papers by title.
     The papers of such a month show a three-column table (input property, output property, network, with the model's
     scale in bold on top), a "Builds on" line (the established technique the paper extends and its own addition) and
     the experimental result under it, from the columns `input`, `output`, `network`, `scale`, `method`, `result` of
     `digest.csv` (the maintainer's request of 2026-12-18); a paper without them shows its one-line `summary`. The six
-    fields of the 20 ICLR 2027 papers were read from their PDFs, not their abstracts, and audited against the raw
+    fields of the 20 ICLR 2027 papers (December 2026) and the 27 NeurIPS 2026 papers (September 2026) were read from their PDFs, not their abstracts, and audited against the raw
     paper text: state only what the paper states ("not stated" otherwise), the threat model as the input property,
     the verified or certified property as the output property, the scale as numbers (parameters, layers, widths) or
     model names, never a size judgement. The other five fields and the topic TLDRs use concise American-English prose
@@ -86,11 +88,13 @@ The top level holds only `backend/`, `frontend/`, `README.md`, `makefile`, `AGEN
     dumps, or verbose verbal-fraction substitutes; the scale line and the review scores keep their numbers. Keep
     strict column separation (no repeating scale in network, no method mechanics in output, no meta-commentary). One
     concrete NNV phrase per field is wrapped in `**...**` and rendered as a highlight (`markdownify`, `strong` in
-    `.digest-facts` and `.digest-result`). When a topic-grouped month also fills `short`, `params` and `params_note`
-    in `digest.csv`, `charts.scale_bars` renders a log-scale horizontal bar chart of the largest verified or certified
-    network per paper (colored by primary area, clicking a bar opens its topic dropdown and jumps to the paper) beside
-    the topic pie chart in `.fig-row.digest-charts` (hollow bar for LUT6 circuits, dashed marker for partial-block LLM
-    enclosures).
+    `.digest-facts` and `.digest-result`). When a topic-grouped month also fills `short`, `params`, `radius`,
+    `radius_norm` and `tightness` in `digest.csv`, `charts.scale_scatter` renders a 2D log–log bubble scatter plot of
+    input perturbation radius (ℓp equivalent, with a broken-axis `∞` column for global Lipschitz bounds) vs. model
+    parameters (colored and patterned by primary area, shaped by ℓ2/ℓ∞/ℓ1/ℓ0 norm, sized by verified rate or output
+    tightness; clicking a point opens its topic dropdown and jumps to the paper; hovering or focusing an area in the
+    pie chart highlights its points in the scatter plot and vice versa) beside the topic pie chart in
+    `.fig-row.digest-charts`.
   - `fetch_pdfs.py` (`make pdfs`): a PDF of every NNV paper in `backend/data/pdf/<area>/<paper id>.pdf` (git-ignored;
     the area is the primary area, the id the Scholar-style id). Copied from the maintainer's `~/Area/llmwiki/raw` when
     a PDF there has the paper's title on its first page (matched by title, never by file name: ids clash), downloaded
@@ -427,7 +431,9 @@ per year (`/digest/YYYY/`) in a single `write_stubs` call (it clears the folder)
 - Front page, bottom right: a pie of papers by primary area, largest first clockwise from the top (the maintainer's
   request of 2026-11-27, chosen over ranked bars; `charts.pie`). Each area keeps a fixed colour (`.pie-<key>` in
   `style.css`): the eight validated categorical hues cycled in size order (a hue repeats only eight slices
-  apart; ties drawn in `AREAS` order), checked with the palette validator on the drawn ring in both themes (all pass;
+  apart; ties drawn in `AREAS` order), with diagonal stripe overlays (`AREA_PAT` in `charts.py`: `architectures`,
+  `inputs`, `quantized`, `repair`, `outputs`) so no two areas share the same visual fill on the pie or scatter
+  charts. Checked with the palette validator on the drawn ring in both themes (all pass;
   the earlier one-blue ramp failed every check, and deeper steps of the hues failed colour-blind separation next to
   their base hue). Re-run the check when the size order changes. Slice, leader line and label form one focusable `<g>`: hovering or focusing any of them
   highlights the area and dims the rest (CSS `:has`; class `hl` forces the state for screenshots).
