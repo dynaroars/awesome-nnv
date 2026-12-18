@@ -170,3 +170,13 @@ class AutoUpdateTest(unittest.TestCase):
         near = conference_windows(datetime.date(2026, 1, 30))  # ICLR 2026 notified 2026-01-25
         self.assertIn(("iclr", 2026), near)
         self.assertNotIn(("iclr", 2026), conference_windows(datetime.date(2026, 6, 1)))
+
+
+class IclrMatchTest(unittest.TestCase):
+    def test_preprint_matches_renamed_submission(self):
+        from fetch_iclr import fuzzy
+        text = "We verify quantized networks against simultaneous bitflip faults using multiparameter bound propagation and branching."
+        subs = [{"forum": "a", "title": "Verifying Networks Against Bit-Flip Faults", "abstract": text},
+                {"forum": "b", "title": "Diffusion Models for Tabular Data", "abstract": "A generative approach to mixed-type tables with denoising."}]
+        found = fuzzy(subs, [{"id": "1", "title": "Towards Bit-Flip Verification", "abstract": text}])
+        self.assertEqual([f["forum"] for f in found], ["a"])

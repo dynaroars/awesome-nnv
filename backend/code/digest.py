@@ -24,7 +24,7 @@ import re
 import sys
 import zoneinfo
 
-from common import CSV_DIR, FRONTEND, RAW, virtual_track, VENUE_NAME, conference_month, norm_title, read_csv, read_json
+from common import CSV_DIR, FRONTEND, JSON_DIR, RAW, virtual_track, VENUE_NAME, conference_month, norm_title, read_csv, read_json
 
 ACCEPTANCE = CSV_DIR / "acceptance.csv"
 DIGEST = CSV_DIR / "digest.csv"
@@ -217,6 +217,10 @@ def vlogo(v):
     return next((f"img/venues/{v}.{x}" for x in ("svg", "png") if (FRONTEND / "static" / "img" / "venues" / f"{v}.{x}").exists()), "")
 
 
+def fmt(x):
+    return "" if x is None else str(int(x)) if float(x) == int(x) else str(x)
+
+
 def month_label(month):
     y, m = month.split("-")
     return f"{calendar.month_name[int(m)]} {y}"
@@ -291,8 +295,22 @@ def build(papers, warn=lambda text: None, today=None):
                 gs[nm].update(city=c, flag=w["flag"], total=w["total"])
         for g in gs.values():
             g["papers"].sort(key=lambda e: (e.get("where") or [{"at": "~"}])[0]["at"])
+        scores = read_json(JSON_DIR / "review_scores.json", {})
+        ar = {}
+        for e in items:
+            f = re.search(r"openreview\.net/forum\?id=([\w-]+)", e.get("url") or "")
+            rv = scores.get(f[1]) if f else None
+            if rv:
+                e["reviews"] = [{"score": fmt(a), "confidence": fmt(b)} for a, b in rv]
+                e["mean"] = round(sum(a for a, _ in rv) / len(rv), 2)
+            ar.setdefault(e["area"], {"key": e["area"], "name": e["area_name"], "papers": []})["papers"].append(e)
+        for a in ar.values():
+            a["papers"].sort(key=lambda e: (-e.get("mean", 0), e["title"].lower()))
+            ms = [e["mean"] for e in a["papers"] if "mean" in e]
+            a["mean"] = round(sum(ms) / len(ms), 2) if ms else 0
+        scored = sum(1 for e in items if "mean" in e)
         intro = intros.get(month, {})
-        out.append({"month": month, "label": month_label(month), "in_progress": month == today.strftime("%Y-%m"),
+        out.append({"month": month, "areas": sorted(ar.values(), key=lambda a: (-a["mean"], a["name"])) if scored * 2 > len(items) else [], "label": month_label(month), "in_progress": month == today.strftime("%Y-%m"),
                     "intro": intro.get("intro", ""), "papers": items, "count": len(items),
                     "by_conf": sum(1 for e in items if e.get("by_conf")),
                     "groups": sorted(gs.values(), key=lambda g: -len(g["papers"])),

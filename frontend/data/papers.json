@@ -1,5 +1,545 @@
 [
  {
+  "id": "anon2027certified",
+  "key": "accepted/iclr2027/acertifiedrobustnessframeworkforbackdoorpoisoningattacksusin",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "A Certified Robustness Framework for Backdoor Poisoning Attacks using $f$-Divergences",
+  "url": "https://openreview.net/forum?id=m8PrG1xwE3",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "probabilistic",
+  "area_name": "Probabilistic certification",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027certifying",
+  "key": "accepted/iclr2027/certifyingrobustnessbybetting",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Certifying Robustness by Betting",
+  "url": "https://openreview.net/forum?id=esNaWlyXGa",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "probabilistic",
+  "area_name": "Probabilistic certification",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027enabling",
+  "key": "accepted/iclr2027/enablingcertifiedrobustnessforllmsatlargeperturbationradiivi",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Enabling Certified Robustness for LLMs at Large Perturbation Radii via Corruption-Rate Randomization",
+  "url": "https://openreview.net/forum?id=uYVLkvGOSL",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "probabilistic",
+  "area_name": "Probabilistic certification",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027fast",
+  "key": "accepted/iclr2027/fastrandomizedsmoothingviarepresentationspacedenoising",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Fast Randomized Smoothing via Representation Space Denoising",
+  "url": "https://openreview.net/forum?id=l69cFqdnt6",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "probabilistic",
+  "area_name": "Probabilistic certification",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027formal",
+  "key": "accepted/iclr2027/formalverificationofkolmogorovarnoldnetworks",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Formal Verification of Kolmogorov-Arnold Networks",
+  "url": "https://openreview.net/forum?id=ooPc1aQXLJ",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "architectures",
+  "area_name": "Beyond feed-forward nets",
+  "tags": [
+   {
+    "key": "bounds",
+    "name": "Bound propagation & abstract interpretation"
+   }
+  ],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027foserl",
+  "key": "accepted/iclr2027/foserlformalsequentialrobustnesscertificationforreinforcemen",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "FoSeRL: Formal Sequential Robustness Certification for Reinforcement Learning Policies",
+  "url": "https://openreview.net/forum?id=w2r3YhsbXj",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "control",
+  "area_name": "NN control systems",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027implicit",
+  "key": "accepted/iclr2027/implicitlowranktrainingdynamicsindirectlyparameterizedlipsch",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Implicit Low-Rank Training Dynamics in Directly Parameterized Lipschitz-Bounded deep Networks",
+  "url": "https://openreview.net/forum?id=3oPUUM5eEu",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "training",
+  "area_name": "Certified training",
+  "tags": [
+   {
+    "key": "bounds",
+    "name": "Bound propagation & abstract interpretation"
+   }
+  ],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027improved",
+  "key": "accepted/iclr2027/improvedcertifiedrobustnessandadversarialattacksforrateencod",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Improved Certified Robustness and Adversarial Attacks for Rate-Encoded Spiking Neural Networks",
+  "url": "https://openreview.net/forum?id=OqQi651YHl",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "probabilistic",
+  "area_name": "Probabilistic certification",
+  "tags": [
+   {
+    "key": "architectures",
+    "name": "Beyond feed-forward nets"
+   }
+  ],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027parameterized",
+  "key": "accepted/iclr2027/parameterizedcomplexityoflplipschitzconstantsforinputconvexn",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Parameterized Complexity of $L_p$-Lipschitz Constants for Input Convex Neural Networks and $L_p$-Norm Maximization over Zonotopes",
+  "url": "https://openreview.net/forum?id=rgimPbYcW6",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "bounds",
+  "area_name": "Bound propagation & abstract interpretation",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "niazi2027randomized",
+  "key": "accepted/iclr2027/randomizedmanifoldsmoothingforformalrobustnesstosemantically",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Randomized Manifold Smoothing for Formal Robustness to Semantically Meaningful Perturbations",
+  "url": "https://openreview.net/forum?id=junLsbcJhV",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "probabilistic",
+  "area_name": "Probabilistic certification",
+  "tags": [
+   {
+    "key": "inputs",
+    "name": "Beyond ℓp input properties"
+   }
+  ],
+  "authors": [
+   {
+    "name": "Daniya Niazi",
+    "slug": ""
+   },
+   {
+    "name": "Alaa Anani",
+    "slug": "alaa-anani"
+   },
+   {
+    "name": "Bernt Schiele",
+    "slug": "bernt-schiele"
+   },
+   {
+    "name": "Jonas Fischer",
+    "slug": ""
+   }
+  ],
+  "pres": "",
+  "tracked": true
+ },
+ {
+  "id": "anon2027real",
+  "key": "accepted/iclr2027/realtimecertificationofrobustnessforaednnswiththediffmilpmod",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "REAL-TIME Certification of robustness for AE-DNNs with the Diff MILP Model",
+  "url": "https://openreview.net/forum?id=W7ueKChKEc",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "complete",
+  "area_name": "Complete verification",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027scalip",
+  "key": "accepted/iclr2027/scalipbridgingthescalabilitytightnessgapinlipschitzestimatio",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "ScaLip: Bridging the Scalability–Tightness Gap in Lipschitz Estimation of Deep Neural Networks",
+  "url": "https://openreview.net/forum?id=1k9PnfXPSJ",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "bounds",
+  "area_name": "Bound propagation & abstract interpretation",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027semidefinite",
+  "key": "accepted/iclr2027/semidefiniteboundpropagationforneuralnetworkverificationwith",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Semidefinite Bound Propagation for Neural Network Verification with General Activations",
+  "url": "https://openreview.net/forum?id=3ObHj7a5Re",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "bounds",
+  "area_name": "Bound propagation & abstract interpretation",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027sl",
+  "key": "accepted/iclr2027/slsdpascalablelayerbylayersdpapproachforrobustnessanalysisof",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "SL-SDP: A Scalable Layer-by-Layer SDP Approach for Robustness Analysis of Deep Neural Networks",
+  "url": "https://openreview.net/forum?id=PLs454LkZw",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "bounds",
+  "area_name": "Bound propagation & abstract interpretation",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "anon2027towards",
+  "key": "accepted/iclr2027/towardsrobustreasoningtrajectoriescertifyingchainofthoughtpr",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Towards Robust Reasoning Trajectories: Certifying Chain-of-Thought Prefix Stability under Local Perturbations",
+  "url": "https://openreview.net/forum?id=rJiqdyAaRm",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "bounds",
+  "area_name": "Bound propagation & abstract interpretation",
+  "tags": [
+   {
+    "key": "architectures",
+    "name": "Beyond feed-forward nets"
+   }
+  ],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "duong2027towards",
+  "key": "accepted/iclr2027/towardsverifyingneuralnetworksagainstmultiparameterbitflippe",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Towards Verifying Neural Networks Against Multi-Parameter Bit-Flip Perturbations",
+  "url": "https://openreview.net/forum?id=Qb1S3aJ2Ir",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "quantized",
+  "area_name": "Quantized & bit-level",
+  "tags": [],
+  "authors": [
+   {
+    "name": "Hai Duong",
+    "slug": "hai-duong"
+   },
+   {
+    "name": "Thanh Le",
+    "slug": "thanh-le"
+   },
+   {
+    "name": "Ho Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "ThanhVu Nguyen",
+    "slug": "thanhvu-nguyen"
+   }
+  ],
+  "pres": "",
+  "tracked": true
+ },
+ {
+  "id": "fingerhut2027training",
+  "key": "accepted/iclr2027/trainingmixedmonotoneneuralnetworksforverificationwithoutset",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Training Mixed-Monotone Neural Networks for Verification Without Set Propagation",
+  "url": "https://openreview.net/forum?id=cRsmDAYneb",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "training",
+  "area_name": "Certified training",
+  "tags": [
+   {
+    "key": "architectures",
+    "name": "Beyond feed-forward nets"
+   }
+  ],
+  "authors": [
+   {
+    "name": "Jonas Fingerhut",
+    "slug": ""
+   },
+   {
+    "name": "Lukas Koller",
+    "slug": "lukas-koller"
+   },
+   {
+    "name": "Matthias Althoff",
+    "slug": "matthias-althoff"
+   }
+  ],
+  "pres": "",
+  "tracked": true
+ },
+ {
+  "id": "anon2027verification",
+  "key": "accepted/iclr2027/verificationguidedsafetyrepairoflearnedcontrollers",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Verification-Guided Safety-Repair of Learned Controllers",
+  "url": "https://openreview.net/forum?id=UIngjIIVGR",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "repair",
+  "area_name": "Repair & patching",
+  "tags": [
+   {
+    "key": "control",
+    "name": "NN control systems"
+   }
+  ],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
+  "id": "duong2027zonogpt",
+  "key": "accepted/iclr2027/zonogpttowardsanabstractdomainforverifyinglargegptmodels",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
+  "url": "https://openreview.net/forum?id=AV3WQu1TNa",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "bounds",
+  "area_name": "Bound propagation & abstract interpretation",
+  "tags": [
+   {
+    "key": "architectures",
+    "name": "Beyond feed-forward nets"
+   }
+  ],
+  "authors": [
+   {
+    "name": "Hai Duong",
+    "slug": "hai-duong"
+   },
+   {
+    "name": "Thanh Le",
+    "slug": "thanh-le"
+   },
+   {
+    "name": "ThanhVu Nguyen",
+    "slug": "thanhvu-nguyen"
+   }
+  ],
+  "pres": "",
+  "tracked": true
+ },
+ {
+  "id": "anon2027zubov",
+  "key": "accepted/iclr2027/zubovnetanchoredneuralnetworksforlearningmaximallyapunovfunc",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Zubov-Net: Anchored Neural Networks for Learning Maximal Lyapunov Functions with Formal Guarantees",
+  "url": "https://openreview.net/forum?id=x9LbWvc6fO",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "control",
+  "area_name": "NN control systems",
+  "tags": [],
+  "authors": [],
+  "pres": "",
+  "tracked": false
+ },
+ {
   "id": "ma2027local",
   "key": "accepted/icse2027/localnonlinearsubstitutionforboundingactivationfunctions",
   "date": "2027-05",

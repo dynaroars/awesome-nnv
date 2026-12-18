@@ -94,6 +94,22 @@ def landing_pdf_urls(url):
     return out
 
 
+_CLIENT = []
+
+
+def logged_pdf(forum):
+    from fetch_reviews import login, retry
+    try:
+        if not _CLIENT:
+            _CLIENT.append(login()[0])
+        data = retry(_CLIENT[0].get_pdf, forum)
+    except Exception as e:
+        print(f"  warning: no OpenReview PDF for {forum}: {str(e)[:80]}", file=sys.stderr)
+        data = None
+    time.sleep(1)
+    return data
+
+
 def main():
     ap = argparse.ArgumentParser(description="Keep a PDF of every NNV paper in backend/data/pdf/<area>/<id>.pdf: copied from ~/Area/llmwiki when it has the paper, downloaded otherwise (arXiv, OpenReview, OpenAlex open-access links, proceedings pages).")
     ap.add_argument("--no-download", action="store_true", help="only copy from the wiki")
@@ -148,6 +164,14 @@ def main():
                     break
             if done:
                 break
+        forum = re.search(r"openreview\.net/(?:forum|pdf)\?id=([\w-]+)", p.get("url") or "")
+        if not done and forum:
+            data = logged_pdf(forum[1])
+            if is_pdf(data):
+                dest.write_bytes(data)
+                stats["download"] += 1
+                print(f"  {p['id']}: OpenReview, logged in", file=sys.stderr)
+                done = True
         if not done:
             missing.append(p)
     print(f"{stats['have']} already there, {stats['wiki']} copied from the wiki, {stats['download']} downloaded, "

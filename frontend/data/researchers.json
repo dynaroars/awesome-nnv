@@ -7529,8 +7529,8 @@
   "award_place": 1,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 24,
-  "member_rank": 24,
+  "recent_rank": 27,
+  "member_rank": 27,
   "institution_name": "University of Illinois Urbana-Champaign",
   "institution_local_name": "University of Illinois Urbana-Champaign",
   "group_label": "Huan Zhang group",
@@ -8239,8 +8239,8 @@
   "award_place": 2,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 19,
-  "member_rank": 19,
+  "recent_rank": 20,
+  "member_rank": 20,
   "institution_name": "Technical University of Munich",
   "institution_local_name": "Technical University of Munich",
   "group_label": "DAML",
@@ -9207,8 +9207,8 @@
   "award_place": 16,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 29,
-  "member_rank": 29,
+  "recent_rank": 32,
+  "member_rank": 32,
   "institution_name": "Pennsylvania State University",
   "institution_local_name": "Pennsylvania State University",
   "group_label": "Jia group",
@@ -10747,8 +10747,8 @@
   "award_place": 16,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 2,
-  "member_rank": 2,
+  "recent_rank": 6,
+  "member_rank": 6,
   "institution_name": "University of Cologne",
   "institution_local_name": "University of Cologne",
   "group_label": "DAML",
@@ -13036,8 +13036,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 52,
-  "member_rank": 52,
+  "recent_rank": 54,
+  "member_rank": 54,
   "institution_name": "Simon Fraser University",
   "institution_local_name": "Simon Fraser University",
   "group_label": "TAI Lab",
@@ -15340,6 +15340,529 @@
   "filled": false
  },
  {
+  "slug": "thanhvu-nguyen",
+  "name": "ThanhVu Nguyen",
+  "group": "neuralsat",
+  "group_name": "ROARS Lab",
+  "role": "faculty",
+  "institution": "George Mason University",
+  "institution_short": "GMU",
+  "institution_local": "George Mason University",
+  "institution_local_short": "GMU",
+  "country": "US",
+  "country_local": "US",
+  "homepage": "https://roars.dev",
+  "orcid": "",
+  "openreview": "~ThanhVu_Nguyen1",
+  "scholar": "TLcVQ-MAAAAJ",
+  "photo": "img/people/thanhvu-nguyen.jpg",
+  "dblp": [
+   "https://dblp.org/pid/19/7057.html"
+  ],
+  "to_confirm": "",
+  "papers": 10,
+  "citations": 112,
+  "venues": {
+   "iclr": 2,
+   "neurips": 3,
+   "fse": 2,
+   "cvpr": 1,
+   "ase": 1,
+   "cav": 1
+  },
+  "fields": {
+   "ml": 5,
+   "cv": 1,
+   "pl": 0,
+   "se": 3,
+   "lv": 1,
+   "ai": 0,
+   "sec": 0,
+   "ro": 0,
+   "nlp": 0,
+   "da": 0,
+   "dm": 0,
+   "emb": 0
+  },
+  "areas": {
+   "complete": 4,
+   "bounds": 1,
+   "probabilistic": 0,
+   "training": 0,
+   "repair": 0,
+   "explanations": 0,
+   "control": 0,
+   "relational": 0,
+   "architectures": 0,
+   "quantized": 1,
+   "other": 2,
+   "inputs": 2,
+   "outputs": 0
+  },
+  "years": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 1,
+   "2025": 4,
+   "2026": 3,
+   "2027": 2
+  },
+  "score_fields": {
+   "ml": 1.5,
+   "cv": 0.25,
+   "pl": 0.0,
+   "se": 1.0,
+   "lv": 0.333,
+   "ai": 0.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.0,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "score": 3.083,
+  "first_author": 0,
+  "last_author": 6,
+  "coauthors": [
+   {
+    "slug": "hai-duong",
+    "name": "Hai Duong",
+    "papers": 9
+   },
+   {
+    "slug": "thanh-le",
+    "name": "Thanh Le",
+    "papers": 5
+   },
+   {
+    "slug": "matthew-b-dwyer",
+    "name": "Matthew B. Dwyer",
+    "papers": 4
+   },
+   {
+    "slug": "lam-nguyen",
+    "name": "Lam Nguyen",
+    "papers": 2
+   },
+   {
+    "slug": "david-shriver",
+    "name": "David Shriver",
+    "papers": 1
+   },
+   {
+    "slug": "linhan-li",
+    "name": "Linhan Li",
+    "papers": 1
+   },
+   {
+    "slug": "dong-xu",
+    "name": "Dong Xu",
+    "papers": 1
+   }
+  ],
+  "paper_list": [
+   {
+    "id": "duong2027towards",
+    "key": "accepted/iclr2027/towardsverifyingneuralnetworksagainstmultiparameterbitflippe",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "Towards Verifying Neural Networks Against Multi-Parameter Bit-Flip Perturbations",
+    "url": "https://openreview.net/forum?id=Qb1S3aJ2Ir",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "quantized",
+    "area_name": "Quantized & bit-level",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "Ho Nguyen",
+      "slug": ""
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2027zonogpt",
+    "key": "accepted/iclr2027/zonogpttowardsanabstractdomainforverifyinglargegptmodels",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
+    "url": "https://openreview.net/forum?id=AV3WQu1TNa",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "bounds",
+    "area_name": "Bound propagation & abstract interpretation",
+    "tags": [
+     {
+      "key": "architectures",
+      "name": "Beyond feed-forward nets"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2026verifyingc",
+    "key": "openreview/U2N3YhilwS",
+    "date": "2026-12",
+    "venue": "neurips",
+    "venue_name": "NeurIPS",
+    "year": 2026,
+    "field": "ml",
+    "title": "Verifying Neural Networks with Reinforcement Learning",
+    "url": "https://openreview.net/forum?id=U2N3YhilwS",
+    "citations": 6,
+    "arxiv": "2609.34553",
+    "source": "neurips.cc",
+    "unofficial": false,
+    "issue": "",
+    "area": "complete",
+    "area_name": "Complete verification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2026verifyingb",
+    "key": "journals/pacmse/DuongLNN26",
+    "date": "2026-07",
+    "venue": "fse",
+    "venue_name": "FSE",
+    "year": 2026,
+    "field": "se",
+    "title": "Verifying Structural Robustness of Deep Neural Network",
+    "url": "https://doi.org/10.1145/3797095",
+    "citations": 9,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "FSE",
+    "area": "inputs",
+    "area_name": "Beyond ℓp input properties",
+    "tags": [
+     {
+      "key": "bounds",
+      "name": "Bound propagation & abstract interpretation"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "Lam Nguyen",
+      "slug": "lam-nguyen"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2026verifying",
+    "key": "conf/cvpr/DuongNLN26",
+    "date": "2026-06",
+    "venue": "cvpr",
+    "venue_name": "CVPR",
+    "year": 2026,
+    "field": "cv",
+    "title": "Verifying Neural Network Robustness with Dual Perturbations",
+    "url": "https://dblp.org/rec/conf/cvpr/DuongNLN26",
+    "citations": null,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "inputs",
+    "area_name": "Beyond ℓp input properties",
+    "tags": [
+     {
+      "key": "bounds",
+      "name": "Bound propagation & abstract interpretation"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Lam Nguyen",
+      "slug": "lam-nguyen"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": "highlight"
+   },
+   {
+    "id": "duong2025compositional",
+    "key": "conf/nips/DuongSND25",
+    "date": "2025-12",
+    "venue": "neurips",
+    "venue_name": "NeurIPS",
+    "year": 2025,
+    "field": "ml",
+    "title": "Compositional Neural Network Verification via Assume-Guarantee Reasoning",
+    "url": "https://dblp.org/rec/conf/nips/DuongSND25",
+    "citations": 13,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "complete",
+    "area_name": "Complete verification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "David Shriver",
+      "slug": "david-shriver"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     },
+     {
+      "name": "Matthew B. Dwyer",
+      "slug": "matthew-b-dwyer"
+     }
+    ],
+    "pres": "spotlight"
+   },
+   {
+    "id": "duong2025generating",
+    "key": "conf/nips/DuongND25",
+    "date": "2025-12",
+    "venue": "neurips",
+    "venue_name": "NeurIPS",
+    "year": 2025,
+    "field": "ml",
+    "title": "Generating and Checking DNN Verification Proofs",
+    "url": "https://dblp.org/rec/conf/nips/DuongND25",
+    "citations": 12,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "other",
+    "area_name": "Other",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     },
+     {
+      "name": "Matthew B. Dwyer",
+      "slug": "matthew-b-dwyer"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "li2025destabilizing",
+    "key": "conf/kbse/LiN25",
+    "date": "2025-11",
+    "venue": "ase",
+    "venue_name": "ASE",
+    "year": 2025,
+    "field": "se",
+    "title": "Destabilizing Neurons to Generate Challenging Neural Network Verification Benchmarks",
+    "url": "https://doi.org/10.1109/ase63991.2025.00115",
+    "citations": 4,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "other",
+    "area_name": "Other",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Linhan Li",
+      "slug": "linhan-li"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2025neuralsat",
+    "key": "conf/cav/DuongND25",
+    "date": "2025-07",
+    "venue": "cav",
+    "venue_name": "CAV",
+    "year": 2025,
+    "field": "lv",
+    "title": "NeuralSAT: A High-Performance Verification Tool for Deep Neural Networks",
+    "url": "https://doi.org/10.1007/978-3-031-98679-6_19",
+    "citations": 28,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "complete",
+    "area_name": "Complete verification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     },
+     {
+      "name": "Matthew B. Dwyer",
+      "slug": "matthew-b-dwyer"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2024harnessing",
+    "key": "journals/pacmse/Duong0ND24",
+    "date": "2024-07",
+    "venue": "fse",
+    "venue_name": "FSE",
+    "year": 2024,
+    "field": "se",
+    "title": "Harnessing Neuron Stability to Improve DNN Verification",
+    "url": "https://doi.org/10.1145/3643765",
+    "citations": 40,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "FSE",
+    "area": "complete",
+    "area_name": "Complete verification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Dong Xu",
+      "slug": "dong-xu"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     },
+     {
+      "name": "Matthew B. Dwyer",
+      "slug": "matthew-b-dwyer"
+     }
+    ],
+    "pres": ""
+   }
+  ],
+  "recent_papers": 5,
+  "recent_score": 1.417,
+  "five_papers": 10,
+  "five_score": 3.083,
+  "oral": 0,
+  "spotlight": 1,
+  "highlight": 1,
+  "awards": 2,
+  "award_rank": 14,
+  "award_place": 14,
+  "award_tied": true,
+  "award_of": 62,
+  "recent_rank": 2,
+  "member_rank": 2,
+  "institution_name": "George Mason University",
+  "institution_local_name": "George Mason University",
+  "group_label": "ROARS Lab",
+  "group_label_local": "ROARS Lab",
+  "color": "neuralsat",
+  "hue": 5,
+  "shape": "square",
+  "filled": true
+ },
+ {
   "slug": "binghui-wang",
   "name": "Binghui Wang",
   "group": "jia-psu",
@@ -16050,8 +16573,8 @@
   "award_place": 16,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 65,
-  "member_rank": 65,
+  "recent_rank": 67,
+  "member_rank": 67,
   "institution_name": "Illinois Institute of Technology",
   "institution_local_name": "Illinois Institute of Technology",
   "group_label": "Jia group",
@@ -16628,8 +17151,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 66,
-  "member_rank": 66,
+  "recent_rank": 68,
+  "member_rank": 68,
   "institution_name": "Duke University",
   "institution_local_name": "Duke University",
   "group_label": "Gong group",
@@ -19863,40 +20386,41 @@
   "filled": true
  },
  {
-  "slug": "thanhvu-nguyen",
-  "name": "ThanhVu Nguyen",
+  "slug": "hai-duong",
+  "name": "Hai Duong",
   "group": "neuralsat",
   "group_name": "ROARS Lab",
-  "role": "faculty",
+  "role": "researcher",
   "institution": "George Mason University",
-  "institution_short": "GMU",
+  "institution_short": "George Mason University",
   "institution_local": "George Mason University",
   "institution_local_short": "GMU",
   "country": "US",
   "country_local": "US",
-  "homepage": "https://roars.dev",
+  "homepage": "https://hocdot.github.io/",
   "orcid": "",
-  "openreview": "~ThanhVu_Nguyen1",
-  "scholar": "TLcVQ-MAAAAJ",
-  "photo": "img/people/thanhvu-nguyen.jpg",
+  "openreview": "~Hai_Duong1",
+  "scholar": "CPSuIeEAAAAJ",
+  "photo": "img/people/hai-duong.jpg",
   "dblp": [
-   "https://dblp.org/pid/19/7057.html"
+   "https://dblp.org/pid/322/8139.html",
+   "https://dblp.org/pid/322/8139-2.html"
   ],
-  "to_confirm": "",
-  "papers": 8,
-  "citations": 112,
+  "to_confirm": "current post",
+  "papers": 9,
+  "citations": 108,
   "venues": {
+   "iclr": 2,
    "neurips": 3,
    "fse": 2,
    "cvpr": 1,
-   "ase": 1,
    "cav": 1
   },
   "fields": {
-   "ml": 3,
+   "ml": 5,
    "cv": 1,
    "pl": 0,
-   "se": 3,
+   "se": 2,
    "lv": 1,
    "ai": 0,
    "sec": 0,
@@ -19908,7 +20432,7 @@
   },
   "areas": {
    "complete": 4,
-   "bounds": 0,
+   "bounds": 1,
    "probabilistic": 0,
    "training": 0,
    "repair": 0,
@@ -19916,8 +20440,8 @@
    "control": 0,
    "relational": 0,
    "architectures": 0,
-   "quantized": 0,
-   "other": 2,
+   "quantized": 1,
+   "other": 1,
    "inputs": 2,
    "outputs": 0
   },
@@ -19930,15 +20454,15 @@
    "2022": 0,
    "2023": 0,
    "2024": 1,
-   "2025": 4,
+   "2025": 3,
    "2026": 3,
-   "2027": 0
+   "2027": 2
   },
   "score_fields": {
-   "ml": 0.917,
+   "ml": 1.5,
    "cv": 0.25,
    "pl": 0.0,
-   "se": 1.0,
+   "se": 0.5,
    "lv": 0.333,
    "ai": 0.0,
    "sec": 0.0,
@@ -19948,24 +20472,24 @@
    "dm": 0.0,
    "emb": 0.0
   },
-  "score": 2.5,
-  "first_author": 0,
-  "last_author": 4,
+  "score": 2.583,
+  "first_author": 9,
+  "last_author": 0,
   "coauthors": [
    {
-    "slug": "hai-duong",
-    "name": "Hai Duong",
-    "papers": 7
+    "slug": "thanhvu-nguyen",
+    "name": "ThanhVu Nguyen",
+    "papers": 9
+   },
+   {
+    "slug": "thanh-le",
+    "name": "Thanh Le",
+    "papers": 5
    },
    {
     "slug": "matthew-b-dwyer",
     "name": "Matthew B. Dwyer",
     "papers": 4
-   },
-   {
-    "slug": "thanh-le",
-    "name": "Thanh Le",
-    "papers": 3
    },
    {
     "slug": "lam-nguyen",
@@ -19978,17 +20502,89 @@
     "papers": 1
    },
    {
-    "slug": "linhan-li",
-    "name": "Linhan Li",
-    "papers": 1
-   },
-   {
     "slug": "dong-xu",
     "name": "Dong Xu",
     "papers": 1
    }
   ],
   "paper_list": [
+   {
+    "id": "duong2027towards",
+    "key": "accepted/iclr2027/towardsverifyingneuralnetworksagainstmultiparameterbitflippe",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "Towards Verifying Neural Networks Against Multi-Parameter Bit-Flip Perturbations",
+    "url": "https://openreview.net/forum?id=Qb1S3aJ2Ir",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "quantized",
+    "area_name": "Quantized & bit-level",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "Ho Nguyen",
+      "slug": ""
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2027zonogpt",
+    "key": "accepted/iclr2027/zonogpttowardsanabstractdomainforverifyinglargegptmodels",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
+    "url": "https://openreview.net/forum?id=AV3WQu1TNa",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "bounds",
+    "area_name": "Bound propagation & abstract interpretation",
+    "tags": [
+     {
+      "key": "architectures",
+      "name": "Beyond feed-forward nets"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
    {
     "id": "duong2026verifyingc",
     "key": "openreview/U2N3YhilwS",
@@ -20182,36 +20778,6 @@
     "pres": ""
    },
    {
-    "id": "li2025destabilizing",
-    "key": "conf/kbse/LiN25",
-    "date": "2025-11",
-    "venue": "ase",
-    "venue_name": "ASE",
-    "year": 2025,
-    "field": "se",
-    "title": "Destabilizing Neurons to Generate Challenging Neural Network Verification Benchmarks",
-    "url": "https://doi.org/10.1109/ase63991.2025.00115",
-    "citations": 4,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "other",
-    "area_name": "Other",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Linhan Li",
-      "slug": "linhan-li"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     }
-    ],
-    "pres": ""
-   },
-   {
     "id": "duong2025neuralsat",
     "key": "conf/cav/DuongND25",
     "date": "2025-07",
@@ -20284,15 +20850,15 @@
     "pres": ""
    }
   ],
-  "recent_papers": 3,
-  "recent_score": 0.833,
-  "five_papers": 8,
-  "five_score": 2.5,
+  "recent_papers": 5,
+  "recent_score": 1.417,
+  "five_papers": 9,
+  "five_score": 2.583,
   "oral": 0,
   "spotlight": 1,
   "highlight": 1,
   "awards": 2,
-  "award_rank": 14,
+  "award_rank": 13,
   "award_place": 14,
   "award_tied": true,
   "award_of": 62,
@@ -20737,8 +21303,8 @@
   "award_place": 31,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 32,
-  "member_rank": 32,
+  "recent_rank": 35,
+  "member_rank": 35,
   "institution_name": "Carnegie Mellon University",
   "institution_local_name": "Carnegie Mellon University",
   "group_label": "Fredrikson group",
@@ -26490,8 +27056,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 22,
-  "member_rank": 22,
+  "recent_rank": 23,
+  "member_rank": 23,
   "institution_name": "Safe Intelligence",
   "institution_local_name": "Safe Intelligence",
   "group_label": "Safe Artificial Intelligence Lab",
@@ -27545,8 +28111,8 @@
   "award_place": 16,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 53,
-  "member_rank": 53,
+  "recent_rank": 55,
+  "member_rank": 55,
   "institution_name": "Morgan Stanley",
   "institution_local_name": "Morgan Stanley",
   "group_label": "DAML",
@@ -28080,8 +28646,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 18,
-  "member_rank": 18,
+  "recent_rank": 19,
+  "member_rank": 19,
   "institution_name": "University of Melbourne",
   "institution_local_name": "University of Melbourne",
   "group_label": "Rubinstein group",
@@ -28525,416 +29091,6 @@
   "hue": 0,
   "shape": "circle",
   "filled": false
- },
- {
-  "slug": "hai-duong",
-  "name": "Hai Duong",
-  "group": "neuralsat",
-  "group_name": "ROARS Lab",
-  "role": "researcher",
-  "institution": "George Mason University",
-  "institution_short": "George Mason University",
-  "institution_local": "George Mason University",
-  "institution_local_short": "GMU",
-  "country": "US",
-  "country_local": "US",
-  "homepage": "https://hocdot.github.io/",
-  "orcid": "",
-  "openreview": "~Hai_Duong1",
-  "scholar": "CPSuIeEAAAAJ",
-  "photo": "img/people/hai-duong.jpg",
-  "dblp": [
-   "https://dblp.org/pid/322/8139.html",
-   "https://dblp.org/pid/322/8139-2.html"
-  ],
-  "to_confirm": "current post",
-  "papers": 7,
-  "citations": 108,
-  "venues": {
-   "neurips": 3,
-   "fse": 2,
-   "cvpr": 1,
-   "cav": 1
-  },
-  "fields": {
-   "ml": 3,
-   "cv": 1,
-   "pl": 0,
-   "se": 2,
-   "lv": 1,
-   "ai": 0,
-   "sec": 0,
-   "ro": 0,
-   "nlp": 0,
-   "da": 0,
-   "dm": 0,
-   "emb": 0
-  },
-  "areas": {
-   "complete": 4,
-   "bounds": 0,
-   "probabilistic": 0,
-   "training": 0,
-   "repair": 0,
-   "explanations": 0,
-   "control": 0,
-   "relational": 0,
-   "architectures": 0,
-   "quantized": 0,
-   "other": 1,
-   "inputs": 2,
-   "outputs": 0
-  },
-  "years": {
-   "2017": 0,
-   "2018": 0,
-   "2019": 0,
-   "2020": 0,
-   "2021": 0,
-   "2022": 0,
-   "2023": 0,
-   "2024": 1,
-   "2025": 3,
-   "2026": 3,
-   "2027": 0
-  },
-  "score_fields": {
-   "ml": 0.917,
-   "cv": 0.25,
-   "pl": 0.0,
-   "se": 0.5,
-   "lv": 0.333,
-   "ai": 0.0,
-   "sec": 0.0,
-   "ro": 0.0,
-   "nlp": 0.0,
-   "da": 0.0,
-   "dm": 0.0,
-   "emb": 0.0
-  },
-  "score": 2.0,
-  "first_author": 7,
-  "last_author": 0,
-  "coauthors": [
-   {
-    "slug": "thanhvu-nguyen",
-    "name": "ThanhVu Nguyen",
-    "papers": 7
-   },
-   {
-    "slug": "matthew-b-dwyer",
-    "name": "Matthew B. Dwyer",
-    "papers": 4
-   },
-   {
-    "slug": "thanh-le",
-    "name": "Thanh Le",
-    "papers": 3
-   },
-   {
-    "slug": "lam-nguyen",
-    "name": "Lam Nguyen",
-    "papers": 2
-   },
-   {
-    "slug": "david-shriver",
-    "name": "David Shriver",
-    "papers": 1
-   },
-   {
-    "slug": "dong-xu",
-    "name": "Dong Xu",
-    "papers": 1
-   }
-  ],
-  "paper_list": [
-   {
-    "id": "duong2026verifyingc",
-    "key": "openreview/U2N3YhilwS",
-    "date": "2026-12",
-    "venue": "neurips",
-    "venue_name": "NeurIPS",
-    "year": 2026,
-    "field": "ml",
-    "title": "Verifying Neural Networks with Reinforcement Learning",
-    "url": "https://openreview.net/forum?id=U2N3YhilwS",
-    "citations": 6,
-    "arxiv": "2609.34553",
-    "source": "neurips.cc",
-    "unofficial": false,
-    "issue": "",
-    "area": "complete",
-    "area_name": "Complete verification",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Hai Duong",
-      "slug": "hai-duong"
-     },
-     {
-      "name": "Thanh Le",
-      "slug": "thanh-le"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "duong2026verifyingb",
-    "key": "journals/pacmse/DuongLNN26",
-    "date": "2026-07",
-    "venue": "fse",
-    "venue_name": "FSE",
-    "year": 2026,
-    "field": "se",
-    "title": "Verifying Structural Robustness of Deep Neural Network",
-    "url": "https://doi.org/10.1145/3797095",
-    "citations": 9,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "FSE",
-    "area": "inputs",
-    "area_name": "Beyond ℓp input properties",
-    "tags": [
-     {
-      "key": "bounds",
-      "name": "Bound propagation & abstract interpretation"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Hai Duong",
-      "slug": "hai-duong"
-     },
-     {
-      "name": "Thanh Le",
-      "slug": "thanh-le"
-     },
-     {
-      "name": "Lam Nguyen",
-      "slug": "lam-nguyen"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "duong2026verifying",
-    "key": "conf/cvpr/DuongNLN26",
-    "date": "2026-06",
-    "venue": "cvpr",
-    "venue_name": "CVPR",
-    "year": 2026,
-    "field": "cv",
-    "title": "Verifying Neural Network Robustness with Dual Perturbations",
-    "url": "https://dblp.org/rec/conf/cvpr/DuongNLN26",
-    "citations": null,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "inputs",
-    "area_name": "Beyond ℓp input properties",
-    "tags": [
-     {
-      "key": "bounds",
-      "name": "Bound propagation & abstract interpretation"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Hai Duong",
-      "slug": "hai-duong"
-     },
-     {
-      "name": "Lam Nguyen",
-      "slug": "lam-nguyen"
-     },
-     {
-      "name": "Thanh Le",
-      "slug": "thanh-le"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     }
-    ],
-    "pres": "highlight"
-   },
-   {
-    "id": "duong2025compositional",
-    "key": "conf/nips/DuongSND25",
-    "date": "2025-12",
-    "venue": "neurips",
-    "venue_name": "NeurIPS",
-    "year": 2025,
-    "field": "ml",
-    "title": "Compositional Neural Network Verification via Assume-Guarantee Reasoning",
-    "url": "https://dblp.org/rec/conf/nips/DuongSND25",
-    "citations": 13,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "complete",
-    "area_name": "Complete verification",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Hai Duong",
-      "slug": "hai-duong"
-     },
-     {
-      "name": "David Shriver",
-      "slug": "david-shriver"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     },
-     {
-      "name": "Matthew B. Dwyer",
-      "slug": "matthew-b-dwyer"
-     }
-    ],
-    "pres": "spotlight"
-   },
-   {
-    "id": "duong2025generating",
-    "key": "conf/nips/DuongND25",
-    "date": "2025-12",
-    "venue": "neurips",
-    "venue_name": "NeurIPS",
-    "year": 2025,
-    "field": "ml",
-    "title": "Generating and Checking DNN Verification Proofs",
-    "url": "https://dblp.org/rec/conf/nips/DuongND25",
-    "citations": 12,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "other",
-    "area_name": "Other",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Hai Duong",
-      "slug": "hai-duong"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     },
-     {
-      "name": "Matthew B. Dwyer",
-      "slug": "matthew-b-dwyer"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "duong2025neuralsat",
-    "key": "conf/cav/DuongND25",
-    "date": "2025-07",
-    "venue": "cav",
-    "venue_name": "CAV",
-    "year": 2025,
-    "field": "lv",
-    "title": "NeuralSAT: A High-Performance Verification Tool for Deep Neural Networks",
-    "url": "https://doi.org/10.1007/978-3-031-98679-6_19",
-    "citations": 28,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "complete",
-    "area_name": "Complete verification",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Hai Duong",
-      "slug": "hai-duong"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     },
-     {
-      "name": "Matthew B. Dwyer",
-      "slug": "matthew-b-dwyer"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "duong2024harnessing",
-    "key": "journals/pacmse/Duong0ND24",
-    "date": "2024-07",
-    "venue": "fse",
-    "venue_name": "FSE",
-    "year": 2024,
-    "field": "se",
-    "title": "Harnessing Neuron Stability to Improve DNN Verification",
-    "url": "https://doi.org/10.1145/3643765",
-    "citations": 40,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "FSE",
-    "area": "complete",
-    "area_name": "Complete verification",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Hai Duong",
-      "slug": "hai-duong"
-     },
-     {
-      "name": "Dong Xu",
-      "slug": "dong-xu"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     },
-     {
-      "name": "Matthew B. Dwyer",
-      "slug": "matthew-b-dwyer"
-     }
-    ],
-    "pres": ""
-   }
-  ],
-  "recent_papers": 3,
-  "recent_score": 0.833,
-  "five_papers": 7,
-  "five_score": 2.0,
-  "oral": 0,
-  "spotlight": 1,
-  "highlight": 1,
-  "awards": 2,
-  "award_rank": 13,
-  "award_place": 14,
-  "award_tied": true,
-  "award_of": 62,
-  "recent_rank": 4,
-  "member_rank": 4,
-  "institution_name": "George Mason University",
-  "institution_local_name": "George Mason University",
-  "group_label": "ROARS Lab",
-  "group_label_local": "ROARS Lab",
-  "color": "neuralsat",
-  "hue": 5,
-  "shape": "square",
-  "filled": true
  },
  {
   "slug": "matthew-b-dwyer",
@@ -30427,8 +30583,8 @@
   "award_place": 31,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 54,
-  "member_rank": 56,
+  "recent_rank": 56,
+  "member_rank": 58,
   "institution_name": "University of Illinois Urbana-Champaign",
   "institution_local_name": "University of Illinois Urbana-Champaign",
   "group_label": "Huan Zhang group",
@@ -34416,8 +34572,8 @@
   "award_place": 31,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 20,
-  "member_rank": 20,
+  "recent_rank": 21,
+  "member_rank": 21,
   "institution_name": "Technical University of Munich",
   "institution_local_name": "Technical University of Munich",
   "group_label": "DAML",
@@ -36887,8 +37043,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 33,
-  "member_rank": 33,
+  "recent_rank": 36,
+  "member_rank": 36,
   "institution_name": "Vanderbilt University",
   "institution_local_name": "Vanderbilt University",
   "group_label": "VeriVITAL",
@@ -42656,8 +42812,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 34,
-  "member_rank": 34,
+  "recent_rank": 37,
+  "member_rank": 37,
   "institution_name": "RPTU Kaiserslautern-Landau",
   "institution_local_name": "RPTU Kaiserslautern-Landau",
   "group_label": "Marco Sälzer group",
@@ -43256,8 +43412,8 @@
   "award_place": 16,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 67,
-  "member_rank": 67,
+  "recent_rank": 69,
+  "member_rank": 69,
   "institution_name": "University of Illinois Urbana-Champaign",
   "institution_local_name": "University of Illinois Urbana-Champaign",
   "group_label": "FOCAL Lab",
@@ -45949,6 +46105,334 @@
   "filled": true
  },
  {
+  "slug": "thanh-le",
+  "name": "Thanh Le",
+  "group": "neuralsat",
+  "group_name": "ROARS Lab",
+  "role": "researcher",
+  "institution": "National Institute of Information and Communications Technology (NICT), Japan",
+  "institution_short": "NICT",
+  "institution_local": "National Institute of Information and Communications Technology (NICT), Japan",
+  "institution_local_short": "NICT",
+  "country": "JP",
+  "country_local": "JP",
+  "homepage": "https://thanhle.xyz",
+  "orcid": "0000-0003-4460-2225",
+  "openreview": "~Thanh_Le2",
+  "scholar": "UkCDAXUAAAAJ",
+  "photo": "img/people/thanh-le.jpg",
+  "dblp": [
+   "https://dblp.org/pid/230/9643.html",
+   "https://dblp.org/pid/61/7969.html"
+  ],
+  "to_confirm": "",
+  "papers": 5,
+  "citations": 15,
+  "venues": {
+   "iclr": 2,
+   "neurips": 1,
+   "fse": 1,
+   "cvpr": 1
+  },
+  "fields": {
+   "ml": 3,
+   "cv": 1,
+   "pl": 0,
+   "se": 1,
+   "lv": 0,
+   "ai": 0,
+   "sec": 0,
+   "ro": 0,
+   "nlp": 0,
+   "da": 0,
+   "dm": 0,
+   "emb": 0
+  },
+  "areas": {
+   "complete": 1,
+   "bounds": 1,
+   "probabilistic": 0,
+   "training": 0,
+   "repair": 0,
+   "explanations": 0,
+   "control": 0,
+   "relational": 0,
+   "architectures": 0,
+   "quantized": 1,
+   "other": 0,
+   "inputs": 2,
+   "outputs": 0
+  },
+  "years": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 3,
+   "2027": 2
+  },
+  "score_fields": {
+   "ml": 0.917,
+   "cv": 0.25,
+   "pl": 0.0,
+   "se": 0.25,
+   "lv": 0.0,
+   "ai": 0.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.0,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "score": 1.417,
+  "first_author": 0,
+  "last_author": 0,
+  "coauthors": [
+   {
+    "slug": "hai-duong",
+    "name": "Hai Duong",
+    "papers": 5
+   },
+   {
+    "slug": "thanhvu-nguyen",
+    "name": "ThanhVu Nguyen",
+    "papers": 5
+   },
+   {
+    "slug": "lam-nguyen",
+    "name": "Lam Nguyen",
+    "papers": 2
+   }
+  ],
+  "paper_list": [
+   {
+    "id": "duong2027towards",
+    "key": "accepted/iclr2027/towardsverifyingneuralnetworksagainstmultiparameterbitflippe",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "Towards Verifying Neural Networks Against Multi-Parameter Bit-Flip Perturbations",
+    "url": "https://openreview.net/forum?id=Qb1S3aJ2Ir",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "quantized",
+    "area_name": "Quantized & bit-level",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "Ho Nguyen",
+      "slug": ""
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2027zonogpt",
+    "key": "accepted/iclr2027/zonogpttowardsanabstractdomainforverifyinglargegptmodels",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
+    "url": "https://openreview.net/forum?id=AV3WQu1TNa",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "bounds",
+    "area_name": "Bound propagation & abstract interpretation",
+    "tags": [
+     {
+      "key": "architectures",
+      "name": "Beyond feed-forward nets"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2026verifyingc",
+    "key": "openreview/U2N3YhilwS",
+    "date": "2026-12",
+    "venue": "neurips",
+    "venue_name": "NeurIPS",
+    "year": 2026,
+    "field": "ml",
+    "title": "Verifying Neural Networks with Reinforcement Learning",
+    "url": "https://openreview.net/forum?id=U2N3YhilwS",
+    "citations": 6,
+    "arxiv": "2609.34553",
+    "source": "neurips.cc",
+    "unofficial": false,
+    "issue": "",
+    "area": "complete",
+    "area_name": "Complete verification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2026verifyingb",
+    "key": "journals/pacmse/DuongLNN26",
+    "date": "2026-07",
+    "venue": "fse",
+    "venue_name": "FSE",
+    "year": 2026,
+    "field": "se",
+    "title": "Verifying Structural Robustness of Deep Neural Network",
+    "url": "https://doi.org/10.1145/3797095",
+    "citations": 9,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "FSE",
+    "area": "inputs",
+    "area_name": "Beyond ℓp input properties",
+    "tags": [
+     {
+      "key": "bounds",
+      "name": "Bound propagation & abstract interpretation"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "Lam Nguyen",
+      "slug": "lam-nguyen"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "duong2026verifying",
+    "key": "conf/cvpr/DuongNLN26",
+    "date": "2026-06",
+    "venue": "cvpr",
+    "venue_name": "CVPR",
+    "year": 2026,
+    "field": "cv",
+    "title": "Verifying Neural Network Robustness with Dual Perturbations",
+    "url": "https://dblp.org/rec/conf/cvpr/DuongNLN26",
+    "citations": null,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "inputs",
+    "area_name": "Beyond ℓp input properties",
+    "tags": [
+     {
+      "key": "bounds",
+      "name": "Bound propagation & abstract interpretation"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Hai Duong",
+      "slug": "hai-duong"
+     },
+     {
+      "name": "Lam Nguyen",
+      "slug": "lam-nguyen"
+     },
+     {
+      "name": "Thanh Le",
+      "slug": "thanh-le"
+     },
+     {
+      "name": "ThanhVu Nguyen",
+      "slug": "thanhvu-nguyen"
+     }
+    ],
+    "pres": "highlight"
+   }
+  ],
+  "recent_papers": 5,
+  "recent_score": 1.417,
+  "five_papers": 5,
+  "five_score": 1.417,
+  "oral": 0,
+  "spotlight": 0,
+  "highlight": 1,
+  "awards": 1,
+  "award_rank": 61,
+  "award_place": 61,
+  "award_tied": true,
+  "award_of": 62,
+  "recent_rank": 4,
+  "member_rank": 4,
+  "institution_name": "National Institute of Information and Communications Technology",
+  "institution_local_name": "National Institute of Information and Communications Technology",
+  "group_label": "ROARS Lab",
+  "group_label_local": "ROARS Lab",
+  "color": "neuralsat",
+  "hue": 5,
+  "shape": "square",
+  "filled": true
+ },
+ {
   "slug": "chao-wang",
   "name": "Chao Wang",
   "group": "chao-wang",
@@ -46607,8 +47091,8 @@
   "award_place": 3,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 23,
-  "member_rank": 23,
+  "recent_rank": 24,
+  "member_rank": 24,
   "institution_name": "Tokyo Institute of Technology",
   "institution_local_name": "Tokyo Institute of Technology",
   "group_label": "MILES",
@@ -47463,8 +47947,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 28,
-  "member_rank": 28,
+  "recent_rank": 31,
+  "member_rank": 31,
   "institution_name": "London School of Economics and Political Science",
   "institution_local_name": "London School of Economics and Political Science",
   "group_label": "OVAL",
@@ -47473,6 +47957,358 @@
   "hue": 2,
   "shape": "triangle",
   "filled": true
+ },
+ {
+  "slug": "matthias-althoff",
+  "name": "Matthias Althoff",
+  "group": "cora",
+  "group_name": "Cyber Physical Systems Group",
+  "role": "faculty",
+  "institution": "Technical University of Munich",
+  "institution_short": "TUM",
+  "institution_local": "Technical University of Munich",
+  "institution_local_short": "TUM",
+  "country": "DE",
+  "country_local": "DE",
+  "homepage": "http://www6.in.tum.de/Main/Althoff",
+  "orcid": "",
+  "openreview": "~Matthias_Althoff1",
+  "scholar": "E3zazJAAAAAJ",
+  "photo": "img/people/matthias-althoff.jpg",
+  "dblp": [
+   "https://dblp.org/pid/67/1387.html"
+  ],
+  "to_confirm": "",
+  "papers": 5,
+  "citations": 35,
+  "venues": {
+   "iclr": 3,
+   "cav": 1,
+   "icml": 1
+  },
+  "fields": {
+   "ml": 4,
+   "cv": 0,
+   "pl": 0,
+   "se": 0,
+   "lv": 1,
+   "ai": 0,
+   "sec": 0,
+   "ro": 0,
+   "nlp": 0,
+   "da": 0,
+   "dm": 0,
+   "emb": 0
+  },
+  "areas": {
+   "complete": 0,
+   "bounds": 1,
+   "probabilistic": 0,
+   "training": 1,
+   "repair": 0,
+   "explanations": 2,
+   "control": 0,
+   "relational": 0,
+   "architectures": 0,
+   "quantized": 0,
+   "other": 0,
+   "inputs": 0,
+   "outputs": 1
+  },
+  "years": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 1,
+   "2026": 3,
+   "2027": 1
+  },
+  "score_fields": {
+   "ml": 1.01,
+   "cv": 0.0,
+   "pl": 0.0,
+   "se": 0.0,
+   "lv": 0.333,
+   "ai": 0.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.0,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "score": 1.343,
+  "first_author": 0,
+  "last_author": 3,
+  "coauthors": [
+   {
+    "slug": "tobias-ladner",
+    "name": "Tobias Ladner",
+    "papers": 4
+   },
+   {
+    "slug": "lukas-koller",
+    "name": "Lukas Koller",
+    "papers": 2
+   },
+   {
+    "slug": "shahaf-bassan",
+    "name": "Shahaf Bassan",
+    "papers": 2
+   },
+   {
+    "slug": "yizhak-yisrael-elboher",
+    "name": "Yizhak Yisrael Elboher",
+    "papers": 2
+   },
+   {
+    "slug": "guy-katz",
+    "name": "Guy Katz",
+    "papers": 2
+   },
+   {
+    "slug": "yasser-shoukry",
+    "name": "Yasser Shoukry",
+    "papers": 1
+   }
+  ],
+  "paper_list": [
+   {
+    "id": "fingerhut2027training",
+    "key": "accepted/iclr2027/trainingmixedmonotoneneuralnetworksforverificationwithoutset",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "Training Mixed-Monotone Neural Networks for Verification Without Set Propagation",
+    "url": "https://openreview.net/forum?id=cRsmDAYneb",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "training",
+    "area_name": "Certified training",
+    "tags": [
+     {
+      "key": "architectures",
+      "name": "Beyond feed-forward nets"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Jonas Fingerhut",
+      "slug": ""
+     },
+     {
+      "name": "Lukas Koller",
+      "slug": "lukas-koller"
+     },
+     {
+      "name": "Matthias Althoff",
+      "slug": "matthias-althoff"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "ladner2026perception",
+    "key": "conf/cav/LadnerSA26",
+    "date": "2026-07",
+    "venue": "cav",
+    "venue_name": "CAV",
+    "year": 2026,
+    "field": "lv",
+    "title": "Perception with Guarantees: Certified Pose Estimation via Reachability Analysis",
+    "url": "https://doi.org/10.1007/978-3-032-32537-2_23",
+    "citations": 2,
+    "arxiv": "",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "outputs",
+    "area_name": "Beyond linear output properties",
+    "tags": [
+     {
+      "key": "bounds",
+      "name": "Bound propagation & abstract interpretation"
+     },
+     {
+      "key": "architectures",
+      "name": "Beyond feed-forward nets"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Tobias Ladner",
+      "slug": "tobias-ladner"
+     },
+     {
+      "name": "Yasser Shoukry",
+      "slug": "yasser-shoukry"
+     },
+     {
+      "name": "Matthias Althoff",
+      "slug": "matthias-althoff"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "koller2026out",
+    "key": "conf/iclr/KollerLA26",
+    "date": "2026-04",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2026,
+    "field": "ml",
+    "title": "Out of the Shadows: Exploring a Latent Space for Neural Network Verification",
+    "url": "https://dblp.org/rec/conf/iclr/KollerLA26",
+    "citations": 8,
+    "arxiv": "2505.17854",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "bounds",
+    "area_name": "Bound propagation & abstract interpretation",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Lukas Koller",
+      "slug": "lukas-koller"
+     },
+     {
+      "name": "Tobias Ladner",
+      "slug": "tobias-ladner"
+     },
+     {
+      "name": "Matthias Althoff",
+      "slug": "matthias-althoff"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "bassan2026provably",
+    "key": "conf/iclr/BassanELSKAK26",
+    "date": "2026-04",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2026,
+    "field": "ml",
+    "title": "Provably Explaining Neural Additive Models",
+    "url": "https://dblp.org/rec/conf/iclr/BassanELSKAK26",
+    "citations": 5,
+    "arxiv": "2602.17530",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "explanations",
+    "area_name": "Formal explanations",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Shahaf Bassan",
+      "slug": "shahaf-bassan"
+     },
+     {
+      "name": "Yizhak Yisrael Elboher",
+      "slug": "yizhak-yisrael-elboher"
+     },
+     {
+      "name": "Tobias Ladner",
+      "slug": "tobias-ladner"
+     },
+     {
+      "name": "Volkan Sahin",
+      "slug": ""
+     },
+     {
+      "name": "Jan Kretínský",
+      "slug": ""
+     },
+     {
+      "name": "Matthias Althoff",
+      "slug": "matthias-althoff"
+     },
+     {
+      "name": "Guy Katz",
+      "slug": "guy-katz"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "bassan2025explaining",
+    "key": "conf/icml/BassanELAK25",
+    "date": "2025-07",
+    "venue": "icml",
+    "venue_name": "ICML",
+    "year": 2025,
+    "field": "ml",
+    "title": "Explaining, Fast and Slow: Abstraction and Refinement of Provable Explanations",
+    "url": "https://dblp.org/rec/conf/icml/BassanELAK25",
+    "citations": 20,
+    "arxiv": "2506.08505",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "explanations",
+    "area_name": "Formal explanations",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Shahaf Bassan",
+      "slug": "shahaf-bassan"
+     },
+     {
+      "name": "Yizhak Yisrael Elboher",
+      "slug": "yizhak-yisrael-elboher"
+     },
+     {
+      "name": "Tobias Ladner",
+      "slug": "tobias-ladner"
+     },
+     {
+      "name": "Matthias Althoff",
+      "slug": "matthias-althoff"
+     },
+     {
+      "name": "Guy Katz",
+      "slug": "guy-katz"
+     }
+    ],
+    "pres": ""
+   }
+  ],
+  "recent_papers": 4,
+  "recent_score": 1.143,
+  "five_papers": 5,
+  "five_score": 1.343,
+  "oral": 0,
+  "spotlight": 0,
+  "highlight": 0,
+  "awards": 0,
+  "award_rank": 341,
+  "award_place": 0,
+  "award_tied": false,
+  "award_of": 62,
+  "recent_rank": 5,
+  "member_rank": 5,
+  "institution_name": "Technical University of Munich",
+  "institution_local_name": "Technical University of Munich",
+  "group_label": "Cyber Physical Systems Group",
+  "group_label_local": "Cyber Physical Systems Group",
+  "color": "cora",
+  "hue": 1,
+  "shape": "triangle",
+  "filled": false
  },
  {
   "slug": "mohammad-sadegh-akhondzadeh",
@@ -52763,8 +53599,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 68,
-  "member_rank": 68,
+  "recent_rank": 70,
+  "member_rank": 70,
   "institution_name": "CISPA Helmholtz Center for Information Security",
   "institution_local_name": "CISPA Helmholtz Center for Information Security",
   "group_label": "Kwiatkowska group",
@@ -55256,8 +56092,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 35,
-  "member_rank": 35,
+  "recent_rank": 38,
+  "member_rank": 38,
   "institution_name": "University of California, Irvine",
   "institution_local_name": "University of California, Irvine",
   "group_label": "Resilient Cyber-Physical Systems Lab",
@@ -55487,8 +56323,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 36,
-  "member_rank": 36,
+  "recent_rank": 39,
+  "member_rank": 39,
   "institution_name": "University of Kassel",
   "institution_local_name": "University of Kassel",
   "group_label": "Martin Lange group",
@@ -56517,8 +57353,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 30,
-  "member_rank": 30,
+  "recent_rank": 33,
+  "member_rank": 33,
   "institution_name": "Vienna University of Technology",
   "institution_local_name": "Vienna University of Technology",
   "group_label": "ISLa",
@@ -58643,8 +59479,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 31,
-  "member_rank": 31,
+  "recent_rank": 34,
+  "member_rank": 34,
   "institution_name": "Pennsylvania State University",
   "institution_local_name": "Pennsylvania State University",
   "group_label": "Jia group",
@@ -61057,8 +61893,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 69,
-  "member_rank": 70,
+  "recent_rank": 71,
+  "member_rank": 72,
   "institution_name": "CISPA Helmholtz Center for Information Security",
   "institution_local_name": "CISPA Helmholtz Center for Information Security",
   "group_label": "Kwiatkowska group",
@@ -61556,8 +62392,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 55,
-  "member_rank": 54,
+  "recent_rank": 57,
+  "member_rank": 56,
   "institution_name": "Chinese Academy of Sciences",
   "institution_local_name": "Chinese Academy of Sciences",
   "group_label": "TIS group",
@@ -61978,319 +62814,6 @@
   "hue": 6,
   "shape": "diamond",
   "filled": true
- },
- {
-  "slug": "matthias-althoff",
-  "name": "Matthias Althoff",
-  "group": "cora",
-  "group_name": "Cyber Physical Systems Group",
-  "role": "faculty",
-  "institution": "Technical University of Munich",
-  "institution_short": "TUM",
-  "institution_local": "Technical University of Munich",
-  "institution_local_short": "TUM",
-  "country": "DE",
-  "country_local": "DE",
-  "homepage": "http://www6.in.tum.de/Main/Althoff",
-  "orcid": "",
-  "openreview": "~Matthias_Althoff1",
-  "scholar": "E3zazJAAAAAJ",
-  "photo": "img/people/matthias-althoff.jpg",
-  "dblp": [
-   "https://dblp.org/pid/67/1387.html"
-  ],
-  "to_confirm": "",
-  "papers": 4,
-  "citations": 35,
-  "venues": {
-   "cav": 1,
-   "iclr": 2,
-   "icml": 1
-  },
-  "fields": {
-   "ml": 3,
-   "cv": 0,
-   "pl": 0,
-   "se": 0,
-   "lv": 1,
-   "ai": 0,
-   "sec": 0,
-   "ro": 0,
-   "nlp": 0,
-   "da": 0,
-   "dm": 0,
-   "emb": 0
-  },
-  "areas": {
-   "complete": 0,
-   "bounds": 1,
-   "probabilistic": 0,
-   "training": 0,
-   "repair": 0,
-   "explanations": 2,
-   "control": 0,
-   "relational": 0,
-   "architectures": 0,
-   "quantized": 0,
-   "other": 0,
-   "inputs": 0,
-   "outputs": 1
-  },
-  "years": {
-   "2017": 0,
-   "2018": 0,
-   "2019": 0,
-   "2020": 0,
-   "2021": 0,
-   "2022": 0,
-   "2023": 0,
-   "2024": 0,
-   "2025": 1,
-   "2026": 3,
-   "2027": 0
-  },
-  "score_fields": {
-   "ml": 0.676,
-   "cv": 0.0,
-   "pl": 0.0,
-   "se": 0.0,
-   "lv": 0.333,
-   "ai": 0.0,
-   "sec": 0.0,
-   "ro": 0.0,
-   "nlp": 0.0,
-   "da": 0.0,
-   "dm": 0.0,
-   "emb": 0.0
-  },
-  "score": 1.009,
-  "first_author": 0,
-  "last_author": 2,
-  "coauthors": [
-   {
-    "slug": "tobias-ladner",
-    "name": "Tobias Ladner",
-    "papers": 4
-   },
-   {
-    "slug": "shahaf-bassan",
-    "name": "Shahaf Bassan",
-    "papers": 2
-   },
-   {
-    "slug": "yizhak-yisrael-elboher",
-    "name": "Yizhak Yisrael Elboher",
-    "papers": 2
-   },
-   {
-    "slug": "guy-katz",
-    "name": "Guy Katz",
-    "papers": 2
-   },
-   {
-    "slug": "yasser-shoukry",
-    "name": "Yasser Shoukry",
-    "papers": 1
-   },
-   {
-    "slug": "lukas-koller",
-    "name": "Lukas Koller",
-    "papers": 1
-   }
-  ],
-  "paper_list": [
-   {
-    "id": "ladner2026perception",
-    "key": "conf/cav/LadnerSA26",
-    "date": "2026-07",
-    "venue": "cav",
-    "venue_name": "CAV",
-    "year": 2026,
-    "field": "lv",
-    "title": "Perception with Guarantees: Certified Pose Estimation via Reachability Analysis",
-    "url": "https://doi.org/10.1007/978-3-032-32537-2_23",
-    "citations": 2,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "outputs",
-    "area_name": "Beyond linear output properties",
-    "tags": [
-     {
-      "key": "bounds",
-      "name": "Bound propagation & abstract interpretation"
-     },
-     {
-      "key": "architectures",
-      "name": "Beyond feed-forward nets"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Tobias Ladner",
-      "slug": "tobias-ladner"
-     },
-     {
-      "name": "Yasser Shoukry",
-      "slug": "yasser-shoukry"
-     },
-     {
-      "name": "Matthias Althoff",
-      "slug": "matthias-althoff"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "koller2026out",
-    "key": "conf/iclr/KollerLA26",
-    "date": "2026-04",
-    "venue": "iclr",
-    "venue_name": "ICLR",
-    "year": 2026,
-    "field": "ml",
-    "title": "Out of the Shadows: Exploring a Latent Space for Neural Network Verification",
-    "url": "https://dblp.org/rec/conf/iclr/KollerLA26",
-    "citations": 8,
-    "arxiv": "2505.17854",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "bounds",
-    "area_name": "Bound propagation & abstract interpretation",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Lukas Koller",
-      "slug": "lukas-koller"
-     },
-     {
-      "name": "Tobias Ladner",
-      "slug": "tobias-ladner"
-     },
-     {
-      "name": "Matthias Althoff",
-      "slug": "matthias-althoff"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "bassan2026provably",
-    "key": "conf/iclr/BassanELSKAK26",
-    "date": "2026-04",
-    "venue": "iclr",
-    "venue_name": "ICLR",
-    "year": 2026,
-    "field": "ml",
-    "title": "Provably Explaining Neural Additive Models",
-    "url": "https://dblp.org/rec/conf/iclr/BassanELSKAK26",
-    "citations": 5,
-    "arxiv": "2602.17530",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "explanations",
-    "area_name": "Formal explanations",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Shahaf Bassan",
-      "slug": "shahaf-bassan"
-     },
-     {
-      "name": "Yizhak Yisrael Elboher",
-      "slug": "yizhak-yisrael-elboher"
-     },
-     {
-      "name": "Tobias Ladner",
-      "slug": "tobias-ladner"
-     },
-     {
-      "name": "Volkan Sahin",
-      "slug": ""
-     },
-     {
-      "name": "Jan Kretínský",
-      "slug": ""
-     },
-     {
-      "name": "Matthias Althoff",
-      "slug": "matthias-althoff"
-     },
-     {
-      "name": "Guy Katz",
-      "slug": "guy-katz"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "bassan2025explaining",
-    "key": "conf/icml/BassanELAK25",
-    "date": "2025-07",
-    "venue": "icml",
-    "venue_name": "ICML",
-    "year": 2025,
-    "field": "ml",
-    "title": "Explaining, Fast and Slow: Abstraction and Refinement of Provable Explanations",
-    "url": "https://dblp.org/rec/conf/icml/BassanELAK25",
-    "citations": 20,
-    "arxiv": "2506.08505",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "explanations",
-    "area_name": "Formal explanations",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Shahaf Bassan",
-      "slug": "shahaf-bassan"
-     },
-     {
-      "name": "Yizhak Yisrael Elboher",
-      "slug": "yizhak-yisrael-elboher"
-     },
-     {
-      "name": "Tobias Ladner",
-      "slug": "tobias-ladner"
-     },
-     {
-      "name": "Matthias Althoff",
-      "slug": "matthias-althoff"
-     },
-     {
-      "name": "Guy Katz",
-      "slug": "guy-katz"
-     }
-    ],
-    "pres": ""
-   }
-  ],
-  "recent_papers": 3,
-  "recent_score": 0.809,
-  "five_papers": 4,
-  "five_score": 1.009,
-  "oral": 0,
-  "spotlight": 0,
-  "highlight": 0,
-  "awards": 0,
-  "award_rank": 341,
-  "award_place": 0,
-  "award_tied": false,
-  "award_of": 62,
-  "recent_rank": 6,
-  "member_rank": 6,
-  "institution_name": "Technical University of Munich",
-  "institution_local_name": "Technical University of Munich",
-  "group_label": "Cyber Physical Systems Group",
-  "group_label_local": "Cyber Physical Systems Group",
-  "color": "cora",
-  "hue": 1,
-  "shape": "triangle",
-  "filled": false
  },
  {
   "slug": "tobias-ladner",
@@ -62828,8 +63351,8 @@
   "award_place": 31,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 56,
-  "member_rank": 58,
+  "recent_rank": 58,
+  "member_rank": 60,
   "institution_name": "University of Illinois Urbana-Champaign",
   "institution_local_name": "University of Illinois Urbana-Champaign",
   "group_label": "Huan Zhang group",
@@ -65774,8 +66297,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 70,
-  "member_rank": 71,
+  "recent_rank": 72,
+  "member_rank": 73,
   "institution_name": "Meta",
   "institution_local_name": "Meta",
   "group_label": "FOCAL Lab",
@@ -66182,6 +66705,300 @@
   "filled": true
  },
  {
+  "slug": "alaa-anani",
+  "name": "Alaa Anani",
+  "group": "dlv",
+  "group_name": "Kwiatkowska group",
+  "role": "",
+  "institution": "Max-Planck Institute for Informatics",
+  "institution_short": "Max-Planck Institute for Informatics",
+  "institution_local": "Max-Planck Institute for Informatics",
+  "institution_local_short": "Max-Planck Institute for Informatics",
+  "country": "DE",
+  "country_local": "DE",
+  "homepage": "https://alaaanani.github.io/",
+  "orcid": "",
+  "openreview": "~Alaa_Anani1",
+  "scholar": "eJgMcksAAAAJ",
+  "photo": "img/people/alaa-anani.jpg",
+  "dblp": [
+   "https://dblp.org/pid/368/7744.html"
+  ],
+  "to_confirm": "added automatically (2 NNV papers); group by co-authorship (2 shared NNV papers); current post",
+  "papers": 4,
+  "citations": 22,
+  "venues": {
+   "iclr": 1,
+   "icml": 3
+  },
+  "fields": {
+   "ml": 4,
+   "cv": 0,
+   "pl": 0,
+   "se": 0,
+   "lv": 0,
+   "ai": 0,
+   "sec": 0,
+   "ro": 0,
+   "nlp": 0,
+   "da": 0,
+   "dm": 0,
+   "emb": 0
+  },
+  "areas": {
+   "complete": 0,
+   "bounds": 0,
+   "probabilistic": 3,
+   "training": 0,
+   "repair": 0,
+   "explanations": 1,
+   "control": 0,
+   "relational": 0,
+   "architectures": 0,
+   "quantized": 0,
+   "other": 0,
+   "inputs": 0,
+   "outputs": 0
+  },
+  "years": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 1,
+   "2025": 1,
+   "2026": 1,
+   "2027": 1
+  },
+  "score_fields": {
+   "ml": 0.95,
+   "cv": 0.0,
+   "pl": 0.0,
+   "se": 0.0,
+   "lv": 0.0,
+   "ai": 0.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.0,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "score": 0.95,
+  "first_author": 3,
+  "last_author": 0,
+  "coauthors": [
+   {
+    "slug": "bernt-schiele",
+    "name": "Bernt Schiele",
+    "papers": 4
+   },
+   {
+    "slug": "tobias-lorenz",
+    "name": "Tobias Lorenz",
+    "papers": 3
+   },
+   {
+    "slug": "mario-fritz",
+    "name": "Mario Fritz",
+    "papers": 3
+   }
+  ],
+  "paper_list": [
+   {
+    "id": "niazi2027randomized",
+    "key": "accepted/iclr2027/randomizedmanifoldsmoothingforformalrobustnesstosemantically",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "Randomized Manifold Smoothing for Formal Robustness to Semantically Meaningful Perturbations",
+    "url": "https://openreview.net/forum?id=junLsbcJhV",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "probabilistic",
+    "area_name": "Probabilistic certification",
+    "tags": [
+     {
+      "key": "inputs",
+      "name": "Beyond ℓp input properties"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Daniya Niazi",
+      "slug": ""
+     },
+     {
+      "name": "Alaa Anani",
+      "slug": "alaa-anani"
+     },
+     {
+      "name": "Bernt Schiele",
+      "slug": "bernt-schiele"
+     },
+     {
+      "name": "Jonas Fischer",
+      "slug": ""
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "anani2026certified",
+    "key": "openreview/IU0c9sP5b5",
+    "date": "2026-07",
+    "venue": "icml",
+    "venue_name": "ICML",
+    "year": 2026,
+    "field": "ml",
+    "title": "Certified Circuits: Stability Guarantees for Mechanistic Circuits",
+    "url": "https://openreview.net/forum?id=IU0c9sP5b5",
+    "citations": 7,
+    "arxiv": "2602.22968",
+    "source": "icml.cc",
+    "unofficial": false,
+    "issue": "",
+    "area": "explanations",
+    "area_name": "Formal explanations",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Alaa Anani",
+      "slug": "alaa-anani"
+     },
+     {
+      "name": "Tobias Lorenz",
+      "slug": "tobias-lorenz"
+     },
+     {
+      "name": "Bernt Schiele",
+      "slug": "bernt-schiele"
+     },
+     {
+      "name": "Mario Fritz",
+      "slug": "mario-fritz"
+     },
+     {
+      "name": "Jonas Fischer",
+      "slug": ""
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "anani2025pixel",
+    "key": "conf/icml/Anani0FS25",
+    "date": "2025-07",
+    "venue": "icml",
+    "venue_name": "ICML",
+    "year": 2025,
+    "field": "ml",
+    "title": "Pixel-level Certified Explanations via Randomized Smoothing",
+    "url": "https://dblp.org/rec/conf/icml/Anani0FS25",
+    "citations": 10,
+    "arxiv": "2506.15499",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "probabilistic",
+    "area_name": "Probabilistic certification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Alaa Anani",
+      "slug": "alaa-anani"
+     },
+     {
+      "name": "Tobias Lorenz",
+      "slug": "tobias-lorenz"
+     },
+     {
+      "name": "Mario Fritz",
+      "slug": "mario-fritz"
+     },
+     {
+      "name": "Bernt Schiele",
+      "slug": "bernt-schiele"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "anani2024adaptive",
+    "key": "conf/icml/Anani0SF24",
+    "date": "2024-07",
+    "venue": "icml",
+    "venue_name": "ICML",
+    "year": 2024,
+    "field": "ml",
+    "title": "Adaptive Hierarchical Certification for Segmentation using Randomized Smoothing",
+    "url": "https://dblp.org/rec/conf/icml/Anani0SF24",
+    "citations": 5,
+    "arxiv": "2402.08400",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "probabilistic",
+    "area_name": "Probabilistic certification",
+    "tags": [
+     {
+      "key": "outputs",
+      "name": "Beyond linear output properties"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Alaa Anani",
+      "slug": "alaa-anani"
+     },
+     {
+      "name": "Tobias Lorenz",
+      "slug": "tobias-lorenz"
+     },
+     {
+      "name": "Bernt Schiele",
+      "slug": "bernt-schiele"
+     },
+     {
+      "name": "Mario Fritz",
+      "slug": "mario-fritz"
+     }
+    ],
+    "pres": ""
+   }
+  ],
+  "recent_papers": 2,
+  "recent_score": 0.45,
+  "five_papers": 4,
+  "five_score": 0.95,
+  "oral": 0,
+  "spotlight": 0,
+  "highlight": 0,
+  "awards": 0,
+  "award_rank": 69,
+  "award_place": 0,
+  "award_tied": false,
+  "award_of": 62,
+  "recent_rank": 25,
+  "member_rank": 25,
+  "institution_name": "Max-Planck Institute for Informatics",
+  "institution_local_name": "Max-Planck Institute for Informatics",
+  "group_label": "Kwiatkowska group",
+  "group_label_local": "Kwiatkowska group",
+  "color": "dlv",
+  "hue": 7,
+  "shape": "square",
+  "filled": true
+ },
+ {
   "slug": "alexandre-allauzen",
   "name": "Alexandre Allauzen",
   "group": "alexandre-allauzen",
@@ -66483,6 +67300,300 @@
   "color": "alexandre-allauzen",
   "hue": 8,
   "shape": "diamond",
+  "filled": true
+ },
+ {
+  "slug": "bernt-schiele",
+  "name": "Bernt Schiele",
+  "group": "dlv",
+  "group_name": "Kwiatkowska group",
+  "role": "",
+  "institution": "Google Zurich",
+  "institution_short": "Google Zurich",
+  "institution_local": "Google Zurich",
+  "institution_local_short": "Google Zurich",
+  "country": "CH",
+  "country_local": "CH",
+  "homepage": "http://www.d2.mpi-inf.mpg.de/schiele/",
+  "orcid": "0000-0001-9683-5237",
+  "openreview": "~Bernt_Schiele1",
+  "scholar": "z76PBfYAAAAJ",
+  "photo": "img/people/bernt-schiele.jpg",
+  "dblp": [
+   "https://dblp.org/pid/s/BerntSchiele.html"
+  ],
+  "to_confirm": "added automatically (2 NNV papers); group by co-authorship (2 shared NNV papers); current post",
+  "papers": 4,
+  "citations": 22,
+  "venues": {
+   "iclr": 1,
+   "icml": 3
+  },
+  "fields": {
+   "ml": 4,
+   "cv": 0,
+   "pl": 0,
+   "se": 0,
+   "lv": 0,
+   "ai": 0,
+   "sec": 0,
+   "ro": 0,
+   "nlp": 0,
+   "da": 0,
+   "dm": 0,
+   "emb": 0
+  },
+  "areas": {
+   "complete": 0,
+   "bounds": 0,
+   "probabilistic": 3,
+   "training": 0,
+   "repair": 0,
+   "explanations": 1,
+   "control": 0,
+   "relational": 0,
+   "architectures": 0,
+   "quantized": 0,
+   "other": 0,
+   "inputs": 0,
+   "outputs": 0
+  },
+  "years": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 1,
+   "2025": 1,
+   "2026": 1,
+   "2027": 1
+  },
+  "score_fields": {
+   "ml": 0.95,
+   "cv": 0.0,
+   "pl": 0.0,
+   "se": 0.0,
+   "lv": 0.0,
+   "ai": 0.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.0,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "score": 0.95,
+  "first_author": 0,
+  "last_author": 1,
+  "coauthors": [
+   {
+    "slug": "alaa-anani",
+    "name": "Alaa Anani",
+    "papers": 4
+   },
+   {
+    "slug": "tobias-lorenz",
+    "name": "Tobias Lorenz",
+    "papers": 3
+   },
+   {
+    "slug": "mario-fritz",
+    "name": "Mario Fritz",
+    "papers": 3
+   }
+  ],
+  "paper_list": [
+   {
+    "id": "niazi2027randomized",
+    "key": "accepted/iclr2027/randomizedmanifoldsmoothingforformalrobustnesstosemantically",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "Randomized Manifold Smoothing for Formal Robustness to Semantically Meaningful Perturbations",
+    "url": "https://openreview.net/forum?id=junLsbcJhV",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "probabilistic",
+    "area_name": "Probabilistic certification",
+    "tags": [
+     {
+      "key": "inputs",
+      "name": "Beyond ℓp input properties"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Daniya Niazi",
+      "slug": ""
+     },
+     {
+      "name": "Alaa Anani",
+      "slug": "alaa-anani"
+     },
+     {
+      "name": "Bernt Schiele",
+      "slug": "bernt-schiele"
+     },
+     {
+      "name": "Jonas Fischer",
+      "slug": ""
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "anani2026certified",
+    "key": "openreview/IU0c9sP5b5",
+    "date": "2026-07",
+    "venue": "icml",
+    "venue_name": "ICML",
+    "year": 2026,
+    "field": "ml",
+    "title": "Certified Circuits: Stability Guarantees for Mechanistic Circuits",
+    "url": "https://openreview.net/forum?id=IU0c9sP5b5",
+    "citations": 7,
+    "arxiv": "2602.22968",
+    "source": "icml.cc",
+    "unofficial": false,
+    "issue": "",
+    "area": "explanations",
+    "area_name": "Formal explanations",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Alaa Anani",
+      "slug": "alaa-anani"
+     },
+     {
+      "name": "Tobias Lorenz",
+      "slug": "tobias-lorenz"
+     },
+     {
+      "name": "Bernt Schiele",
+      "slug": "bernt-schiele"
+     },
+     {
+      "name": "Mario Fritz",
+      "slug": "mario-fritz"
+     },
+     {
+      "name": "Jonas Fischer",
+      "slug": ""
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "anani2025pixel",
+    "key": "conf/icml/Anani0FS25",
+    "date": "2025-07",
+    "venue": "icml",
+    "venue_name": "ICML",
+    "year": 2025,
+    "field": "ml",
+    "title": "Pixel-level Certified Explanations via Randomized Smoothing",
+    "url": "https://dblp.org/rec/conf/icml/Anani0FS25",
+    "citations": 10,
+    "arxiv": "2506.15499",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "probabilistic",
+    "area_name": "Probabilistic certification",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Alaa Anani",
+      "slug": "alaa-anani"
+     },
+     {
+      "name": "Tobias Lorenz",
+      "slug": "tobias-lorenz"
+     },
+     {
+      "name": "Mario Fritz",
+      "slug": "mario-fritz"
+     },
+     {
+      "name": "Bernt Schiele",
+      "slug": "bernt-schiele"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "anani2024adaptive",
+    "key": "conf/icml/Anani0SF24",
+    "date": "2024-07",
+    "venue": "icml",
+    "venue_name": "ICML",
+    "year": 2024,
+    "field": "ml",
+    "title": "Adaptive Hierarchical Certification for Segmentation using Randomized Smoothing",
+    "url": "https://dblp.org/rec/conf/icml/Anani0SF24",
+    "citations": 5,
+    "arxiv": "2402.08400",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "probabilistic",
+    "area_name": "Probabilistic certification",
+    "tags": [
+     {
+      "key": "outputs",
+      "name": "Beyond linear output properties"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Alaa Anani",
+      "slug": "alaa-anani"
+     },
+     {
+      "name": "Tobias Lorenz",
+      "slug": "tobias-lorenz"
+     },
+     {
+      "name": "Bernt Schiele",
+      "slug": "bernt-schiele"
+     },
+     {
+      "name": "Mario Fritz",
+      "slug": "mario-fritz"
+     }
+    ],
+    "pres": ""
+   }
+  ],
+  "recent_papers": 2,
+  "recent_score": 0.45,
+  "five_papers": 4,
+  "five_score": 0.95,
+  "oral": 0,
+  "spotlight": 0,
+  "highlight": 0,
+  "awards": 0,
+  "award_rank": 112,
+  "award_place": 0,
+  "award_tied": false,
+  "award_of": 62,
+  "recent_rank": 26,
+  "member_rank": 26,
+  "institution_name": "Google Zurich",
+  "institution_local_name": "Google Zurich",
+  "group_label": "Kwiatkowska group",
+  "group_label_local": "Kwiatkowska group",
+  "color": "dlv",
+  "hue": 7,
+  "shape": "square",
   "filled": true
  },
  {
@@ -69432,8 +70543,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 37,
-  "member_rank": 37,
+  "recent_rank": 40,
+  "member_rank": 40,
   "institution_name": "Department of Computer Science",
   "institution_local_name": "Department of Computer Science",
   "group_label": "FOCAL Lab",
@@ -72866,8 +73977,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 57,
-  "member_rank": 55,
+  "recent_rank": 59,
+  "member_rank": 57,
   "institution_name": "University of Toulouse Jean Jaurès",
   "institution_local_name": "University of Toulouse Jean Jaurès",
   "group_label": "DEEL",
@@ -73362,8 +74473,8 @@
   "award_place": 31,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 38,
-  "member_rank": 38,
+  "recent_rank": 41,
+  "member_rank": 41,
   "institution_name": "University of Szeged",
   "institution_local_name": "University of Szeged",
   "group_label": "Balázs Bánhelyi group",
@@ -73614,8 +74725,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 71,
-  "member_rank": 74,
+  "recent_rank": 73,
+  "member_rank": 76,
   "institution_name": "University of Konstanz",
   "institution_local_name": "University of Konstanz",
   "group_label": "David Boetius group",
@@ -73843,8 +74954,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 72,
-  "member_rank": 72,
+  "recent_rank": 74,
+  "member_rank": 74,
   "institution_name": "City University of Hong Kong",
   "institution_local_name": "City University of Hong Kong",
   "group_label": "Guangdong Bai group",
@@ -74082,8 +75193,8 @@
   "award_place": 31,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 39,
-  "member_rank": 39,
+  "recent_rank": 42,
+  "member_rank": 42,
   "institution_name": "University of Szeged",
   "institution_local_name": "University of Szeged",
   "group_label": "Márk Jelasity group",
@@ -74334,8 +75445,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 73,
-  "member_rank": 75,
+  "recent_rank": 75,
+  "member_rank": 77,
   "institution_name": "University of Konstanz",
   "institution_local_name": "University of Konstanz",
   "group_label": "Stefan Leue group",
@@ -74586,8 +75697,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 74,
-  "member_rank": 76,
+  "recent_rank": 76,
+  "member_rank": 78,
   "institution_name": "University of St. Gallen",
   "institution_local_name": "University of St. Gallen",
   "group_label": "Tobias Sutter group",
@@ -74815,8 +75926,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 75,
-  "member_rank": 73,
+  "recent_rank": 77,
+  "member_rank": 75,
   "institution_name": "University of Queensland",
   "institution_local_name": "University of Queensland",
   "group_label": "Zhongkui Ma group",
@@ -76440,8 +77551,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 25,
-  "member_rank": 25,
+  "recent_rank": 28,
+  "member_rank": 28,
   "institution_name": "Chinese Academy of Sciences",
   "institution_local_name": "Chinese Academy of Sciences",
   "group_label": "Bai Xue group",
@@ -77222,256 +78333,6 @@
   "member_rank": 243,
   "institution_name": "University of Virginia",
   "institution_local_name": "University of Virginia",
-  "group_label": "ROARS Lab",
-  "group_label_local": "ROARS Lab",
-  "color": "neuralsat",
-  "hue": 5,
-  "shape": "square",
-  "filled": true
- },
- {
-  "slug": "thanh-le",
-  "name": "Thanh Le",
-  "group": "neuralsat",
-  "group_name": "ROARS Lab",
-  "role": "researcher",
-  "institution": "National Institute of Information and Communications Technology (NICT), Japan",
-  "institution_short": "NICT",
-  "institution_local": "National Institute of Information and Communications Technology (NICT), Japan",
-  "institution_local_short": "NICT",
-  "country": "JP",
-  "country_local": "JP",
-  "homepage": "https://thanhle.xyz",
-  "orcid": "0000-0003-4460-2225",
-  "openreview": "~Thanh_Le2",
-  "scholar": "UkCDAXUAAAAJ",
-  "photo": "img/people/thanh-le.jpg",
-  "dblp": [
-   "https://dblp.org/pid/230/9643.html",
-   "https://dblp.org/pid/61/7969.html"
-  ],
-  "to_confirm": "",
-  "papers": 3,
-  "citations": 15,
-  "venues": {
-   "neurips": 1,
-   "fse": 1,
-   "cvpr": 1
-  },
-  "fields": {
-   "ml": 1,
-   "cv": 1,
-   "pl": 0,
-   "se": 1,
-   "lv": 0,
-   "ai": 0,
-   "sec": 0,
-   "ro": 0,
-   "nlp": 0,
-   "da": 0,
-   "dm": 0,
-   "emb": 0
-  },
-  "areas": {
-   "complete": 1,
-   "bounds": 0,
-   "probabilistic": 0,
-   "training": 0,
-   "repair": 0,
-   "explanations": 0,
-   "control": 0,
-   "relational": 0,
-   "architectures": 0,
-   "quantized": 0,
-   "other": 0,
-   "inputs": 2,
-   "outputs": 0
-  },
-  "years": {
-   "2017": 0,
-   "2018": 0,
-   "2019": 0,
-   "2020": 0,
-   "2021": 0,
-   "2022": 0,
-   "2023": 0,
-   "2024": 0,
-   "2025": 0,
-   "2026": 3,
-   "2027": 0
-  },
-  "score_fields": {
-   "ml": 0.333,
-   "cv": 0.25,
-   "pl": 0.0,
-   "se": 0.25,
-   "lv": 0.0,
-   "ai": 0.0,
-   "sec": 0.0,
-   "ro": 0.0,
-   "nlp": 0.0,
-   "da": 0.0,
-   "dm": 0.0,
-   "emb": 0.0
-  },
-  "score": 0.833,
-  "first_author": 0,
-  "last_author": 0,
-  "coauthors": [
-   {
-    "slug": "hai-duong",
-    "name": "Hai Duong",
-    "papers": 3
-   },
-   {
-    "slug": "thanhvu-nguyen",
-    "name": "ThanhVu Nguyen",
-    "papers": 3
-   },
-   {
-    "slug": "lam-nguyen",
-    "name": "Lam Nguyen",
-    "papers": 2
-   }
-  ],
-  "paper_list": [
-   {
-    "id": "duong2026verifyingc",
-    "key": "openreview/U2N3YhilwS",
-    "date": "2026-12",
-    "venue": "neurips",
-    "venue_name": "NeurIPS",
-    "year": 2026,
-    "field": "ml",
-    "title": "Verifying Neural Networks with Reinforcement Learning",
-    "url": "https://openreview.net/forum?id=U2N3YhilwS",
-    "citations": 6,
-    "arxiv": "2609.34553",
-    "source": "neurips.cc",
-    "unofficial": false,
-    "issue": "",
-    "area": "complete",
-    "area_name": "Complete verification",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Hai Duong",
-      "slug": "hai-duong"
-     },
-     {
-      "name": "Thanh Le",
-      "slug": "thanh-le"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "duong2026verifyingb",
-    "key": "journals/pacmse/DuongLNN26",
-    "date": "2026-07",
-    "venue": "fse",
-    "venue_name": "FSE",
-    "year": 2026,
-    "field": "se",
-    "title": "Verifying Structural Robustness of Deep Neural Network",
-    "url": "https://doi.org/10.1145/3797095",
-    "citations": 9,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "FSE",
-    "area": "inputs",
-    "area_name": "Beyond ℓp input properties",
-    "tags": [
-     {
-      "key": "bounds",
-      "name": "Bound propagation & abstract interpretation"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Hai Duong",
-      "slug": "hai-duong"
-     },
-     {
-      "name": "Thanh Le",
-      "slug": "thanh-le"
-     },
-     {
-      "name": "Lam Nguyen",
-      "slug": "lam-nguyen"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "duong2026verifying",
-    "key": "conf/cvpr/DuongNLN26",
-    "date": "2026-06",
-    "venue": "cvpr",
-    "venue_name": "CVPR",
-    "year": 2026,
-    "field": "cv",
-    "title": "Verifying Neural Network Robustness with Dual Perturbations",
-    "url": "https://dblp.org/rec/conf/cvpr/DuongNLN26",
-    "citations": null,
-    "arxiv": "",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "inputs",
-    "area_name": "Beyond ℓp input properties",
-    "tags": [
-     {
-      "key": "bounds",
-      "name": "Bound propagation & abstract interpretation"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Hai Duong",
-      "slug": "hai-duong"
-     },
-     {
-      "name": "Lam Nguyen",
-      "slug": "lam-nguyen"
-     },
-     {
-      "name": "Thanh Le",
-      "slug": "thanh-le"
-     },
-     {
-      "name": "ThanhVu Nguyen",
-      "slug": "thanhvu-nguyen"
-     }
-    ],
-    "pres": "highlight"
-   }
-  ],
-  "recent_papers": 3,
-  "recent_score": 0.833,
-  "five_papers": 3,
-  "five_score": 0.833,
-  "oral": 0,
-  "spotlight": 0,
-  "highlight": 1,
-  "awards": 1,
-  "award_rank": 61,
-  "award_place": 61,
-  "award_tied": true,
-  "award_of": 62,
-  "recent_rank": 5,
-  "member_rank": 5,
-  "institution_name": "National Institute of Information and Communications Technology",
-  "institution_local_name": "National Institute of Information and Communications Technology",
   "group_label": "ROARS Lab",
   "group_label_local": "ROARS Lab",
   "color": "neuralsat",
@@ -80530,8 +81391,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 76,
-  "member_rank": 69,
+  "recent_rank": 78,
+  "member_rank": 71,
   "institution_name": "Institute of Software, Chinese Academy of Sciences",
   "institution_local_name": "Institute of Software, Chinese Academy of Sciences",
   "group_label": "TIS group",
@@ -82060,8 +82921,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 40,
-  "member_rank": 40,
+  "recent_rank": 43,
+  "member_rank": 43,
   "institution_name": "Carnegie Mellon University",
   "institution_local_name": "Carnegie Mellon University",
   "group_label": "Fredrikson group",
@@ -85181,8 +86042,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 58,
-  "member_rank": 57,
+  "recent_rank": 60,
+  "member_rank": 59,
   "institution_name": "IRT Saint Exupery",
   "institution_local_name": "IRT Saint Exupery",
   "group_label": "DEEL",
@@ -88024,506 +88885,6 @@
   "hue": 0,
   "shape": "circle",
   "filled": false
- },
- {
-  "slug": "alaa-anani",
-  "name": "Alaa Anani",
-  "group": "dlv",
-  "group_name": "Kwiatkowska group",
-  "role": "",
-  "institution": "Max-Planck Institute for Informatics",
-  "institution_short": "Max-Planck Institute for Informatics",
-  "institution_local": "Max-Planck Institute for Informatics",
-  "institution_local_short": "Max-Planck Institute for Informatics",
-  "country": "DE",
-  "country_local": "DE",
-  "homepage": "https://alaaanani.github.io/",
-  "orcid": "",
-  "openreview": "~Alaa_Anani1",
-  "scholar": "eJgMcksAAAAJ",
-  "photo": "img/people/alaa-anani.jpg",
-  "dblp": [
-   "https://dblp.org/pid/368/7744.html"
-  ],
-  "to_confirm": "added automatically (2 NNV papers); group by co-authorship (2 shared NNV papers); current post",
-  "papers": 3,
-  "citations": 22,
-  "venues": {
-   "icml": 3
-  },
-  "fields": {
-   "ml": 3,
-   "cv": 0,
-   "pl": 0,
-   "se": 0,
-   "lv": 0,
-   "ai": 0,
-   "sec": 0,
-   "ro": 0,
-   "nlp": 0,
-   "da": 0,
-   "dm": 0,
-   "emb": 0
-  },
-  "areas": {
-   "complete": 0,
-   "bounds": 0,
-   "probabilistic": 2,
-   "training": 0,
-   "repair": 0,
-   "explanations": 1,
-   "control": 0,
-   "relational": 0,
-   "architectures": 0,
-   "quantized": 0,
-   "other": 0,
-   "inputs": 0,
-   "outputs": 0
-  },
-  "years": {
-   "2017": 0,
-   "2018": 0,
-   "2019": 0,
-   "2020": 0,
-   "2021": 0,
-   "2022": 0,
-   "2023": 0,
-   "2024": 1,
-   "2025": 1,
-   "2026": 1,
-   "2027": 0
-  },
-  "score_fields": {
-   "ml": 0.7,
-   "cv": 0.0,
-   "pl": 0.0,
-   "se": 0.0,
-   "lv": 0.0,
-   "ai": 0.0,
-   "sec": 0.0,
-   "ro": 0.0,
-   "nlp": 0.0,
-   "da": 0.0,
-   "dm": 0.0,
-   "emb": 0.0
-  },
-  "score": 0.7,
-  "first_author": 3,
-  "last_author": 0,
-  "coauthors": [
-   {
-    "slug": "tobias-lorenz",
-    "name": "Tobias Lorenz",
-    "papers": 3
-   },
-   {
-    "slug": "bernt-schiele",
-    "name": "Bernt Schiele",
-    "papers": 3
-   },
-   {
-    "slug": "mario-fritz",
-    "name": "Mario Fritz",
-    "papers": 3
-   }
-  ],
-  "paper_list": [
-   {
-    "id": "anani2026certified",
-    "key": "openreview/IU0c9sP5b5",
-    "date": "2026-07",
-    "venue": "icml",
-    "venue_name": "ICML",
-    "year": 2026,
-    "field": "ml",
-    "title": "Certified Circuits: Stability Guarantees for Mechanistic Circuits",
-    "url": "https://openreview.net/forum?id=IU0c9sP5b5",
-    "citations": 7,
-    "arxiv": "2602.22968",
-    "source": "icml.cc",
-    "unofficial": false,
-    "issue": "",
-    "area": "explanations",
-    "area_name": "Formal explanations",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Alaa Anani",
-      "slug": "alaa-anani"
-     },
-     {
-      "name": "Tobias Lorenz",
-      "slug": "tobias-lorenz"
-     },
-     {
-      "name": "Bernt Schiele",
-      "slug": "bernt-schiele"
-     },
-     {
-      "name": "Mario Fritz",
-      "slug": "mario-fritz"
-     },
-     {
-      "name": "Jonas Fischer",
-      "slug": ""
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "anani2025pixel",
-    "key": "conf/icml/Anani0FS25",
-    "date": "2025-07",
-    "venue": "icml",
-    "venue_name": "ICML",
-    "year": 2025,
-    "field": "ml",
-    "title": "Pixel-level Certified Explanations via Randomized Smoothing",
-    "url": "https://dblp.org/rec/conf/icml/Anani0FS25",
-    "citations": 10,
-    "arxiv": "2506.15499",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "probabilistic",
-    "area_name": "Probabilistic certification",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Alaa Anani",
-      "slug": "alaa-anani"
-     },
-     {
-      "name": "Tobias Lorenz",
-      "slug": "tobias-lorenz"
-     },
-     {
-      "name": "Mario Fritz",
-      "slug": "mario-fritz"
-     },
-     {
-      "name": "Bernt Schiele",
-      "slug": "bernt-schiele"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "anani2024adaptive",
-    "key": "conf/icml/Anani0SF24",
-    "date": "2024-07",
-    "venue": "icml",
-    "venue_name": "ICML",
-    "year": 2024,
-    "field": "ml",
-    "title": "Adaptive Hierarchical Certification for Segmentation using Randomized Smoothing",
-    "url": "https://dblp.org/rec/conf/icml/Anani0SF24",
-    "citations": 5,
-    "arxiv": "2402.08400",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "probabilistic",
-    "area_name": "Probabilistic certification",
-    "tags": [
-     {
-      "key": "outputs",
-      "name": "Beyond linear output properties"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Alaa Anani",
-      "slug": "alaa-anani"
-     },
-     {
-      "name": "Tobias Lorenz",
-      "slug": "tobias-lorenz"
-     },
-     {
-      "name": "Bernt Schiele",
-      "slug": "bernt-schiele"
-     },
-     {
-      "name": "Mario Fritz",
-      "slug": "mario-fritz"
-     }
-    ],
-    "pres": ""
-   }
-  ],
-  "recent_papers": 1,
-  "recent_score": 0.2,
-  "five_papers": 3,
-  "five_score": 0.7,
-  "oral": 0,
-  "spotlight": 0,
-  "highlight": 0,
-  "awards": 0,
-  "award_rank": 69,
-  "award_place": 0,
-  "award_tied": false,
-  "award_of": 62,
-  "recent_rank": 77,
-  "member_rank": 77,
-  "institution_name": "Max-Planck Institute for Informatics",
-  "institution_local_name": "Max-Planck Institute for Informatics",
-  "group_label": "Kwiatkowska group",
-  "group_label_local": "Kwiatkowska group",
-  "color": "dlv",
-  "hue": 7,
-  "shape": "square",
-  "filled": true
- },
- {
-  "slug": "bernt-schiele",
-  "name": "Bernt Schiele",
-  "group": "dlv",
-  "group_name": "Kwiatkowska group",
-  "role": "",
-  "institution": "Google Zurich",
-  "institution_short": "Google Zurich",
-  "institution_local": "Google Zurich",
-  "institution_local_short": "Google Zurich",
-  "country": "CH",
-  "country_local": "CH",
-  "homepage": "http://www.d2.mpi-inf.mpg.de/schiele/",
-  "orcid": "0000-0001-9683-5237",
-  "openreview": "~Bernt_Schiele1",
-  "scholar": "z76PBfYAAAAJ",
-  "photo": "img/people/bernt-schiele.jpg",
-  "dblp": [
-   "https://dblp.org/pid/s/BerntSchiele.html"
-  ],
-  "to_confirm": "added automatically (2 NNV papers); group by co-authorship (2 shared NNV papers); current post",
-  "papers": 3,
-  "citations": 22,
-  "venues": {
-   "icml": 3
-  },
-  "fields": {
-   "ml": 3,
-   "cv": 0,
-   "pl": 0,
-   "se": 0,
-   "lv": 0,
-   "ai": 0,
-   "sec": 0,
-   "ro": 0,
-   "nlp": 0,
-   "da": 0,
-   "dm": 0,
-   "emb": 0
-  },
-  "areas": {
-   "complete": 0,
-   "bounds": 0,
-   "probabilistic": 2,
-   "training": 0,
-   "repair": 0,
-   "explanations": 1,
-   "control": 0,
-   "relational": 0,
-   "architectures": 0,
-   "quantized": 0,
-   "other": 0,
-   "inputs": 0,
-   "outputs": 0
-  },
-  "years": {
-   "2017": 0,
-   "2018": 0,
-   "2019": 0,
-   "2020": 0,
-   "2021": 0,
-   "2022": 0,
-   "2023": 0,
-   "2024": 1,
-   "2025": 1,
-   "2026": 1,
-   "2027": 0
-  },
-  "score_fields": {
-   "ml": 0.7,
-   "cv": 0.0,
-   "pl": 0.0,
-   "se": 0.0,
-   "lv": 0.0,
-   "ai": 0.0,
-   "sec": 0.0,
-   "ro": 0.0,
-   "nlp": 0.0,
-   "da": 0.0,
-   "dm": 0.0,
-   "emb": 0.0
-  },
-  "score": 0.7,
-  "first_author": 0,
-  "last_author": 1,
-  "coauthors": [
-   {
-    "slug": "alaa-anani",
-    "name": "Alaa Anani",
-    "papers": 3
-   },
-   {
-    "slug": "tobias-lorenz",
-    "name": "Tobias Lorenz",
-    "papers": 3
-   },
-   {
-    "slug": "mario-fritz",
-    "name": "Mario Fritz",
-    "papers": 3
-   }
-  ],
-  "paper_list": [
-   {
-    "id": "anani2026certified",
-    "key": "openreview/IU0c9sP5b5",
-    "date": "2026-07",
-    "venue": "icml",
-    "venue_name": "ICML",
-    "year": 2026,
-    "field": "ml",
-    "title": "Certified Circuits: Stability Guarantees for Mechanistic Circuits",
-    "url": "https://openreview.net/forum?id=IU0c9sP5b5",
-    "citations": 7,
-    "arxiv": "2602.22968",
-    "source": "icml.cc",
-    "unofficial": false,
-    "issue": "",
-    "area": "explanations",
-    "area_name": "Formal explanations",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Alaa Anani",
-      "slug": "alaa-anani"
-     },
-     {
-      "name": "Tobias Lorenz",
-      "slug": "tobias-lorenz"
-     },
-     {
-      "name": "Bernt Schiele",
-      "slug": "bernt-schiele"
-     },
-     {
-      "name": "Mario Fritz",
-      "slug": "mario-fritz"
-     },
-     {
-      "name": "Jonas Fischer",
-      "slug": ""
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "anani2025pixel",
-    "key": "conf/icml/Anani0FS25",
-    "date": "2025-07",
-    "venue": "icml",
-    "venue_name": "ICML",
-    "year": 2025,
-    "field": "ml",
-    "title": "Pixel-level Certified Explanations via Randomized Smoothing",
-    "url": "https://dblp.org/rec/conf/icml/Anani0FS25",
-    "citations": 10,
-    "arxiv": "2506.15499",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "probabilistic",
-    "area_name": "Probabilistic certification",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Alaa Anani",
-      "slug": "alaa-anani"
-     },
-     {
-      "name": "Tobias Lorenz",
-      "slug": "tobias-lorenz"
-     },
-     {
-      "name": "Mario Fritz",
-      "slug": "mario-fritz"
-     },
-     {
-      "name": "Bernt Schiele",
-      "slug": "bernt-schiele"
-     }
-    ],
-    "pres": ""
-   },
-   {
-    "id": "anani2024adaptive",
-    "key": "conf/icml/Anani0SF24",
-    "date": "2024-07",
-    "venue": "icml",
-    "venue_name": "ICML",
-    "year": 2024,
-    "field": "ml",
-    "title": "Adaptive Hierarchical Certification for Segmentation using Randomized Smoothing",
-    "url": "https://dblp.org/rec/conf/icml/Anani0SF24",
-    "citations": 5,
-    "arxiv": "2402.08400",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "probabilistic",
-    "area_name": "Probabilistic certification",
-    "tags": [
-     {
-      "key": "outputs",
-      "name": "Beyond linear output properties"
-     }
-    ],
-    "authors": [
-     {
-      "name": "Alaa Anani",
-      "slug": "alaa-anani"
-     },
-     {
-      "name": "Tobias Lorenz",
-      "slug": "tobias-lorenz"
-     },
-     {
-      "name": "Bernt Schiele",
-      "slug": "bernt-schiele"
-     },
-     {
-      "name": "Mario Fritz",
-      "slug": "mario-fritz"
-     }
-    ],
-    "pres": ""
-   }
-  ],
-  "recent_papers": 1,
-  "recent_score": 0.2,
-  "five_papers": 3,
-  "five_score": 0.7,
-  "oral": 0,
-  "spotlight": 0,
-  "highlight": 0,
-  "awards": 0,
-  "award_rank": 112,
-  "award_place": 0,
-  "award_tied": false,
-  "award_of": 62,
-  "recent_rank": 78,
-  "member_rank": 78,
-  "institution_name": "Google Zurich",
-  "institution_local_name": "Google Zurich",
-  "group_label": "Kwiatkowska group",
-  "group_label_local": "Kwiatkowska group",
-  "color": "dlv",
-  "hue": 7,
-  "shape": "square",
-  "filled": true
  },
  {
   "slug": "bohang-zhang",
@@ -94325,6 +94686,201 @@
   "filled": true
  },
  {
+  "slug": "lukas-koller",
+  "name": "Lukas Koller",
+  "group": "cora",
+  "group_name": "Cyber Physical Systems Group",
+  "role": "researcher",
+  "institution": "Technische Universität München",
+  "institution_short": "Technische Universität München",
+  "institution_local": "Technische Universität München",
+  "institution_local_short": "Technische Universität München",
+  "country": "DE",
+  "country_local": "DE",
+  "homepage": "",
+  "orcid": "",
+  "openreview": "",
+  "scholar": "",
+  "photo": "",
+  "dblp": [
+   "https://dblp.org/pid/311/4891.html"
+  ],
+  "to_confirm": "current post and role",
+  "papers": 2,
+  "citations": 8,
+  "venues": {
+   "iclr": 2
+  },
+  "fields": {
+   "ml": 2,
+   "cv": 0,
+   "pl": 0,
+   "se": 0,
+   "lv": 0,
+   "ai": 0,
+   "sec": 0,
+   "ro": 0,
+   "nlp": 0,
+   "da": 0,
+   "dm": 0,
+   "emb": 0
+  },
+  "areas": {
+   "complete": 0,
+   "bounds": 1,
+   "probabilistic": 0,
+   "training": 1,
+   "repair": 0,
+   "explanations": 0,
+   "control": 0,
+   "relational": 0,
+   "architectures": 0,
+   "quantized": 0,
+   "other": 0,
+   "inputs": 0,
+   "outputs": 0
+  },
+  "years": {
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 1,
+   "2027": 1
+  },
+  "score_fields": {
+   "ml": 0.667,
+   "cv": 0.0,
+   "pl": 0.0,
+   "se": 0.0,
+   "lv": 0.0,
+   "ai": 0.0,
+   "sec": 0.0,
+   "ro": 0.0,
+   "nlp": 0.0,
+   "da": 0.0,
+   "dm": 0.0,
+   "emb": 0.0
+  },
+  "score": 0.667,
+  "first_author": 1,
+  "last_author": 0,
+  "coauthors": [
+   {
+    "slug": "matthias-althoff",
+    "name": "Matthias Althoff",
+    "papers": 2
+   },
+   {
+    "slug": "tobias-ladner",
+    "name": "Tobias Ladner",
+    "papers": 1
+   }
+  ],
+  "paper_list": [
+   {
+    "id": "fingerhut2027training",
+    "key": "accepted/iclr2027/trainingmixedmonotoneneuralnetworksforverificationwithoutset",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "Training Mixed-Monotone Neural Networks for Verification Without Set Propagation",
+    "url": "https://openreview.net/forum?id=cRsmDAYneb",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "training",
+    "area_name": "Certified training",
+    "tags": [
+     {
+      "key": "architectures",
+      "name": "Beyond feed-forward nets"
+     }
+    ],
+    "authors": [
+     {
+      "name": "Jonas Fingerhut",
+      "slug": ""
+     },
+     {
+      "name": "Lukas Koller",
+      "slug": "lukas-koller"
+     },
+     {
+      "name": "Matthias Althoff",
+      "slug": "matthias-althoff"
+     }
+    ],
+    "pres": ""
+   },
+   {
+    "id": "koller2026out",
+    "key": "conf/iclr/KollerLA26",
+    "date": "2026-04",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2026,
+    "field": "ml",
+    "title": "Out of the Shadows: Exploring a Latent Space for Neural Network Verification",
+    "url": "https://dblp.org/rec/conf/iclr/KollerLA26",
+    "citations": 8,
+    "arxiv": "2505.17854",
+    "source": "dblp.org",
+    "unofficial": false,
+    "issue": "",
+    "area": "bounds",
+    "area_name": "Bound propagation & abstract interpretation",
+    "tags": [],
+    "authors": [
+     {
+      "name": "Lukas Koller",
+      "slug": "lukas-koller"
+     },
+     {
+      "name": "Tobias Ladner",
+      "slug": "tobias-ladner"
+     },
+     {
+      "name": "Matthias Althoff",
+      "slug": "matthias-althoff"
+     }
+    ],
+    "pres": ""
+   }
+  ],
+  "recent_papers": 2,
+  "recent_score": 0.667,
+  "five_papers": 2,
+  "five_score": 0.667,
+  "oral": 0,
+  "spotlight": 0,
+  "highlight": 0,
+  "awards": 0,
+  "award_rank": 321,
+  "award_place": 0,
+  "award_tied": false,
+  "award_of": 62,
+  "recent_rank": 17,
+  "member_rank": 17,
+  "institution_name": "Technical University of Munich",
+  "institution_local_name": "Technical University of Munich",
+  "group_label": "Cyber Physical Systems Group",
+  "group_label_local": "Cyber Physical Systems Group",
+  "color": "cora",
+  "hue": 1,
+  "shape": "triangle",
+  "filled": false
+ },
+ {
   "slug": "nikita-muravev",
   "name": "Nikita Muravev",
   "group": "daniel-mit",
@@ -95103,8 +95659,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 41,
-  "member_rank": 42,
+  "recent_rank": 44,
+  "member_rank": 45,
   "institution_name": "University of Kassel",
   "institution_local_name": "University of Kassel",
   "group_label": "Marco Sälzer group",
@@ -96279,8 +96835,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 42,
-  "member_rank": 41,
+  "recent_rank": 45,
+  "member_rank": 44,
   "institution_name": "Nanyang Technological University",
   "institution_local_name": "Nanyang Technological University",
   "group_label": "Formal XAI",
@@ -100292,8 +100848,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 27,
-  "member_rank": 27,
+  "recent_rank": 30,
+  "member_rank": 30,
   "institution_name": "University of Western Australia",
   "institution_local_name": "University of Western Australia",
   "group_label": "LAIV",
@@ -100502,8 +101058,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 17,
-  "member_rank": 17,
+  "recent_rank": 18,
+  "member_rank": 18,
   "institution_name": "University of Genoa",
   "institution_local_name": "University of Genoa",
   "group_label": "LAIV",
@@ -100702,8 +101258,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 43,
-  "member_rank": 43,
+  "recent_rank": 46,
+  "member_rank": 46,
   "institution_name": "ETH Zurich",
   "institution_local_name": "ETH Zurich",
   "group_label": "SRI Lab",
@@ -105078,8 +105634,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 59,
-  "member_rank": 59,
+  "recent_rank": 61,
+  "member_rank": 61,
   "institution_name": "IRT Saint Exupéry",
   "institution_local_name": "IRT Saint Exupéry",
   "group_label": "DEEL",
@@ -110243,8 +110799,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 44,
-  "member_rank": 44,
+  "recent_rank": 47,
+  "member_rank": 47,
   "institution_name": "Vanderbilt University",
   "institution_local_name": "Vanderbilt University",
   "group_label": "VeriVITAL",
@@ -114195,8 +114751,8 @@
   "award_place": 31,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 60,
-  "member_rank": 61,
+  "recent_rank": 62,
+  "member_rank": 63,
   "institution_name": "University of Illinois Urbana-Champaign",
   "institution_local_name": "University of Illinois Urbana-Champaign",
   "group_label": "Huan Zhang group",
@@ -115029,8 +115585,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 45,
-  "member_rank": 45,
+  "recent_rank": 48,
+  "member_rank": 48,
   "institution_name": "Kyushu University",
   "institution_local_name": "Kyushu University",
   "group_label": "Jianjun Zhao group",
@@ -115243,8 +115799,8 @@
   "award_place": 61,
   "award_tied": true,
   "award_of": 62,
-  "recent_rank": 21,
-  "member_rank": 21,
+  "recent_rank": 22,
+  "member_rank": 22,
   "institution_name": "CMC Corporation",
   "institution_local_name": "CMC Corporation",
   "group_label": "ROARS Lab",
@@ -117525,8 +118081,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 46,
-  "member_rank": 46,
+  "recent_rank": 49,
+  "member_rank": 49,
   "institution_name": "National Institute of Informatics",
   "institution_local_name": "National Institute of Informatics",
   "group_label": "Zhenya Zhang group",
@@ -120678,8 +121234,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 61,
-  "member_rank": 60,
+  "recent_rank": 63,
+  "member_rank": 62,
   "institution_name": "Hebrew University of Jerusalem",
   "institution_local_name": "Hebrew University of Jerusalem",
   "group_label": "Katz Lab",
@@ -128012,8 +128568,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 26,
-  "member_rank": 26,
+  "recent_rank": 29,
+  "member_rank": 29,
   "institution_name": "National University of Defense Technology",
   "institution_local_name": "National University of Defense Technology",
   "group_label": "Ji Wang group",
@@ -133024,8 +133580,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 62,
-  "member_rank": 62,
+  "recent_rank": 64,
+  "member_rank": 64,
   "institution_name": "Institut de Recherche en Informatique de Toulouse",
   "institution_local_name": "Institut de Recherche en Informatique de Toulouse",
   "group_label": "DEEL",
@@ -143883,8 +144439,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 47,
-  "member_rank": 49,
+  "recent_rank": 50,
+  "member_rank": 51,
   "institution_name": "University of Genova",
   "institution_local_name": "University of Genova",
   "group_label": "LAIV",
@@ -144042,8 +144598,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 48,
-  "member_rank": 50,
+  "recent_rank": 51,
+  "member_rank": 52,
   "institution_name": "Vanderbilt University",
   "institution_local_name": "Vanderbilt University",
   "group_label": "VeriVITAL",
@@ -145602,8 +146158,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 49,
-  "member_rank": 51,
+  "recent_rank": 52,
+  "member_rank": 53,
   "institution_name": "University of Genoa",
   "institution_local_name": "University of Genoa",
   "group_label": "LAIV",
@@ -145612,162 +146168,6 @@
   "hue": 4,
   "shape": "square",
   "filled": true
- },
- {
-  "slug": "lukas-koller",
-  "name": "Lukas Koller",
-  "group": "cora",
-  "group_name": "Cyber Physical Systems Group",
-  "role": "researcher",
-  "institution": "Technische Universität München",
-  "institution_short": "Technische Universität München",
-  "institution_local": "Technische Universität München",
-  "institution_local_short": "Technische Universität München",
-  "country": "DE",
-  "country_local": "DE",
-  "homepage": "",
-  "orcid": "",
-  "openreview": "",
-  "scholar": "",
-  "photo": "",
-  "dblp": [
-   "https://dblp.org/pid/311/4891.html"
-  ],
-  "to_confirm": "current post and role",
-  "papers": 1,
-  "citations": 8,
-  "venues": {
-   "iclr": 1
-  },
-  "fields": {
-   "ml": 1,
-   "cv": 0,
-   "pl": 0,
-   "se": 0,
-   "lv": 0,
-   "ai": 0,
-   "sec": 0,
-   "ro": 0,
-   "nlp": 0,
-   "da": 0,
-   "dm": 0,
-   "emb": 0
-  },
-  "areas": {
-   "complete": 0,
-   "bounds": 1,
-   "probabilistic": 0,
-   "training": 0,
-   "repair": 0,
-   "explanations": 0,
-   "control": 0,
-   "relational": 0,
-   "architectures": 0,
-   "quantized": 0,
-   "other": 0,
-   "inputs": 0,
-   "outputs": 0
-  },
-  "years": {
-   "2017": 0,
-   "2018": 0,
-   "2019": 0,
-   "2020": 0,
-   "2021": 0,
-   "2022": 0,
-   "2023": 0,
-   "2024": 0,
-   "2025": 0,
-   "2026": 1,
-   "2027": 0
-  },
-  "score_fields": {
-   "ml": 0.333,
-   "cv": 0.0,
-   "pl": 0.0,
-   "se": 0.0,
-   "lv": 0.0,
-   "ai": 0.0,
-   "sec": 0.0,
-   "ro": 0.0,
-   "nlp": 0.0,
-   "da": 0.0,
-   "dm": 0.0,
-   "emb": 0.0
-  },
-  "score": 0.333,
-  "first_author": 1,
-  "last_author": 0,
-  "coauthors": [
-   {
-    "slug": "tobias-ladner",
-    "name": "Tobias Ladner",
-    "papers": 1
-   },
-   {
-    "slug": "matthias-althoff",
-    "name": "Matthias Althoff",
-    "papers": 1
-   }
-  ],
-  "paper_list": [
-   {
-    "id": "koller2026out",
-    "key": "conf/iclr/KollerLA26",
-    "date": "2026-04",
-    "venue": "iclr",
-    "venue_name": "ICLR",
-    "year": 2026,
-    "field": "ml",
-    "title": "Out of the Shadows: Exploring a Latent Space for Neural Network Verification",
-    "url": "https://dblp.org/rec/conf/iclr/KollerLA26",
-    "citations": 8,
-    "arxiv": "2505.17854",
-    "source": "dblp.org",
-    "unofficial": false,
-    "issue": "",
-    "area": "bounds",
-    "area_name": "Bound propagation & abstract interpretation",
-    "tags": [],
-    "authors": [
-     {
-      "name": "Lukas Koller",
-      "slug": "lukas-koller"
-     },
-     {
-      "name": "Tobias Ladner",
-      "slug": "tobias-ladner"
-     },
-     {
-      "name": "Matthias Althoff",
-      "slug": "matthias-althoff"
-     }
-    ],
-    "pres": ""
-   }
-  ],
-  "recent_papers": 1,
-  "recent_score": 0.333,
-  "five_papers": 1,
-  "five_score": 0.333,
-  "oral": 0,
-  "spotlight": 0,
-  "highlight": 0,
-  "awards": 0,
-  "award_rank": 321,
-  "award_place": 0,
-  "award_tied": false,
-  "award_of": 62,
-  "recent_rank": 50,
-  "member_rank": 47,
-  "institution_name": "Technical University of Munich",
-  "institution_local_name": "Technical University of Munich",
-  "group_label": "Cyber Physical Systems Group",
-  "group_label_local": "Cyber Physical Systems Group",
-  "color": "cora",
-  "hue": 1,
-  "shape": "triangle",
-  "filled": false
  },
  {
   "slug": "michael-everett",
@@ -146538,8 +146938,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 51,
-  "member_rank": 48,
+  "recent_rank": 53,
+  "member_rank": 50,
   "institution_name": "University of Illinois Urbana-Champaign",
   "institution_local_name": "University of Illinois Urbana-Champaign",
   "group_label": "FOCAL Lab",
@@ -159675,8 +160075,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 63,
-  "member_rank": 63,
+  "recent_rank": 65,
+  "member_rank": 65,
   "institution_name": "University of Western Australia",
   "institution_local_name": "University of Western Australia",
   "group_label": "LAIV",
@@ -160175,8 +160575,8 @@
   "award_place": 0,
   "award_tied": false,
   "award_of": 62,
-  "recent_rank": 64,
-  "member_rank": 64,
+  "recent_rank": 66,
+  "member_rank": 66,
   "institution_name": "University of Western Australia",
   "institution_local_name": "University of Western Australia",
   "group_label": "LAIV",

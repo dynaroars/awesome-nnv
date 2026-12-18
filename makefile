@@ -22,6 +22,9 @@ pdfs:
 reviews:
 	cd backend/code && zsh -ic '$(PYTHON) fetch_reviews.py'
 
+iclr:
+	cd backend/code && zsh -ic '$(PYTHON) fetch_iclr.py'
+
 citations:
 	cd backend/code && zsh -ic '$(PYTHON) fetch_citations.py'
 

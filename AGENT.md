@@ -39,6 +39,37 @@ The top level holds only `backend/`, `frontend/`, `README.md`, `makefile`, `AGEN
     title, all authors in order, track, source_url, fetched, note), keyed `accepted/<venue><year>/<title>`. They count
     like any paper and show an "unofficial" tag (the maintainer's rule, 2026-11-26); a conference list or dblp listing
     the same title replaces the row. Record the full author list (credit is 1/N) and the exact source.
+  - `fetch_iclr.py` (`make iclr`, the maintainer's request of 2026-12-18, modelled on vn-ai-ranking's
+    `match_under_review.py`): between ICLR's decisions and its accepted list, OpenReview shows each submission's
+    decision but not its authors. The script reads every submission of the coming ICLR (title, abstract; logged in as
+    for `fetch_reviews.py`, run under `zsh -ic`), then, only for the researchers with an NNV paper in the last year
+    (`recent_papers` in `researchers.json`), their arXiv preprints of the last two years (arXiv API, `au:"name"`, one
+    request per 3 s) and their homepage, and matches a preprint to a submission by title and abstract (title
+    similarity 0.85, or abstract word overlap 0.4, or 0.6 and 0.25 together) and a homepage by the submission's exact
+    title. Each match gets its public Decision note (the meta-review's wording while there is none). The report is
+    `backend/work/iclr_<year>.json` (git-ignored: it links rejected submissions to people, so nothing of it is
+    committed or published except accepted papers). Claude reads the accepted matches for scope ("Only NNV papers
+    count"), then `fetch_iclr.py --add <forum> ...` writes the in-scope ones to `accepted.csv` (source: the OpenReview
+    forum; authors from the matched preprint until OpenReview shows them; authors that only the logged-in maintainer
+    can see are not used). A common name can match a namesake's preprint: check the author list before adding.
+    It also scans the whole list, whatever the authors: every live submission whose title is a prefilter hit
+    (`scan_topics.hit`) with an NNV term in title or abstract (`CORE`), or with two such terms in the abstract alone,
+    goes to `backend/work/iclr_<year>_scan.json`, with its public decision and mean review score from one bulk query
+    (all submissions with their direct replies, cached in `backend/data/raw/openreview/iclr-<year>-decisions.json.gz`;
+    the per-forum reads only fill in meta-reviews). Claude reads the accepted ones from the highest mean down, in
+    tiers (above 2.67, 2.33 to 2.67, below; the maintainer's order of 2026-12-18), and records each verdict
+    (`yes`/`no`) in `backend/work/iclr_<year>_scope.json`. An accepted in-scope paper whose authors are not public yet
+    is added anyway (the maintainer's rule, 2026-12-18) with an empty author list, as an unofficial row whose id
+    starts `anon`. Abstracts come from the
+    submission list (`fetch_abstracts.submitted`) and PDFs from the logged-in OpenReview API (`fetch_pdfs.logged_pdf`).
+    Authors of such a row are looked up on arXiv (`find_preprint`: the exact title, then the method names coined in
+    the title and abstract, then the longest title words, kept on the same title and abstract thresholds), and
+    `--add` on the same forum then fills the empty author list; for the rest, search the web by title and add the
+    authors by hand only from a page that names the paper as theirs (source in `note`).
+    The reviewers' scores and confidences of the accepted in-scope papers (public reviews; numbers only, never review
+    text) go to `backend/data/json/review_scores.json`, keyed by forum (the maintainer's request, 2026-12-18). A
+    digest month in which most papers have scores is grouped by area instead of by conference, areas by average
+    score, papers by average score, each with its scores as "score (confidence)" (`areas` in `digest.json`).
   - `fetch_pdfs.py` (`make pdfs`): a PDF of every NNV paper in `backend/data/pdf/<area>/<paper id>.pdf` (git-ignored;
     the area is the primary area, the id the Scholar-style id). Copied from the maintainer's `~/Area/llmwiki/raw` when
     a PDF there has the paper's title on its first page (matched by title, never by file name: ids clash), downloaded

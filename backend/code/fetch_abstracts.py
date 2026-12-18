@@ -2,6 +2,7 @@
 submission (ICLR/NeurIPS/ICML), arXiv, or OpenAlex (its inverted index), first found wins. Written to
 backend/work/abstracts.json (not committed); digest.csv records which source each summary was written from."""
 import argparse
+import gzip
 import html
 import json
 import re
@@ -26,6 +27,16 @@ def openreview(forum, refresh=False):
         return clean(note.get("abstract", {}).get("value", ""))
     except (TypeError, ValueError, KeyError, IndexError):
         return ""
+
+
+_SUBMITTED = {}
+
+
+def submitted(forum):
+    if not _SUBMITTED:
+        for f in sorted((RAW / "openreview").glob("iclr-*-submissions.json.gz")):
+            _SUBMITTED.update({s["forum"]: clean(s["abstract"]) for s in json.load(gzip.open(f, "rt", encoding="utf-8"))})
+    return _SUBMITTED.get(forum, "")
 
 
 def arxiv(aid, refresh=False):
@@ -170,9 +181,10 @@ def main():
     ax = read_json(ARX, {})
     for p in todo:
         text, src = "", ""
-        if p["key"].startswith("openreview/"):
-            forum = p["key"].split("/", 1)[1]
-            text, src = openreview(forum, args.refresh), f"https://openreview.net/forum?id={forum}"
+        m = re.search(r"openreview\.net/forum\?id=([\w-]+)", p.get("url") or "")
+        if p["key"].startswith("openreview/") or m:
+            forum = m[1] if m else p["key"].split("/", 1)[1]
+            text, src = openreview(forum, args.refresh) or submitted(forum), f"https://openreview.net/forum?id={forum}"
         if not text and arx.get(p.get("arxiv", "")):
             text, src = arx[p["arxiv"]], f"https://arxiv.org/abs/{p['arxiv']}"
         if not text and not p.get("arxiv"):

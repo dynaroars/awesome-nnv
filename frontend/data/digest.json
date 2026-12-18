@@ -2,7 +2,1403 @@
  "first_year": 2017,
  "months": [
   {
+   "month": "2026-12",
+   "areas": [],
+   "label": "December 2026",
+   "in_progress": true,
+   "intro": "ICLR 2027 decisions: bound computation leads, with semidefinite bound propagation for general activations, layer-by-layer SDPs and scalable SDP Lipschitz estimation, abstract domains for GPT-scale Transformers and multi-parameter bit-flip faults, and formal verification of Kolmogorov-Arnold networks. Randomized smoothing gets cheaper and wider, through sequential betting tests, feature-space denoising, manifold-shaped noise, poisoning certificates and longer certified LLM suffixes, while control work brings Zubov-Net Lyapunov functions, reachability-guided controller repair and return-loss certificates for RL policies.",
+   "papers": [
+    {
+     "id": "anon2027certified",
+     "key": "accepted/iclr2027/acertifiedrobustnessframeworkforbackdoorpoisoningattacksusin",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "A Certified Robustness Framework for Backdoor Poisoning Attacks using $f$-Divergences",
+     "url": "https://openreview.net/forum?id=m8PrG1xwE3",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "probabilistic",
+     "area_name": "Probabilistic certification",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "A general randomized-smoothing framework for data and backdoor poisoning that combines training-data subsampling with feature, label and test-sample noise; certificates built from f-divergences compose across threat models and noise types, recover several earlier regimes as special cases, and for the first time certify bagging against general ℓp-bounded poisoning with Laplace, Gaussian and uniform noise.",
+     "basis": "https://openreview.net/forum?id=m8PrG1xwE3",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027certifying",
+     "key": "accepted/iclr2027/certifyingrobustnessbybetting",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Certifying Robustness by Betting",
+     "url": "https://openreview.net/forum?id=esNaWlyXGa",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "probabilistic",
+     "area_name": "Probabilistic certification",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Casts randomized-smoothing certification as sequential hypothesis testing so the Monte Carlo budget can adapt to each input: betting-based e-processes for mean, mean-variance and CDF certificates stay valid under any stopping rule, and a futility rule stops uncertifiable inputs early, cutting the average number of evaluations on CIFAR-10 and ImageNet with no observed loss of certificates.",
+     "basis": "https://openreview.net/forum?id=esNaWlyXGa",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027enabling",
+     "key": "accepted/iclr2027/enablingcertifiedrobustnessforllmsatlargeperturbationradiivi",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Enabling Certified Robustness for LLMs at Large Perturbation Radii via Corruption-Rate Randomization",
+     "url": "https://openreview.net/forum?id=uYVLkvGOSL",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "probabilistic",
+     "area_name": "Probabilistic certification",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Shows that randomized smoothing for LLMs with fixed-rate masking or deletion has a certified radius that grows at most logarithmically with the sampling budget, and lifts this ceiling by also randomizing the corruption rate; the sampling needed becomes polynomial rather than exponential in the radius, certifying much longer adversarial suffixes for LLM harmful-content detection.",
+     "basis": "https://openreview.net/forum?id=uYVLkvGOSL",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027fast",
+     "key": "accepted/iclr2027/fastrandomizedsmoothingviarepresentationspacedenoising",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Fast Randomized Smoothing via Representation Space Denoising",
+     "url": "https://openreview.net/forum?id=l69cFqdnt6",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "probabilistic",
+     "area_name": "Probabilistic certification",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "RepDS replaces diffusion-denoised smoothing's pixel reconstruction with denoising in a pretrained vision encoder's feature space, one forward pass per noise sample; it reaches state-of-the-art certified accuracy at every reported ImageNet radius (64.2% vs 54.6% at radius 1.5) while running about 4× faster than a matched diffusion baseline.",
+     "basis": "https://openreview.net/forum?id=l69cFqdnt6",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027foserl",
+     "key": "accepted/iclr2027/foserlformalsequentialrobustnesscertificationforreinforcemen",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "FoSeRL: Formal Sequential Robustness Certification for Reinforcement Learning Policies",
+     "url": "https://openreview.net/forum?id=w2r3YhsbXj",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "control",
+     "area_name": "NN control systems",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Certifies deployed RL policies, unchanged and without smoothing, against sparse precommitted action attacks: the return gap between paired attacked and clean episodes becomes a state coordinate, turning the guarantee into a terminal-safety problem solved with time-dependent barrier conditions and finite-sample verification; across six stochastic control tasks and TD3, SAC and PPO policies it certifies larger attack budgets than adapted policy smoothing.",
+     "basis": "https://openreview.net/forum?id=w2r3YhsbXj",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027formal",
+     "key": "accepted/iclr2027/formalverificationofkolmogorovarnoldnetworks",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Formal Verification of Kolmogorov-Arnold Networks",
+     "url": "https://openreview.net/forum?id=ooPc1aQXLJ",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "architectures",
+     "area_name": "Beyond feed-forward nets",
+     "tags": [
+      {
+       "key": "bounds",
+       "name": "Bound propagation & abstract interpretation"
+      }
+     ],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Set-based reachability verification built directly on the structure of Kolmogorov-Arnold Networks rather than converting them to larger ReLU networks: exact for degree-1 KANs without the base branch, sound otherwise; interval bound propagation, CROWN-style bounds, MILP and star sets are compared on robustness, output ranges, barrier conditions, monotonicity and reachability, including a 784-input MNIST KAN and a KAN barrier certificate.",
+     "basis": "https://openreview.net/forum?id=ooPc1aQXLJ",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027implicit",
+     "key": "accepted/iclr2027/implicitlowranktrainingdynamicsindirectlyparameterizedlipsch",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Implicit Low-Rank Training Dynamics in Directly Parameterized Lipschitz-Bounded deep Networks",
+     "url": "https://openreview.net/forum?id=3oPUUM5eEu",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "training",
+     "area_name": "Certified training",
+     "tags": [
+      {
+       "key": "bounds",
+       "name": "Bound propagation & abstract interpretation"
+      }
+     ],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Shows that the effective weights of the 1-Lipschitz Sandwich layer, derived from an SDP certificate, stay in a low-dimensional subspace during gradient descent, in theory for shallow networks and empirically for deep ones, and builds a low-rank Sandwich layer that keeps the Lipschitz guarantee and matches the full layer's accuracy on image classification.",
+     "basis": "https://openreview.net/forum?id=3oPUUM5eEu",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027improved",
+     "key": "accepted/iclr2027/improvedcertifiedrobustnessandadversarialattacksforrateencod",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Improved Certified Robustness and Adversarial Attacks for Rate-Encoded Spiking Neural Networks",
+     "url": "https://openreview.net/forum?id=OqQi651YHl",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "probabilistic",
+     "area_name": "Probabilistic certification",
+     "tags": [
+      {
+       "key": "architectures",
+       "name": "Beyond feed-forward nets"
+      }
+     ],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Improves the ℓ1 certified radius of rate-encoded spiking neural networks under Bernoulli smoothing from exponential to linear decay in latency T, extends the proof to signed rate encoding, and strengthens the ℓ0 sparse encoding attack into SEA-PGD.",
+     "basis": "https://openreview.net/forum?id=OqQi651YHl",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027parameterized",
+     "key": "accepted/iclr2027/parameterizedcomplexityoflplipschitzconstantsforinputconvexn",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Parameterized Complexity of $L_p$-Lipschitz Constants for Input Convex Neural Networks and $L_p$-Norm Maximization over Zonotopes",
+     "url": "https://openreview.net/forum?id=rgimPbYcW6",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "bounds",
+     "area_name": "Bound propagation & abstract interpretation",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Proves that maximizing an ℓp norm over a zonotope, and so computing the ℓp-Lipschitz constant of a two-layer ReLU input-convex network, is W[1]-hard in the dimension for every fixed rational p in (1,∞), making brute-force enumeration essentially optimal and settling an open problem from COLT 2025.",
+     "basis": "https://openreview.net/forum?id=rgimPbYcW6",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027real",
+     "key": "accepted/iclr2027/realtimecertificationofrobustnessforaednnswiththediffmilpmod",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "REAL-TIME Certification of robustness for AE-DNNs with the Diff MILP Model",
+     "url": "https://openreview.net/forum?id=W7ueKChKEc",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "complete",
+     "area_name": "Complete verification",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Certifies inputs in real time by computing global robustness bounds offline for networks that first project inputs onto an autoencoder's latent space, which shrinks the bounds 3–15×; a Diff MILP encoding that models the perturbation explicitly keeps the bounds accurate, and online certification covers over 70% of MNIST, Fashion-MNIST and CIFAR-10 images under ℓ1 perturbations in 0.5 ms per image on one CPU core.",
+     "basis": "https://openreview.net/forum?id=W7ueKChKEc",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "niazi2027randomized",
+     "key": "accepted/iclr2027/randomizedmanifoldsmoothingforformalrobustnesstosemantically",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Randomized Manifold Smoothing for Formal Robustness to Semantically Meaningful Perturbations",
+     "url": "https://openreview.net/forum?id=junLsbcJhV",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "probabilistic",
+     "area_name": "Probabilistic certification",
+     "tags": [
+      {
+       "key": "inputs",
+       "name": "Beyond ℓp input properties"
+      }
+     ],
+     "authors": [
+      {
+       "name": "Daniya Niazi",
+       "slug": ""
+      },
+      {
+       "name": "Alaa Anani",
+       "slug": "alaa-anani"
+      },
+      {
+       "name": "Bernt Schiele",
+       "slug": "bernt-schiele"
+      },
+      {
+       "name": "Jonas Fischer",
+       "slug": ""
+      }
+     ],
+     "pres": "",
+     "tracked": true,
+     "summary": "Adapts randomized smoothing to the data manifold: Gaussian noise is shaped along the principal directions of a locally estimated subspace, giving anisotropic certificates over semantically meaningful variations; evaluated on classification, segmentation, concept representations and vision-language retrieval, it keeps task performance while certifying more along those directions than standard smoothing.",
+     "basis": "https://openreview.net/forum?id=junLsbcJhV",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027sl",
+     "key": "accepted/iclr2027/slsdpascalablelayerbylayersdpapproachforrobustnessanalysisof",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "SL-SDP: A Scalable Layer-by-Layer SDP Approach for Robustness Analysis of Deep Neural Networks",
+     "url": "https://openreview.net/forum?id=PLs454LkZw",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "bounds",
+     "area_name": "Bound propagation & abstract interpretation",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Splits SDP-based robustness verification into a chain of smaller layer-by-layer SDPs linked by propagated quadratic constraints; Schur-complement bounds with an ellipsoidal reading give cheap neuron-wise intervals that tighten ReLU relaxations, scaling to deeper networks where end-to-end SDPs time out while keeping competitive certified accuracy.",
+     "basis": "https://openreview.net/forum?id=PLs454LkZw",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027scalip",
+     "key": "accepted/iclr2027/scalipbridgingthescalabilitytightnessgapinlipschitzestimatio",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "ScaLip: Bridging the Scalability–Tightness Gap in Lipschitz Estimation of Deep Neural Networks",
+     "url": "https://openreview.net/forum?id=1k9PnfXPSJ",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "bounds",
+     "area_name": "Bound propagation & abstract interpretation",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "ScaLip rewrites the exact SDP for Lipschitz constant estimation as an unconstrained objective whose recursive structure keeps the LMI feasible by construction, so first-order methods can solve it end-to-end; it matches monolithic SDP tightness at a fraction of the cost, scales better than layer-wise SDPs and extends to convolutional networks.",
+     "basis": "https://openreview.net/forum?id=1k9PnfXPSJ",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027semidefinite",
+     "key": "accepted/iclr2027/semidefiniteboundpropagationforneuralnetworkverificationwith",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Semidefinite Bound Propagation for Neural Network Verification with General Activations",
+     "url": "https://openreview.net/forum?id=3ObHj7a5Re",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "bounds",
+     "area_name": "Bound propagation & abstract interpretation",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Extends SDP-CROWN's semidefinite bound propagation beyond ReLU to general activations through quadratic outer approximations from sector and quadratic bounds, turned into optimizable linear bounds over ellipsoids; verified accuracy over GenBaB rises from 12% to 57% on MNIST under ℓ2 and from 23% to 87% on CIFAR-10 under ℓ∞.",
+     "basis": "https://openreview.net/forum?id=3ObHj7a5Re",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027towards",
+     "key": "accepted/iclr2027/towardsrobustreasoningtrajectoriescertifyingchainofthoughtpr",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Towards Robust Reasoning Trajectories: Certifying Chain-of-Thought Prefix Stability under Local Perturbations",
+     "url": "https://openreview.net/forum?id=rJiqdyAaRm",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "bounds",
+     "area_name": "Bound propagation & abstract interpretation",
+     "tags": [
+      {
+       "key": "architectures",
+       "name": "Beyond feed-forward nets"
+      }
+     ],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Certifies how long a language model's chain-of-thought prefix stays unchanged under bounded perturbations of its internal representations, combining perturbation-propagation bounds for causal Transformers with next-token decision margins; the certificate links perturbation location and size to the certifiable prefix length and matches the stability patterns seen on four reasoning models and three benchmarks.",
+     "basis": "https://openreview.net/forum?id=rJiqdyAaRm",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "duong2027towards",
+     "key": "accepted/iclr2027/towardsverifyingneuralnetworksagainstmultiparameterbitflippe",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Towards Verifying Neural Networks Against Multi-Parameter Bit-Flip Perturbations",
+     "url": "https://openreview.net/forum?id=Qb1S3aJ2Ir",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "quantized",
+     "area_name": "Quantized & bit-level",
+     "tags": [],
+     "authors": [
+      {
+       "name": "Hai Duong",
+       "slug": "hai-duong"
+      },
+      {
+       "name": "Thanh Le",
+       "slug": "thanh-le"
+      },
+      {
+       "name": "Ho Nguyen",
+       "slug": ""
+      },
+      {
+       "name": "ThanhVu Nguyen",
+       "slug": "thanhvu-nguyen"
+      }
+     ],
+     "pres": "",
+     "tracked": true,
+     "summary": "mBFV verifies quantized networks against simultaneous bit flips in several parameters without enumerating flip locations, using a bound propagation that aggregates the m worst-case contributions and branch-and-bound over perturbation locations; it verifies 293 of 625 instances (38 for a prior single-parameter verifier, 0 for exact MILP) and scales to 1.15M parameters with up to four flipped parameters.",
+     "basis": "https://openreview.net/forum?id=Qb1S3aJ2Ir",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "fingerhut2027training",
+     "key": "accepted/iclr2027/trainingmixedmonotoneneuralnetworksforverificationwithoutset",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Training Mixed-Monotone Neural Networks for Verification Without Set Propagation",
+     "url": "https://openreview.net/forum?id=cRsmDAYneb",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "training",
+     "area_name": "Certified training",
+     "tags": [
+      {
+       "key": "architectures",
+       "name": "Beyond feed-forward nets"
+      }
+     ],
+     "authors": [
+      {
+       "name": "Jonas Fingerhut",
+       "slug": ""
+      },
+      {
+       "name": "Lukas Koller",
+       "slug": "lukas-koller"
+      },
+      {
+       "name": "Matthias Althoff",
+       "slug": "matthias-althoff"
+      }
+     ],
+     "pres": "",
+     "tracked": true,
+     "summary": "Builds networks as the difference of monotone subnetworks, so a tight output enclosure takes two forward passes on opposite corners of the input interval and its size can be minimized during training; a proved lower bound shows trained enclosures within 0.5% of optimal, computed orders of magnitude faster than CROWN and α-CROWN and only 5.1% larger than α-CROWN's.",
+     "basis": "https://openreview.net/forum?id=cRsmDAYneb",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027verification",
+     "key": "accepted/iclr2027/verificationguidedsafetyrepairoflearnedcontrollers",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Verification-Guided Safety-Repair of Learned Controllers",
+     "url": "https://openreview.net/forum?id=UIngjIIVGR",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "repair",
+     "area_name": "Repair & patching",
+     "tags": [
+      {
+       "key": "control",
+       "name": "NN control systems"
+      }
+     ],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "ReachECO repairs learned controllers when multi-step reachability verification fails, turning the failed analysis into explicit constraints on controller behaviour; for differentiable weightless controllers the repairs compile into exact circuit patches that change nothing outside the targeted cells, with proved soundness and termination, repairing unsafe controllers on ACC, Docking2D and Car2D.",
+     "basis": "https://openreview.net/forum?id=UIngjIIVGR",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "duong2027zonogpt",
+     "key": "accepted/iclr2027/zonogpttowardsanabstractdomainforverifyinglargegptmodels",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
+     "url": "https://openreview.net/forum?id=AV3WQu1TNa",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "bounds",
+     "area_name": "Bound propagation & abstract interpretation",
+     "tags": [
+      {
+       "key": "architectures",
+       "name": "Beyond feed-forward nets"
+      }
+     ],
+     "authors": [
+      {
+       "name": "Hai Duong",
+       "slug": "hai-duong"
+      },
+      {
+       "name": "Thanh Le",
+       "slug": "thanh-le"
+      },
+      {
+       "name": "ThanhVu Nguyen",
+       "slug": "thanhvu-nguyen"
+      }
+     ],
+     "pres": "",
+     "tracked": true,
+     "summary": "ZonoGPT is an abstract domain for verifying large Transformers whose space cost does not grow with depth: a structured zonotope with generator reduction, fused transformers for Attention and LayerNorm and an affine transformer for GELU; it scales to GPT-2 Medium (24 blocks, over 300M parameters) and verifies 1,339 class-margin instances on text and vision tasks.",
+     "basis": "https://openreview.net/forum?id=AV3WQu1TNa",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    },
+    {
+     "id": "anon2027zubov",
+     "key": "accepted/iclr2027/zubovnetanchoredneuralnetworksforlearningmaximallyapunovfunc",
+     "date": "2027-05",
+     "venue": "iclr",
+     "venue_name": "ICLR",
+     "year": 2027,
+     "field": "ml",
+     "title": "Zubov-Net: Anchored Neural Networks for Learning Maximal Lyapunov Functions with Formal Guarantees",
+     "url": "https://openreview.net/forum?id=x9LbWvc6fO",
+     "citations": null,
+     "arxiv": "",
+     "source": "author page",
+     "unofficial": true,
+     "issue": "",
+     "area": "control",
+     "area_name": "NN control systems",
+     "tags": [],
+     "authors": [],
+     "pres": "",
+     "tracked": false,
+     "summary": "Zubov-Net multiplies a known local Lyapunov function by a learned positive correction, so its output satisfies the Lyapunov conditions near the equilibrium for any weights and training only learns the basin's shape from trajectories and Zubov's equation; anchored networks can approximate a maximal Lyapunov function, and their formally verified regions of attraction are larger than baseline certificates' on systems with 2 to 20 states.",
+     "basis": "https://openreview.net/forum?id=x9LbWvc6fO",
+     "accepted": "2026-12-16",
+     "approx": false,
+     "cycle": "",
+     "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+     "late": ""
+    }
+   ],
+   "count": 20,
+   "by_conf": 0,
+   "groups": [
+    {
+     "name": "ICLR 2027",
+     "city": "",
+     "flag": "",
+     "total": 0,
+     "label": "ICLR 2027",
+     "papers": [
+      {
+       "id": "anon2027certified",
+       "key": "accepted/iclr2027/acertifiedrobustnessframeworkforbackdoorpoisoningattacksusin",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "A Certified Robustness Framework for Backdoor Poisoning Attacks using $f$-Divergences",
+       "url": "https://openreview.net/forum?id=m8PrG1xwE3",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "A general randomized-smoothing framework for data and backdoor poisoning that combines training-data subsampling with feature, label and test-sample noise; certificates built from f-divergences compose across threat models and noise types, recover several earlier regimes as special cases, and for the first time certify bagging against general ℓp-bounded poisoning with Laplace, Gaussian and uniform noise.",
+       "basis": "https://openreview.net/forum?id=m8PrG1xwE3",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027certifying",
+       "key": "accepted/iclr2027/certifyingrobustnessbybetting",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Certifying Robustness by Betting",
+       "url": "https://openreview.net/forum?id=esNaWlyXGa",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Casts randomized-smoothing certification as sequential hypothesis testing so the Monte Carlo budget can adapt to each input: betting-based e-processes for mean, mean-variance and CDF certificates stay valid under any stopping rule, and a futility rule stops uncertifiable inputs early, cutting the average number of evaluations on CIFAR-10 and ImageNet with no observed loss of certificates.",
+       "basis": "https://openreview.net/forum?id=esNaWlyXGa",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027enabling",
+       "key": "accepted/iclr2027/enablingcertifiedrobustnessforllmsatlargeperturbationradiivi",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Enabling Certified Robustness for LLMs at Large Perturbation Radii via Corruption-Rate Randomization",
+       "url": "https://openreview.net/forum?id=uYVLkvGOSL",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Shows that randomized smoothing for LLMs with fixed-rate masking or deletion has a certified radius that grows at most logarithmically with the sampling budget, and lifts this ceiling by also randomizing the corruption rate; the sampling needed becomes polynomial rather than exponential in the radius, certifying much longer adversarial suffixes for LLM harmful-content detection.",
+       "basis": "https://openreview.net/forum?id=uYVLkvGOSL",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027fast",
+       "key": "accepted/iclr2027/fastrandomizedsmoothingviarepresentationspacedenoising",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Fast Randomized Smoothing via Representation Space Denoising",
+       "url": "https://openreview.net/forum?id=l69cFqdnt6",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "RepDS replaces diffusion-denoised smoothing's pixel reconstruction with denoising in a pretrained vision encoder's feature space, one forward pass per noise sample; it reaches state-of-the-art certified accuracy at every reported ImageNet radius (64.2% vs 54.6% at radius 1.5) while running about 4× faster than a matched diffusion baseline.",
+       "basis": "https://openreview.net/forum?id=l69cFqdnt6",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027foserl",
+       "key": "accepted/iclr2027/foserlformalsequentialrobustnesscertificationforreinforcemen",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "FoSeRL: Formal Sequential Robustness Certification for Reinforcement Learning Policies",
+       "url": "https://openreview.net/forum?id=w2r3YhsbXj",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "control",
+       "area_name": "NN control systems",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Certifies deployed RL policies, unchanged and without smoothing, against sparse precommitted action attacks: the return gap between paired attacked and clean episodes becomes a state coordinate, turning the guarantee into a terminal-safety problem solved with time-dependent barrier conditions and finite-sample verification; across six stochastic control tasks and TD3, SAC and PPO policies it certifies larger attack budgets than adapted policy smoothing.",
+       "basis": "https://openreview.net/forum?id=w2r3YhsbXj",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027formal",
+       "key": "accepted/iclr2027/formalverificationofkolmogorovarnoldnetworks",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Formal Verification of Kolmogorov-Arnold Networks",
+       "url": "https://openreview.net/forum?id=ooPc1aQXLJ",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "architectures",
+       "area_name": "Beyond feed-forward nets",
+       "tags": [
+        {
+         "key": "bounds",
+         "name": "Bound propagation & abstract interpretation"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Set-based reachability verification built directly on the structure of Kolmogorov-Arnold Networks rather than converting them to larger ReLU networks: exact for degree-1 KANs without the base branch, sound otherwise; interval bound propagation, CROWN-style bounds, MILP and star sets are compared on robustness, output ranges, barrier conditions, monotonicity and reachability, including a 784-input MNIST KAN and a KAN barrier certificate.",
+       "basis": "https://openreview.net/forum?id=ooPc1aQXLJ",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027implicit",
+       "key": "accepted/iclr2027/implicitlowranktrainingdynamicsindirectlyparameterizedlipsch",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Implicit Low-Rank Training Dynamics in Directly Parameterized Lipschitz-Bounded deep Networks",
+       "url": "https://openreview.net/forum?id=3oPUUM5eEu",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "training",
+       "area_name": "Certified training",
+       "tags": [
+        {
+         "key": "bounds",
+         "name": "Bound propagation & abstract interpretation"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Shows that the effective weights of the 1-Lipschitz Sandwich layer, derived from an SDP certificate, stay in a low-dimensional subspace during gradient descent, in theory for shallow networks and empirically for deep ones, and builds a low-rank Sandwich layer that keeps the Lipschitz guarantee and matches the full layer's accuracy on image classification.",
+       "basis": "https://openreview.net/forum?id=3oPUUM5eEu",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027improved",
+       "key": "accepted/iclr2027/improvedcertifiedrobustnessandadversarialattacksforrateencod",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Improved Certified Robustness and Adversarial Attacks for Rate-Encoded Spiking Neural Networks",
+       "url": "https://openreview.net/forum?id=OqQi651YHl",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [
+        {
+         "key": "architectures",
+         "name": "Beyond feed-forward nets"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Improves the ℓ1 certified radius of rate-encoded spiking neural networks under Bernoulli smoothing from exponential to linear decay in latency T, extends the proof to signed rate encoding, and strengthens the ℓ0 sparse encoding attack into SEA-PGD.",
+       "basis": "https://openreview.net/forum?id=OqQi651YHl",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027parameterized",
+       "key": "accepted/iclr2027/parameterizedcomplexityoflplipschitzconstantsforinputconvexn",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Parameterized Complexity of $L_p$-Lipschitz Constants for Input Convex Neural Networks and $L_p$-Norm Maximization over Zonotopes",
+       "url": "https://openreview.net/forum?id=rgimPbYcW6",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Proves that maximizing an ℓp norm over a zonotope, and so computing the ℓp-Lipschitz constant of a two-layer ReLU input-convex network, is W[1]-hard in the dimension for every fixed rational p in (1,∞), making brute-force enumeration essentially optimal and settling an open problem from COLT 2025.",
+       "basis": "https://openreview.net/forum?id=rgimPbYcW6",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027real",
+       "key": "accepted/iclr2027/realtimecertificationofrobustnessforaednnswiththediffmilpmod",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "REAL-TIME Certification of robustness for AE-DNNs with the Diff MILP Model",
+       "url": "https://openreview.net/forum?id=W7ueKChKEc",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "complete",
+       "area_name": "Complete verification",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Certifies inputs in real time by computing global robustness bounds offline for networks that first project inputs onto an autoencoder's latent space, which shrinks the bounds 3–15×; a Diff MILP encoding that models the perturbation explicitly keeps the bounds accurate, and online certification covers over 70% of MNIST, Fashion-MNIST and CIFAR-10 images under ℓ1 perturbations in 0.5 ms per image on one CPU core.",
+       "basis": "https://openreview.net/forum?id=W7ueKChKEc",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "niazi2027randomized",
+       "key": "accepted/iclr2027/randomizedmanifoldsmoothingforformalrobustnesstosemantically",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Randomized Manifold Smoothing for Formal Robustness to Semantically Meaningful Perturbations",
+       "url": "https://openreview.net/forum?id=junLsbcJhV",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [
+        {
+         "key": "inputs",
+         "name": "Beyond ℓp input properties"
+        }
+       ],
+       "authors": [
+        {
+         "name": "Daniya Niazi",
+         "slug": ""
+        },
+        {
+         "name": "Alaa Anani",
+         "slug": "alaa-anani"
+        },
+        {
+         "name": "Bernt Schiele",
+         "slug": "bernt-schiele"
+        },
+        {
+         "name": "Jonas Fischer",
+         "slug": ""
+        }
+       ],
+       "pres": "",
+       "tracked": true,
+       "summary": "Adapts randomized smoothing to the data manifold: Gaussian noise is shaped along the principal directions of a locally estimated subspace, giving anisotropic certificates over semantically meaningful variations; evaluated on classification, segmentation, concept representations and vision-language retrieval, it keeps task performance while certifying more along those directions than standard smoothing.",
+       "basis": "https://openreview.net/forum?id=junLsbcJhV",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027sl",
+       "key": "accepted/iclr2027/slsdpascalablelayerbylayersdpapproachforrobustnessanalysisof",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "SL-SDP: A Scalable Layer-by-Layer SDP Approach for Robustness Analysis of Deep Neural Networks",
+       "url": "https://openreview.net/forum?id=PLs454LkZw",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Splits SDP-based robustness verification into a chain of smaller layer-by-layer SDPs linked by propagated quadratic constraints; Schur-complement bounds with an ellipsoidal reading give cheap neuron-wise intervals that tighten ReLU relaxations, scaling to deeper networks where end-to-end SDPs time out while keeping competitive certified accuracy.",
+       "basis": "https://openreview.net/forum?id=PLs454LkZw",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027scalip",
+       "key": "accepted/iclr2027/scalipbridgingthescalabilitytightnessgapinlipschitzestimatio",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "ScaLip: Bridging the Scalability–Tightness Gap in Lipschitz Estimation of Deep Neural Networks",
+       "url": "https://openreview.net/forum?id=1k9PnfXPSJ",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "ScaLip rewrites the exact SDP for Lipschitz constant estimation as an unconstrained objective whose recursive structure keeps the LMI feasible by construction, so first-order methods can solve it end-to-end; it matches monolithic SDP tightness at a fraction of the cost, scales better than layer-wise SDPs and extends to convolutional networks.",
+       "basis": "https://openreview.net/forum?id=1k9PnfXPSJ",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027semidefinite",
+       "key": "accepted/iclr2027/semidefiniteboundpropagationforneuralnetworkverificationwith",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Semidefinite Bound Propagation for Neural Network Verification with General Activations",
+       "url": "https://openreview.net/forum?id=3ObHj7a5Re",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Extends SDP-CROWN's semidefinite bound propagation beyond ReLU to general activations through quadratic outer approximations from sector and quadratic bounds, turned into optimizable linear bounds over ellipsoids; verified accuracy over GenBaB rises from 12% to 57% on MNIST under ℓ2 and from 23% to 87% on CIFAR-10 under ℓ∞.",
+       "basis": "https://openreview.net/forum?id=3ObHj7a5Re",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027towards",
+       "key": "accepted/iclr2027/towardsrobustreasoningtrajectoriescertifyingchainofthoughtpr",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Towards Robust Reasoning Trajectories: Certifying Chain-of-Thought Prefix Stability under Local Perturbations",
+       "url": "https://openreview.net/forum?id=rJiqdyAaRm",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [
+        {
+         "key": "architectures",
+         "name": "Beyond feed-forward nets"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Certifies how long a language model's chain-of-thought prefix stays unchanged under bounded perturbations of its internal representations, combining perturbation-propagation bounds for causal Transformers with next-token decision margins; the certificate links perturbation location and size to the certifiable prefix length and matches the stability patterns seen on four reasoning models and three benchmarks.",
+       "basis": "https://openreview.net/forum?id=rJiqdyAaRm",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "duong2027towards",
+       "key": "accepted/iclr2027/towardsverifyingneuralnetworksagainstmultiparameterbitflippe",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Towards Verifying Neural Networks Against Multi-Parameter Bit-Flip Perturbations",
+       "url": "https://openreview.net/forum?id=Qb1S3aJ2Ir",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "quantized",
+       "area_name": "Quantized & bit-level",
+       "tags": [],
+       "authors": [
+        {
+         "name": "Hai Duong",
+         "slug": "hai-duong"
+        },
+        {
+         "name": "Thanh Le",
+         "slug": "thanh-le"
+        },
+        {
+         "name": "Ho Nguyen",
+         "slug": ""
+        },
+        {
+         "name": "ThanhVu Nguyen",
+         "slug": "thanhvu-nguyen"
+        }
+       ],
+       "pres": "",
+       "tracked": true,
+       "summary": "mBFV verifies quantized networks against simultaneous bit flips in several parameters without enumerating flip locations, using a bound propagation that aggregates the m worst-case contributions and branch-and-bound over perturbation locations; it verifies 293 of 625 instances (38 for a prior single-parameter verifier, 0 for exact MILP) and scales to 1.15M parameters with up to four flipped parameters.",
+       "basis": "https://openreview.net/forum?id=Qb1S3aJ2Ir",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "fingerhut2027training",
+       "key": "accepted/iclr2027/trainingmixedmonotoneneuralnetworksforverificationwithoutset",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Training Mixed-Monotone Neural Networks for Verification Without Set Propagation",
+       "url": "https://openreview.net/forum?id=cRsmDAYneb",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "training",
+       "area_name": "Certified training",
+       "tags": [
+        {
+         "key": "architectures",
+         "name": "Beyond feed-forward nets"
+        }
+       ],
+       "authors": [
+        {
+         "name": "Jonas Fingerhut",
+         "slug": ""
+        },
+        {
+         "name": "Lukas Koller",
+         "slug": "lukas-koller"
+        },
+        {
+         "name": "Matthias Althoff",
+         "slug": "matthias-althoff"
+        }
+       ],
+       "pres": "",
+       "tracked": true,
+       "summary": "Builds networks as the difference of monotone subnetworks, so a tight output enclosure takes two forward passes on opposite corners of the input interval and its size can be minimized during training; a proved lower bound shows trained enclosures within 0.5% of optimal, computed orders of magnitude faster than CROWN and α-CROWN and only 5.1% larger than α-CROWN's.",
+       "basis": "https://openreview.net/forum?id=cRsmDAYneb",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027verification",
+       "key": "accepted/iclr2027/verificationguidedsafetyrepairoflearnedcontrollers",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Verification-Guided Safety-Repair of Learned Controllers",
+       "url": "https://openreview.net/forum?id=UIngjIIVGR",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "repair",
+       "area_name": "Repair & patching",
+       "tags": [
+        {
+         "key": "control",
+         "name": "NN control systems"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "ReachECO repairs learned controllers when multi-step reachability verification fails, turning the failed analysis into explicit constraints on controller behaviour; for differentiable weightless controllers the repairs compile into exact circuit patches that change nothing outside the targeted cells, with proved soundness and termination, repairing unsafe controllers on ACC, Docking2D and Car2D.",
+       "basis": "https://openreview.net/forum?id=UIngjIIVGR",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "duong2027zonogpt",
+       "key": "accepted/iclr2027/zonogpttowardsanabstractdomainforverifyinglargegptmodels",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
+       "url": "https://openreview.net/forum?id=AV3WQu1TNa",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [
+        {
+         "key": "architectures",
+         "name": "Beyond feed-forward nets"
+        }
+       ],
+       "authors": [
+        {
+         "name": "Hai Duong",
+         "slug": "hai-duong"
+        },
+        {
+         "name": "Thanh Le",
+         "slug": "thanh-le"
+        },
+        {
+         "name": "ThanhVu Nguyen",
+         "slug": "thanhvu-nguyen"
+        }
+       ],
+       "pres": "",
+       "tracked": true,
+       "summary": "ZonoGPT is an abstract domain for verifying large Transformers whose space cost does not grow with depth: a structured zonotope with generator reduction, fused transformers for Attention and LayerNorm and an affine transformer for GELU; it scales to GPT-2 Medium (24 blocks, over 300M parameters) and verifies 1,339 class-margin instances on text and vision tasks.",
+       "basis": "https://openreview.net/forum?id=AV3WQu1TNa",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027zubov",
+       "key": "accepted/iclr2027/zubovnetanchoredneuralnetworksforlearningmaximallyapunovfunc",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Zubov-Net: Anchored Neural Networks for Learning Maximal Lyapunov Functions with Formal Guarantees",
+       "url": "https://openreview.net/forum?id=x9LbWvc6fO",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "control",
+       "area_name": "NN control systems",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Zubov-Net multiplies a known local Lyapunov function by a learned positive correction, so its output satisfies the Lyapunov conditions near the equilibrium for any weights and training only learns the basin's shape from trajectories and Zubov's equation; anchored networks can approximate a maximal Lyapunov function, and their formally verified regions of attraction are larger than baseline certificates' on systems with 2 to 20 states.",
+       "basis": "https://openreview.net/forum?id=x9LbWvc6fO",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      }
+     ]
+    }
+   ],
+   "venues": [
+    "ICLR 2027"
+   ],
+   "vlist": [
+    {
+     "key": "iclr",
+     "name": "ICLR",
+     "year": 2027,
+     "n": 20,
+     "logo": "img/venues/iclr.svg"
+    }
+   ],
+   "summarised": 20
+  },
+  {
    "month": "2026-11",
+   "areas": [],
    "label": "November 2026",
    "in_progress": false,
    "intro": "",
@@ -147,6 +1543,7 @@
   },
   {
    "month": "2026-10",
+   "areas": [],
    "label": "October 2026",
    "in_progress": false,
    "intro": "ICSE 2027 decisions: bound propagation for neural networks, with local nonlinear substitution used to bound activation functions.",
@@ -281,6 +1678,7 @@
   },
   {
    "month": "2026-09",
+   "areas": [],
    "label": "September 2026",
    "in_progress": false,
    "intro": "NeurIPS 2026 decisions: randomized smoothing and probabilistic certificates lead, from clustered smoothing for stochastic predictors to early stopping and cheap proxy certificates. Branch-and-bound verification gains combinatorial ℓ0 search in FocusBranch and reinforcement-learned branching, while neural control work certifies observers, safe RL and monotone systems; PANDA brings zero-knowledge proofs to robustness and fairness guarantees, alongside complexity results for narrow networks and Transformers.",
@@ -3629,6 +5027,7 @@
   },
   {
    "month": "2026-08",
+   "areas": [],
    "label": "August 2026",
    "in_progress": false,
    "intro": "",
@@ -3757,6 +5156,7 @@
   },
   {
    "month": "2026-07",
+   "areas": [],
    "label": "July 2026",
    "in_progress": false,
    "intro": "",
@@ -3901,6 +5301,7 @@
   },
   {
    "month": "2026-06",
+   "areas": [],
    "label": "June 2026",
    "in_progress": false,
    "intro": "ECCV 2026 and IROS 2026 decisions: vision-focused verification, with IoUCert for anchor-based object detectors, robustness certificates for semantic segmentation and a local Lipschitz bound for Transformers, plus post-training reachability verification of safety-constrained RL policies for robot navigation.",
@@ -4474,6 +5875,7 @@
   },
   {
    "month": "2026-05",
+   "areas": [],
    "label": "May 2026",
    "in_progress": false,
    "intro": "ICFP 2026 decisions: the Vehicle framework is extended so neural network specifications transpile to interactive theorem provers such as Rocq, Isabelle/HOL, Agda and Imandra, giving infinite time-horizon safety proofs for neural-controlled cyber-physical systems.",
@@ -4634,6 +6036,7 @@
   },
   {
    "month": "2026-04",
+   "areas": [],
    "label": "April 2026",
    "in_progress": false,
    "intro": "CAV 2026, ICML 2026, IJCAI 2026, ISSTA 2026 and RSS 2026 decisions: randomized smoothing and probabilistic certificates lead, including certified model ownership with CREDIT and Cert-LAS. Verification tooling grows toward theorem provers with Rocq-NN-Roll and VNN-LIB 2.0 in Agda, while transformers, segmentation networks and quantised networks get dedicated analyses; formal explanations cover Verified SHAP, Certified Circuits and GNN semifactuals.",
@@ -7918,6 +9321,7 @@
   },
   {
    "month": "2026-03",
+   "areas": [],
    "label": "March 2026",
    "in_progress": false,
    "intro": "PLDI 2026 and S&P 2026 decisions: SAIL uses LLMs to synthesize sound abstract transformers for neural network verification, and EnCP gives conformal prediction certified robustness against data poisoning.",
@@ -8153,6 +9557,7 @@
   },
   {
    "month": "2026-02",
+   "areas": [],
    "label": "February 2026",
    "in_progress": false,
    "intro": "CVPR 2026 decisions: verification beyond ℓp perturbations, with Lipschitz optimization bounding homography-transformed pixels under 3D camera motion and robustness verification under dual perturbations.",
@@ -8391,6 +9796,7 @@
   },
   {
    "month": "2026-01",
+   "areas": [],
    "label": "January 2026",
    "in_progress": false,
    "intro": "ICLR 2026 and ICRA 2026 decisions: formal explanations lead, with FAME, verified circuit discovery, explanations for Neural Additive Models and a complexity-theoretic unification. Theory covers multi-neuron convex relaxations and the parameterized hardness of zonotope containment, while certification scales up through LipNeXt, dual randomized smoothing and probabilistic verification of the full YOLO pipeline; ICRA adds safety verification of generative motion planners.",
@@ -10176,6 +11582,7 @@
   },
   {
    "month": "2025-12",
+   "areas": [],
    "label": "December 2025",
    "in_progress": false,
    "intro": "FSE 2026 and OOPSLA 2026 decisions: complete ReLU verification with fewer binary variables through SART, precondition synthesis with statistical guarantees via StatPre, and structural robustness verification of DNNs with VeriS.",
@@ -10505,6 +11912,7 @@
   },
   {
    "month": "2025-11",
+   "areas": [],
    "label": "November 2025",
    "in_progress": false,
    "intro": "AAAI 2026 decisions: neural control safety leads, with ReLU barrier certificate verification and falsification, LUCID and probabilistic policy verification via predicate abstraction. Formal explanations get faster with VeriX+ and abductive latent explanations for prototype networks, while abstract domains target transformer self-attention and RNNs with DeepPrism; Lipschitz estimation goes quantum-classical with HiQ-Lip.",
@@ -12008,6 +13416,7 @@
   },
   {
    "month": "2025-09",
+   "areas": [],
    "label": "September 2025",
    "in_progress": false,
    "intro": "NeurIPS 2025 decisions: probabilistic certification leads, spanning AdaptDel for edit-distance robustness, robust conformal prediction from one sample and certified safe LLM generation with C-SafeGen. Bound propagation speeds up through Clip-and-Verify, neural control work certifies Lyapunov stability of RL policies and controllers, and MIBP-Cert certifies training against data perturbations; DNN verification proofs and provable gradient editing also appear.",
@@ -14173,6 +15582,7 @@
   },
   {
    "month": "2025-08",
+   "areas": [],
    "label": "August 2025",
    "in_progress": false,
    "intro": "ASE 2025 decisions: harder verification benchmarks from ReluSplitter, which destabilizes neurons while preserving semantics, and provable fairness repair of DNNs with PROF.",
@@ -14385,6 +15795,7 @@
   },
   {
    "month": "2025-07",
+   "areas": [],
    "label": "July 2025",
    "in_progress": false,
    "intro": "CCS 2025 decisions: provable repair of DNN defects from backdoor, adversarial and safety-property threats with ProRepair, via preimage synthesis and property refinement.",
@@ -14511,6 +15922,7 @@
   },
   {
    "month": "2025-06",
+   "areas": [],
    "label": "June 2025",
    "in_progress": false,
    "intro": "OOPSLA 2025 and IROS 2025 decisions: tighter activation convex hull approximation with WraAct, mini-batch robustness verification with BaVerLy, and quantization guaranteed to match floating-point classifications with CoMPAQt. Certified individual fairness through training and the feasibility of real-time randomized smoothing certification round out the month.",
@@ -14960,6 +16372,7 @@
   },
   {
    "month": "2025-05",
+   "areas": [],
    "label": "May 2025",
    "in_progress": false,
    "intro": "ICML 2025 decisions: probabilistic certification leads, from a critique of average certified radius to cost-sensitive smoothing and branch-and-bound for probabilistic verification. Certified training is re-examined with CTBench and BRONet, SDP-CROWN brings SDP tightness to bound propagation, and formal explanations use abstraction-refinement; floating-point soundness of deployed verifiers is also questioned.",
@@ -16920,6 +18333,7 @@
   },
   {
    "month": "2025-04",
+   "areas": [],
    "label": "April 2025",
    "in_progress": false,
    "intro": "CAV 2025, IJCAI 2025 and USENIX Security 2025 decisions: verification tools lead, with NeuralSAT, StarV, ModelVerification.jl and a Dafny-verified robustness certifier. Neural control work brings logarithmic neural certificates, deductive RL synthesis and KAN controllers with barrier certificates; theory covers floating-point universal approximation and PSPACE-completeness for quantized GNNs, alongside space explanations and FaVeR fairness repair.",
@@ -18500,6 +19914,7 @@
   },
   {
    "month": "2025-03",
+   "areas": [],
    "label": "March 2025",
    "in_progress": false,
    "intro": "S&P 2025 decisions: FairZK proves fairness of logistic regression and deep neural network models in zero-knowledge while keeping parameters secret.",
@@ -18644,6 +20059,7 @@
   },
   {
    "month": "2025-02",
+   "areas": [],
    "label": "February 2025",
    "in_progress": false,
    "intro": "CVPR 2025 decisions: certification of human trajectory prediction, deterministic GNN certification against graph poisoning with PGNNCert, PatchDEMUX for multi-label patch defense, and tighter MaxPool verification with Ti-Lin.",
@@ -19228,6 +20644,7 @@
   },
   {
    "month": "2025-01",
+   "areas": [],
    "label": "January 2025",
    "in_progress": false,
    "intro": "ICLR 2025 and ICRA 2025 decisions: probabilistic certification leads, with robust conformal prediction, Fuzzed Randomized Smoothing against backdoors and certified uncertainty calibration. Language models get certificates for counterfactual bias and domain, poisoning defenses cover GNN labels and offline RL, and theory addresses transformer encoder satisfiability; ICRA adds NeuralPARC for reach-avoid through narrow gaps.",
@@ -21439,6 +22856,7 @@
   },
   {
    "month": "2024-12",
+   "areas": [],
    "label": "December 2024",
    "in_progress": false,
    "intro": "AAAI 2025, OOPSLA 2025 and USENIX Security 2025 decisions: neural network control systems lead, with barrier certificates from Fourier Kolmogorov-Arnold Networks, verified multi-agent path finding and certificate repair via runtime monitoring. Randomized smoothing certifies sensor fusion and speaker recognition, while OOPSLA work covers soundness of DNN certifiers (ProveSound), incremental verification (Olive) and bit-flip attacks on quantized neural networks (BFAVerifier).",
@@ -23391,6 +24809,7 @@
   },
   {
    "month": "2024-11",
+   "areas": [],
    "label": "November 2024",
    "in_progress": false,
    "intro": "ICSE 2025 decisions: fairness certification and repair. Fairquant certifies and quantifies individual fairness of deep neural networks via symbolic interval analysis, and Patchpro repairs local robustness by attaching patch modules guided by formal verification.",
@@ -23633,6 +25052,7 @@
   },
   {
    "month": "2024-09",
+   "areas": [],
    "label": "September 2024",
    "in_progress": false,
    "intro": "NeurIPS 2024 decisions: randomized smoothing leads, extended to multi-step defences, regression models, Deep Equilibrium Models and diffusion purification. Safe control is the other strand, with Dynamic Model Predictive Shielding, VerSAILLE's differential dynamic logic and SEEV's ReLU barrier functions, while BICCOS adds cutting planes to branch-and-bound and RABBit targets relational verification.",
@@ -25835,6 +27255,7 @@
   },
   {
    "month": "2024-08",
+   "areas": [],
    "label": "August 2024",
    "in_progress": false,
    "intro": "",
@@ -25971,6 +27392,7 @@
   },
   {
    "month": "2024-07",
+   "areas": [],
    "label": "July 2024",
    "in_progress": false,
    "intro": "CCS 2024, ECCV 2024 and ISSTA 2024 decisions: vision-focused certification, including certifiably robust image watermarks and face recognition, cross-input certified training for universal perturbations and ProTIP for text-to-image diffusion models. Certified continual learning for neural network regression and a certified defense against backdoors in federated graph learning complete the picture.",
@@ -26747,6 +28169,7 @@
   },
   {
    "month": "2024-06",
+   "areas": [],
    "label": "June 2024",
    "in_progress": false,
    "intro": "IROS 2024 decisions: neural network repair for robotic safety, fixing behavioral-cloning robot policies to satisfy safety constraints given predictive models, shown on mobile robot navigation and lower-leg prostheses.",
@@ -27112,6 +28535,7 @@
   },
   {
    "month": "2024-05",
+   "areas": [],
    "label": "May 2024",
    "in_progress": false,
    "intro": "ICML 2024 and RSS 2024 decisions: randomized smoothing and conformal prediction lead, from hierarchical segmentation certification and smoothed DRL agents to C-RAG for retrieval-augmented language models. Other directions include ∂-CROWN for physics-informed neural networks, relational verification with RACoon, Lyapunov-stable neural control, and POLICEd RL for robot policies with hard constraints.",
@@ -29421,6 +30845,7 @@
   },
   {
    "month": "2024-04",
+   "areas": [],
    "label": "April 2024",
    "in_progress": false,
    "intro": "IJCAI 2024 decisions: verification of parameterised neural-symbolic multi-agent systems against a bounded CTL fragment, and Truth Table Net, convolutional networks that convert into compact CNF Boolean circuits for fast exact robustness verification.",
@@ -29639,6 +31064,7 @@
   },
   {
    "month": "2024-03",
+   "areas": [],
    "label": "March 2024",
    "in_progress": false,
    "intro": "CAV 2024 and S&P 2024 decisions: tools and control stand out, with Marabou 2.0, VELM's reachability-based safe exploration and neural barrier certificates for DNN-controlled systems. Other directions are few-pixel verification via covering designs, global two-safety properties, a Bayes-error bound on certified robust accuracy, and certified defenses for few-shot classification (FCert) and graph injection attacks.",
@@ -30552,6 +31978,7 @@
   },
   {
    "month": "2024-02",
+   "areas": [],
    "label": "February 2024",
    "in_progress": false,
    "intro": "CVPR 2024, PLDI 2024 and USENIX Security 2024 decisions: certified defenses for vision, including PatchCURE against adversarial patches, MMCert for multi-modal models, median randomized smoothing for super-resolution and a comparison of 1-Lipschitz layers. MaxLin tightens linear approximation for MaxPool-based CNNs, and RaVeN verifies input-relational properties with the DiffPoly domain.",
@@ -31322,6 +32749,7 @@
   },
   {
    "month": "2024-01",
+   "areas": [],
    "label": "January 2024",
    "in_progress": false,
    "intro": "ICLR 2024 and FSE 2024 decisions: randomized smoothing and certified training lead, with conformal prediction certificates (COLEP, RSCP+), dual and incremental smoothing, and studies of IBP certified training and expressive losses. SDP-based Lipschitz estimation recurs, and FSE adds VeriStable for DPLL-based verification and CrossCert for patch robustness certification.",
@@ -33685,6 +35113,7 @@
   },
   {
    "month": "2023-12",
+   "areas": [],
    "label": "December 2023",
    "in_progress": false,
    "intro": "AAAI 2024 and OOPSLA 2024 decisions: formal explanations, with aggregated and inflated abductive explanations, alongside provable repair for global robustness (REGLO), domain-constraint satisfaction (DeepSaDe) and reward-martingale verification of DRL control systems. VHAGaR computes minimal globally robust bounds via mixed-integer programming.",
@@ -34416,6 +35845,7 @@
   },
   {
    "month": "2023-11",
+   "areas": [],
    "label": "November 2023",
    "in_progress": false,
    "intro": "",
@@ -34552,6 +35982,7 @@
   },
   {
    "month": "2023-10",
+   "areas": [],
    "label": "October 2023",
    "in_progress": false,
    "intro": "ICSE 2024 and POPL 2024 decisions: WraLU over-approximates the ReLU convex hull for verification within PRIMA, and VeRe uses linear-relaxation-based verification to localize faulty neurons and repair deep neural networks.",
@@ -34805,6 +36236,7 @@
   },
   {
    "month": "2023-09",
+   "areas": [],
    "label": "September 2023",
    "in_progress": false,
    "intro": "NeurIPS 2023, CCS 2023, NDSS 2024 and USENIX Security 2024 decisions: certified training and randomized smoothing lead, from deterministic certification on ImageNet with LiResNet to hierarchical and diffusion-based smoothing. Neural control appears through barrier functions, Lyapunov control and compositional policy learning, while INVPROP bounds preimages, VeriX targets verified explainability, and TextGuard and CBD address backdoors.",
@@ -37834,6 +39266,7 @@
   },
   {
    "month": "2023-08",
+   "areas": [],
    "label": "August 2023",
    "in_progress": false,
    "intro": "",
@@ -37954,6 +39387,7 @@
   },
   {
    "month": "2023-07",
+   "areas": [],
    "label": "July 2023",
    "in_progress": false,
    "intro": "ASE 2023, ICCV 2023 and S&P 2024 decisions: faster verification through network reduction and HOBAT's batch verification of homogeneous networks, Text-CRS certification against word-level textual attacks, TrajPAC for pedestrian trajectory prediction, and disaggregated measures of certified robustness.",
@@ -38780,6 +40214,7 @@
   },
   {
    "month": "2023-06",
+   "areas": [],
    "label": "June 2023",
    "in_progress": false,
    "intro": "OOPSLA 2023 decisions: Calzone, a sound and complete few-pixel (L0) robustness verifier, and perception contracts that bound perception errors to keep controllers using neural perception safe.",
@@ -38990,6 +40425,7 @@
   },
   {
    "month": "2023-05",
+   "areas": [],
    "label": "May 2023",
    "in_progress": false,
    "intro": "ISSTA 2023 and USENIX Security 2023 decisions: DualApp tightens over-approximation via under-approximation, GCERT certifies against semantic image mutations, and provable defenses target adversarial policies in two-player games (PATROL) and data poisoning of recommender systems (PORE).",
@@ -39427,6 +40863,7 @@
   },
   {
    "month": "2023-04",
+   "areas": [],
    "label": "April 2023",
    "in_progress": false,
    "intro": "CAV 2023, ICML 2023 and IJCAI 2023 decisions: Lipschitz bounds and certified training are a main theme, alongside formal explanations for monotonic networks and planning policies. CAV adds NNV 2.0, QEBVerif for quantization error bounds and hybrid controller synthesis, while IJCAI defines #DNN-Verification for counting unsafe inputs.",
@@ -41615,6 +43052,7 @@
   },
   {
    "month": "2023-03",
+   "areas": [],
    "label": "March 2023",
    "in_progress": false,
    "intro": "S&P 2023 decisions: certified defenses against patch hiding attacks on object detection (ObjectSeeker) and against backdoor attacks (RAB), plus a systematization of certified robustness for deep neural networks.",
@@ -41953,6 +43391,7 @@
   },
   {
    "month": "2023-02",
+   "areas": [],
    "label": "February 2023",
    "in_progress": false,
    "intro": "CVPR 2023 and PLDI 2023 decisions: PLDI brings CRAFT's abstract interpretation of fixpoint iterators, APRNN's architecture-preserving repair and IVAN's incremental verification. CVPR covers verified training via abstraction, verification against latent-variable-model specifications and PointCert for point cloud classification.",
@@ -42678,6 +44117,7 @@
   },
   {
    "month": "2023-01",
+   "areas": [],
    "label": "January 2023",
    "in_progress": false,
    "intro": "ICLR 2023, ICRA 2023 and USENIX Security 2023 decisions: randomized smoothing leads, with diffusion-based denoised smoothing (DensePure, DiffSmooth), DMAE and localized smoothing. Certified training covers small boxes, SDP-based Lipschitz Layers and geometric transformations, and ICRA adds reachability analysis of neural network dynamical systems, including ReachLipBnB.",
@@ -45214,6 +46654,7 @@
   },
   {
    "month": "2022-12",
+   "areas": [],
    "label": "December 2022",
    "in_progress": false,
    "intro": "ICSE 2023 decisions: fairness verification with Fairify, which checks individual fairness of neural networks with SMT, partitioning the input domain and pruning neurons to return certificates or counterexamples.",
@@ -45334,6 +46775,7 @@
   },
   {
    "month": "2022-11",
+   "areas": [],
    "label": "November 2022",
    "in_progress": false,
    "intro": "AAAI 2023 decisions: formal explanations stand out, with background knowledge for shorter explanations and a feature relevancy algorithm. Other work covers CertiFair for global fairness of ReLU classifiers, confidence-aware training of smoothed classifiers, pointwise certification against poisoning, and control policies with reach-avoid guarantees for stochastic systems.",
@@ -45914,6 +47356,7 @@
   },
   {
    "month": "2022-10",
+   "areas": [],
    "label": "October 2022",
    "in_progress": false,
    "intro": "NDSS 2023 decisions: BARS certifies local robustness of deep-learning traffic analysis systems with boundary-adaptive randomized smoothing.",
@@ -46064,6 +47507,7 @@
   },
   {
    "month": "2022-09",
+   "areas": [],
    "label": "September 2022",
    "in_progress": false,
    "intro": "NeurIPS 2022 decisions: randomized smoothing leads, extended to graph neural networks, multi-label and few-shot models and model invariances. Lipschitz networks and certified training follow with LOT and CRT, while complete verification advances through GCP-CROWN cutting planes and VPN for polynomial networks. Control work adds neural abstractions, neural Lyapunov control and stochastic barrier functions, alongside certified defenses against data poisoning such as BagFlip.",
@@ -49778,6 +51222,7 @@
   },
   {
    "month": "2022-07",
+   "areas": [],
    "label": "July 2022",
    "in_progress": false,
    "intro": "ASE 2022 and ECCV 2022 decisions: ECCV brought randomized smoothing work, including UniCR, ViP for patch attacks with vision transformers and LASSI for certified individual fairness, plus almost-orthogonal Lipschitz layers. ASE added QVIP, an ILP-based verifier for quantized neural networks, and provably tightest linear approximations for sigmoid-like networks.",
@@ -50756,6 +52201,7 @@
   },
   {
    "month": "2022-06",
+   "areas": [],
    "label": "June 2022",
    "in_progress": false,
    "intro": "IROS 2022 and OOPSLA 2022 decisions: proof transfer is a common thread, with FANC reusing robustness proofs for quantized or pruned networks and vegas verifying GNN-based job schedulers. On the control side, almost-barrier functions quantify safety of learned self-driving controllers.",
@@ -51095,6 +52541,7 @@
   },
   {
    "month": "2022-05",
+   "areas": [],
    "label": "May 2022",
    "in_progress": false,
    "intro": "ICML 2022 decisions: randomized smoothing dominates, from Double Sampling Randomized Smoothing and bounded-support smoothing to GSmooth and TPC for semantic transformations, plus watermarks, NLP and image retrieval. Lipschitz and certified training work includes the Convex Potential Layer, CerDEQ and linearity grafting, with FairSmooth for group fairness and Finite Aggregation against data poisoning.",
@@ -52729,6 +54176,7 @@
   },
   {
    "month": "2022-04",
+   "areas": [],
    "label": "April 2022",
    "in_progress": false,
    "intro": "CAV 2022, IJCAI 2022 and ISSTA 2022 decisions: CAV papers target verifier efficiency through synthesised linear approximations and shared certificates, and verified safe reinforcement learning through Trainify and RINO reachability. IJCAI brought individual fairness guarantees and neuro-symbolic verification, while ISSTA defined epsilon-weakened robustness; backdoor verification also appears.",
@@ -53749,6 +55197,7 @@
   },
   {
    "month": "2022-03",
+   "areas": [],
    "label": "March 2022",
    "in_progress": false,
    "intro": "CVPR 2022 decisions: certified patch defenses built on vision transformers within smoothing-based certification, and 3DeformRS, which specialises randomized smoothing to spatial deformations of point clouds.",
@@ -54129,6 +55578,7 @@
   },
   {
    "month": "2022-01",
+   "areas": [],
    "label": "January 2022",
    "in_progress": false,
    "intro": "ICLR 2022, ICRA 2022 and USENIX Security 2022 decisions: randomized smoothing leads, with variance-reduced ensembles, top-k guarantees, conformal prediction and policy smoothing. Certified training covers IBP convergence, deep equilibrium models and Lipschitz networks, and reinforcement learning certification appears in COPA and CROP. REASSURE brings sound and complete repair, ROMAX targets multiagent RL, and PatchCleanser defends against adversarial patches.",
@@ -56393,6 +57843,7 @@
   },
   {
    "month": "2021-12",
+   "areas": [],
    "label": "December 2021",
    "in_progress": false,
    "intro": "ICSE 2022 decisions: DeepPAC analyses local robustness of DNNs in a black-box way, learning an affine model of local behaviour with a PAC guarantee.",
@@ -56686,6 +58137,7 @@
   },
   {
    "month": "2021-11",
+   "areas": [],
    "label": "November 2021",
    "in_progress": false,
    "intro": "AAAI 2022 decisions: neural-network control systems lead, with neural supermartingales for stability, RNN controller synthesis, GoTube statistical reachability, and Taylor models combined with zonotopes. Probabilistic certification work includes CC-CERT, DeformRS and input-specific sampling for randomized smoothing, alongside SDP verification tightened with linear cuts.",
@@ -58045,6 +59497,7 @@
   },
   {
    "month": "2021-10",
+   "areas": [],
    "label": "October 2021",
    "in_progress": false,
    "intro": "",
@@ -58189,6 +59642,7 @@
   },
   {
    "month": "2021-09",
+   "areas": [],
    "label": "September 2021",
    "in_progress": false,
    "intro": "NeurIPS 2021 and POPL 2022 decisions: certified training and bound propagation lead, with Beta-CROWN, fast IBP training and local Lipschitz bounds. POPL contributed PRIMA multi-neuron abstractions, DeepJ for Clarke Jacobians and interval universal approximation. Other directions include center smoothing for structured outputs, SmoothMix, convex relaxations for simplex inputs and safety of Bayesian neural network policies.",
@@ -60240,6 +61694,7 @@
   },
   {
    "month": "2021-08",
+   "areas": [],
    "label": "August 2021",
    "in_progress": false,
    "intro": "",
@@ -60368,6 +61823,7 @@
   },
   {
    "month": "2021-07",
+   "areas": [],
    "label": "July 2021",
    "in_progress": false,
    "intro": "ASE 2021, CCS 2021 and ICCV 2021 decisions: semantic transformations are a common theme, with TSS and 3DCertify for point clouds, alongside Cert-RNN for recurrent networks, DetectorGuard for object detectors and integer-only certification for quantized neural networks. ASE added DFV, which uses distribution models for falsification and verification.",
@@ -61244,6 +62700,7 @@
   },
   {
    "month": "2021-06",
+   "areas": [],
    "label": "June 2021",
    "in_progress": false,
    "intro": "",
@@ -61372,6 +62829,7 @@
   },
   {
    "month": "2021-05",
+   "areas": [],
    "label": "May 2021",
    "in_progress": false,
    "intro": "ICML 2021 and RSS 2021 decisions: Lipschitz-based certified training leads, with Skew Orthogonal Convolutions, globally-robust networks and l-infinity-dist neurons. Smoothing work covers certified segmentation, deterministic L1 smoothing and CRFL for federated learning, alongside formal explanations for monotonic classifiers and Lyapunov-stable neural-network control.",
@@ -62467,6 +63925,7 @@
   },
   {
    "month": "2021-04",
+   "areas": [],
    "label": "April 2021",
    "in_progress": false,
    "intro": "CAV 2021 and IJCAI 2021 decisions: complete verification and tooling lead, with DNNV, PEREGRiNN, DeepSplit and dependency-based branching. Verification extends to recurrent networks with Prover, binarized networks with BDD4BNN and programs invoking neural networks, while Verisig 2.0 and barrier certificates address controllers. NNrepair and robust explanations for NLP models round out the month.",
@@ -64036,6 +65495,7 @@
   },
   {
    "month": "2021-02",
+   "areas": [],
    "label": "February 2021",
    "in_progress": false,
    "intro": "CVPR 2021, ICRA 2021 and PLDI 2021 decisions: PLDI brought DeepT for certifying transformers, provable repair of DNNs and GenProve with generative models. CVPR work centres on certified training, including linear bound propagation and covariance propagation, plus PointGuard for point clouds, while ICRA covered reachability of closed-loop systems including Reachable Polyhedral Marching.",
@@ -64956,6 +66416,7 @@
   },
   {
    "month": "2021-01",
+   "areas": [],
    "label": "January 2021",
    "in_progress": false,
    "intro": "ICLR 2021 and USENIX Security 2021 decisions: certified training leads, with Cayley-transform orthogonal layers, compositional architectures and detection-aware IBP. Complete verification speeds up with GPU-based LiRPA branch-and-bound and geometric projections, while a floating-point attack shows how to fool a complete verifier. Patch defenses such as BagCert and PatchGuard, and collective certificates for graph neural networks, also appear.",
@@ -66805,6 +68266,7 @@
   },
   {
    "month": "2020-12",
+   "areas": [],
    "label": "December 2020",
    "in_progress": false,
    "intro": "AAAI 2021 and ICSE 2021 decisions: certified training leads, with class-similarity-based verifiable training, SingleProp and Toeplitz-based Lipschitz regularization of convolutional layers. Other directions include certifying spatial robustness, SMT-based verification of quantized neural networks, reachability of Neural ODEs with stochastic guarantees and PROVERO's quantitative verification, plus certified defenses against data poisoning and malicious federated-learning clients.",
@@ -67910,6 +69372,7 @@
   },
   {
    "month": "2020-11",
+   "areas": [],
    "label": "November 2020",
    "in_progress": false,
    "intro": "",
@@ -68030,6 +69493,7 @@
   },
   {
    "month": "2020-09",
+   "areas": [],
    "label": "September 2020",
    "in_progress": false,
    "intro": "NeurIPS 2020 decisions: randomized smoothing is prominent, from denoised smoothing for pretrained classifiers to patch, confidence and higher-order certificates. Bound propagation advances with auto_LiRPA, tightened single-neuron relaxations and memory-efficient SDP, alongside exact local Lipschitz computation. Certified monotonicity, including COMET, graph convolution networks, binarized neural networks with EEV and Revel's verified reinforcement-learning exploration broaden the scope.",
@@ -71258,6 +72722,7 @@
   },
   {
    "month": "2020-08",
+   "areas": [],
    "label": "August 2020",
    "in_progress": false,
    "intro": "",
@@ -71370,6 +72835,7 @@
   },
   {
    "month": "2020-07",
+   "areas": [],
    "label": "July 2020",
    "in_progress": false,
    "intro": "ASE 2020 and OOPSLA 2020 decisions: global and relational properties take centre stage, with NeuroDiff's differential verification of similar ReLU networks, such as original and compressed models, and Libra's perfectly parallel static analysis for certifying fairness of feed-forward neural networks.",
@@ -71812,6 +73278,7 @@
   },
   {
    "month": "2020-06",
+   "areas": [],
    "label": "June 2020",
    "in_progress": false,
    "intro": "ICML 2020 and IROS 2020 decisions: randomized smoothing theory leads, covering label-flipping certificates, curse-of-dimensionality limits, sparsity-aware certificates for graphs and optimal smoothing distributions. LayerCert offers hierarchical exact verification, curvature bounds give second-order certificates, and verification reaches neural network control policies and robot state estimation, plus robust training against programmable string transformations.",
@@ -73177,6 +74644,7 @@
   },
   {
    "month": "2020-04",
+   "areas": [],
    "label": "April 2020",
    "in_progress": false,
    "intro": "CAV 2020 and IJCAI 2020 decisions: complete verification and tooling lead, with abstraction-refinement integrated into Marabou, faster geometric path enumeration, the NNV tool with ImageStar verification of large CNNs, and GDVB benchmark generation. IJCAI adds individual fairness, metamorphic testing with certified fairness mitigation for NLP models, and verifiable RNN-based policies for POMDPs.",
@@ -74004,6 +75472,7 @@
   },
   {
    "month": "2020-02",
+   "areas": [],
    "label": "February 2020",
    "in_progress": false,
    "intro": "CVPR 2020 decisions: verification moves beyond ℓp inputs, with robustness guarantees for CNN-RNN video classifiers under optical flow perturbations and Semantify-NN, which verifies robustness to hue, brightness, contrast and rotation through semantic perturbation layers.",
@@ -74234,6 +75703,7 @@
   },
   {
    "month": "2019-12",
+   "areas": [],
    "label": "December 2019",
    "in_progress": false,
    "intro": "ICLR 2020 and ICSE 2020 decisions: certified training is prominent, with COLT, CROWN-IBP, MACER and certified patch defenses, while randomized smoothing gains f-divergence and top-k certificates. Other directions include robustness verification for Transformers, learned branching for branch-and-bound, SAT-friendly binarized neural networks, LiPopt Lipschitz estimation and ReluDiff's differential verification.",
@@ -75825,6 +77295,7 @@
   },
   {
    "month": "2019-11",
+   "areas": [],
    "label": "November 2019",
    "in_progress": false,
    "intro": "AAAI 2020 and USENIX Security 2020 decisions: Venus prunes MILP search through ReLU dependency analysis, Fastened CROWN tightens certificates, and randomized smoothing and ablation address sparse attacks. Certification also extends to weight perturbations, with robustness-aware quantization, and to verifiably robust PDF malware classifiers.",
@@ -76810,6 +78281,7 @@
   },
   {
    "month": "2019-10",
+   "areas": [],
    "label": "October 2019",
    "in_progress": false,
    "intro": "",
@@ -77169,6 +78641,7 @@
   },
   {
    "month": "2019-09",
+   "areas": [],
    "label": "September 2019",
    "in_progress": false,
    "intro": "NeurIPS 2019 decisions: convex relaxations come under scrutiny, with an exact study revealing an inherent barrier and k-ReLU's multi-neuron relaxations moving beyond it. Randomized smoothing gains adversarial training and tighter certificates, and other directions include DEEPG for geometric robustness, certificates for graph perturbations, GeoCert's exact pointwise robustness, SDP-based Lipschitz bounds and Neural Lyapunov Control.",
@@ -78639,6 +80112,7 @@
   },
   {
    "month": "2019-08",
+   "areas": [],
    "label": "August 2019",
    "in_progress": false,
    "intro": "ASE 2019 decisions: property inference for deep neural networks, extracting formal input and layer preconditions from neuron activation patterns, applied to MNIST and ACAS Xu networks for explanation, robustness guarantees and proof simplification.",
@@ -78870,6 +80344,7 @@
   },
   {
    "month": "2019-07",
+   "areas": [],
    "label": "July 2019",
    "in_progress": false,
    "intro": "CCS 2019 and ICCV 2019 decisions: interval bound propagation scales verified training to large image classifiers, and NPAQ quantitatively verifies binarized neural networks with PAC-style guarantees, applied to robustness, trojan attacks and fairness.",
@@ -79153,6 +80628,7 @@
   },
   {
    "month": "2019-05",
+   "areas": [],
    "label": "May 2019",
    "in_progress": false,
    "intro": "IJCAI 2019 decisions: Robustra trains provably robust networks over a reference model's adversarial space, while other titles address statistical robustness guarantees for Bayesian neural networks, differential privacy with provable robustness, and counterexample-guided strategy improvement for POMDPs using recurrent neural networks.",
@@ -79750,6 +81226,7 @@
   },
   {
    "month": "2019-04",
+   "areas": [],
    "label": "April 2019",
    "in_progress": false,
    "intro": "CAV 2019 and ICML 2019 decisions: the SMT-based Marabou framework appears alongside randomized smoothing with a tight Gaussian ℓ2 guarantee. POPQORN certifies recurrent networks including LSTMs and GRUs, PROVEN takes a probabilistic approach to verification, and non-uniform bounds against adversarial attacks are certified.",
@@ -80387,6 +81864,7 @@
   },
   {
    "month": "2019-03",
+   "areas": [],
    "label": "March 2019",
    "in_progress": false,
    "intro": "CVPR 2019 decisions: verification of output-size specifications for machine translation and image captioning models, and robustness verification of classification networks with sigmoid activations via linear programming.",
@@ -80655,6 +82133,7 @@
   },
   {
    "month": "2019-02",
+   "areas": [],
    "label": "February 2019",
    "in_progress": false,
    "intro": "PLDI 2019 decisions: inductive synthesis of programs and invariants to verify and shield reinforcement-learning neural policies, and Charon's combination of gradient-based counterexample search with abstraction-based proof search for local robustness.",
@@ -80883,6 +82362,7 @@
   },
   {
    "month": "2018-12",
+   "areas": [],
    "label": "December 2018",
    "in_progress": false,
    "intro": "ICLR 2019 decisions: mixed integer programming gives exact adversarial accuracy for piecewise-linear networks, while training for ReLU stability makes verification faster. Other directions include boosting robustness certification, statistical robustness estimates via multi-level splitting, and verification of nonlinear specifications such as energy conservation in learned dynamics.",
@@ -81429,6 +82909,7 @@
   },
   {
    "month": "2018-11",
+   "areas": [],
    "label": "November 2018",
    "in_progress": false,
    "intro": "AAAI 2019 decisions: bound propagation grows with CNN-Cert and RecurJac's Jacobian bounds, alongside verification of RNN-based agent-environment systems. Abduction-based explanations and inverse abstraction of neural network pre-images via symbolic interpolation point toward explanation and interpretable analysis.",
@@ -81917,6 +83398,7 @@
   },
   {
    "month": "2018-10",
+   "areas": [],
    "label": "October 2018",
    "in_progress": false,
    "intro": "POPL 2019 decisions: DeepPoly, an abstract domain combining floating-point polyhedra and intervals with transformers for ReLU, sigmoid, tanh and maxpool, certifies deep neural networks and, with trace partitioning, robustness to rotations.",
@@ -82043,6 +83525,7 @@
   },
   {
    "month": "2018-09",
+   "areas": [],
    "label": "September 2018",
    "in_progress": false,
    "intro": "NeurIPS 2018 decisions: bound propagation and abstract interpretation lead, with CROWN for general activations, DeepZ, symbolic-interval safety analysis and semidefinite relaxations. A unified view of piecewise-linear verification brings a benchmark comparison, while Lipschitz estimation with AutoLip and SeqLip, Lipschitz-margin training and scaled provable adversarial defenses advance certified robustness.",
@@ -82833,6 +84316,7 @@
   },
   {
    "month": "2018-05",
+   "areas": [],
    "label": "May 2018",
    "in_progress": false,
    "intro": "ICML 2018 and USENIX Security 2018 decisions: ReluVal's symbolic interval analysis and Fast-Lin and Fast-Lip certify ReLU networks much faster than Reluplex, while certified training takes shape through the convex outer adversarial polytope and differentiable abstract interpretation.",
@@ -83415,6 +84899,7 @@
   },
   {
    "month": "2018-04",
+   "areas": [],
    "label": "April 2018",
    "in_progress": false,
    "intro": "IJCAI 2018 decisions: reachability analysis of deep neural networks with provable guarantees.",
@@ -83533,6 +85018,7 @@
   },
   {
    "month": "2018-01",
+   "areas": [],
    "label": "January 2018",
    "in_progress": false,
    "intro": "ICLR 2018 decisions: certified training emerges, with a differentiable semidefinite relaxation that certifies and trains one-hidden-layer networks, and principled adversarial training over a Wasserstein ball that certifies distributional robustness.",
@@ -83745,6 +85231,7 @@
   },
   {
    "month": "2017-11",
+   "areas": [],
    "label": "November 2017",
    "in_progress": false,
    "intro": "AAAI 2018 decisions: safe reinforcement learning through formal verification with verified runtime monitoring and through shielding, alongside verification of properties of binarized deep neural networks.",
@@ -84073,6 +85560,7 @@
   },
   {
    "month": "2017-09",
+   "areas": [],
    "label": "September 2017",
    "in_progress": false,
    "intro": "NeurIPS 2017 decisions: instance-specific formal lower bounds on adversarial robustness with Cross-Lipschitz regularization, and safe model-based reinforcement learning that learns neural network control policies with Lyapunov stability certificates.",
@@ -84285,6 +85773,7 @@
   },
   {
    "month": "2017-06",
+   "areas": [],
    "label": "June 2017",
    "in_progress": false,
    "intro": "OOPSLA 2017 decisions: FairSquare certifies fairness of decision-making programs by verifying probabilistic program properties.",
@@ -84421,6 +85910,7 @@
   },
   {
    "month": "2017-04",
+   "areas": [],
    "label": "April 2017",
    "in_progress": false,
    "intro": "CAV 2017 decisions: complete verification arrives with Reluplex, an SMT solver extending the simplex method to ReLU networks and evaluated on ACAS Xu collision-avoidance networks, alongside safety verification of deep neural networks.",
@@ -84650,6 +86140,7 @@
   {
    "year": "2026",
    "months": [
+    "2026-12",
     "2026-11",
     "2026-10",
     "2026-09",
@@ -84662,7 +86153,7 @@
     "2026-02",
     "2026-01"
    ],
-   "count": 82
+   "count": 102
   },
   {
    "year": "2025",
@@ -86441,5 +87932,5 @@
    "late": ""
   }
  ],
- "generated": "2026-12-16"
+ "generated": "2026-12-18"
 }
