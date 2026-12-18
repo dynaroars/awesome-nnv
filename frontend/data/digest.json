@@ -3,10 +3,761 @@
  "months": [
   {
    "month": "2026-12",
-   "areas": [],
+   "pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"December 2026: papers per primary area\"><a class=\"pie-item pie-probabilistic\" href=\"../../areas/probabilistic/\" aria-label=\"Probabilistic certification: 6 papers (30%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 426.5,234.6 Z\"><title>Probabilistic certification: 6 papers (30%)</title></path><polyline class=\"leader\" points=\"412.2,133.0 452.0,123.6 462.0,123.6\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"110.1\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"121.6\">Probabilistic certification</tspan><tspan x=\"466.0\" y=\"133.6\"><tspan class=\"value\">6 (30%)</tspan></tspan></text></a><a class=\"pie-item pie-bounds\" href=\"../../areas/bounds/\" aria-label=\"Bound propagation &amp; abstract interpretation: 6 papers (30%)\"><path class=\"slice\" d=\"M320,200 L426.5,234.6 A112,112 0 0 1 254.2,290.6 Z\"><title>Bound propagation &amp; abstract interpretation: 6 papers (30%)</title></path><polyline class=\"leader\" points=\"355.2,308.4 452.0,323.6 462.0,323.6\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"310.1\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"321.6\">Bound propagation &amp; abstract</tspan><tspan x=\"466.0\" y=\"333.6\">interpretation <tspan class=\"value\">6 (30%)</tspan></tspan></text></a><a class=\"pie-item pie-control\" href=\"../../areas/control/\" aria-label=\"NN control systems: 2 papers (10%)\"><path class=\"slice\" d=\"M320,200 L254.2,290.6 A112,112 0 0 1 213.5,234.6 Z\"><title>NN control systems: 2 papers (10%)</title></path><polyline class=\"leader\" points=\"227.8,267.0 188.0,276.4 178.0,276.4\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"268.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"280.4\">NN control systems <tspan class=\"value\">2 (10%)</tspan></tspan></text></a><a class=\"pie-item pie-training\" href=\"../../areas/training/\" aria-label=\"Certified training: 2 papers (10%)\"><path class=\"slice\" d=\"M320,200 L213.5,234.6 A112,112 0 0 1 213.5,165.4 Z\"><title>Certified training: 2 papers (10%)</title></path><polyline class=\"leader\" points=\"206.0,200.0 188.0,200.0 178.0,200.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"192.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"204.0\">Certified training <tspan class=\"value\">2 (10%)</tspan></tspan></text></a><a class=\"pie-item pie-architectures\" href=\"../../areas/architectures/\" aria-label=\"Beyond feed-forward nets: 1 papers (5%)\"><path class=\"slice\" d=\"M320,200 L213.5,165.4 A112,112 0 0 1 229.4,134.2 Z\"><title>Beyond feed-forward nets: 1 papers (5%)</title></path><polyline class=\"leader\" points=\"218.4,148.2 188.0,141.0 178.0,141.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"133.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"145.0\">Beyond feed-forward nets <tspan class=\"value\">1 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-relational\" href=\"../../areas/relational/\" aria-label=\"Global &amp; relational properties: 1 papers (5%)\"><path class=\"slice\" d=\"M320,200 L229.4,134.2 A112,112 0 0 1 254.2,109.4 Z\"><title>Global &amp; relational properties: 1 papers (5%)</title></path><polyline class=\"leader\" points=\"239.4,119.4 188.0,108.1 178.0,108.1\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"94.6\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"106.1\">Global &amp; relational properties</tspan><tspan x=\"174.0\" y=\"118.1\"><tspan class=\"value\">1 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-quantized\" href=\"../../areas/quantized/\" aria-label=\"Quantized &amp; bit-level: 1 papers (5%)\"><path class=\"slice\" d=\"M320,200 L254.2,109.4 A112,112 0 0 1 285.4,93.5 Z\"><title>Quantized &amp; bit-level: 1 papers (5%)</title></path><polyline class=\"leader\" points=\"268.2,98.4 188.0,86.6 178.0,86.6\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"79.1\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"90.6\">Quantized &amp; bit-level <tspan class=\"value\">1 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-repair\" href=\"../../areas/repair/\" aria-label=\"Repair &amp; patching: 1 papers (5%)\"><path class=\"slice\" d=\"M320,200 L285.4,93.5 A112,112 0 0 1 320.0,88.0 Z\"><title>Repair &amp; patching: 1 papers (5%)</title></path><polyline class=\"leader\" points=\"302.2,87.4 188.0,71.6 178.0,71.6\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"64.1\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"75.6\">Repair &amp; patching <tspan class=\"value\">1 (5%)</tspan></tspan></text></a></svg>",
+   "areas": [
+    {
+     "key": "bounds",
+     "name": "Bound propagation & abstract interpretation",
+     "papers": [
+      {
+       "id": "anon2027parameterized",
+       "key": "accepted/iclr2027/parameterizedcomplexityoflplipschitzconstantsforinputconvexn",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Parameterized Complexity of $L_p$-Lipschitz Constants for Input Convex Neural Networks and $L_p$-Norm Maximization over Zonotopes",
+       "url": "https://openreview.net/forum?id=rgimPbYcW6",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Proves that maximizing an ℓp norm over a zonotope, and so computing the ℓp-Lipschitz constant of a two-layer ReLU input-convex network, is W[1]-hard in the dimension for every fixed rational p in (1,∞), making brute-force enumeration essentially optimal and settling an open problem from COLT 2025.",
+       "basis": "https://openreview.net/forum?id=rgimPbYcW6",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027scalip",
+       "key": "accepted/iclr2027/scalipbridgingthescalabilitytightnessgapinlipschitzestimatio",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "ScaLip: Bridging the Scalability–Tightness Gap in Lipschitz Estimation of Deep Neural Networks",
+       "url": "https://openreview.net/forum?id=1k9PnfXPSJ",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "ScaLip rewrites the exact SDP for Lipschitz constant estimation as an unconstrained objective whose recursive structure keeps the LMI feasible by construction, so first-order methods can solve it end-to-end; it matches monolithic SDP tightness at a fraction of the cost, scales better than layer-wise SDPs and extends to convolutional networks.",
+       "basis": "https://openreview.net/forum?id=1k9PnfXPSJ",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027semidefinite",
+       "key": "accepted/iclr2027/semidefiniteboundpropagationforneuralnetworkverificationwith",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Semidefinite Bound Propagation for Neural Network Verification with General Activations",
+       "url": "https://openreview.net/forum?id=3ObHj7a5Re",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Extends SDP-CROWN's semidefinite bound propagation beyond ReLU to general activations through quadratic outer approximations from sector and quadratic bounds, turned into optimizable linear bounds over ellipsoids; verified accuracy over GenBaB rises from 12% to 57% on MNIST under ℓ2 and from 23% to 87% on CIFAR-10 under ℓ∞.",
+       "basis": "https://openreview.net/forum?id=3ObHj7a5Re",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027sl",
+       "key": "accepted/iclr2027/slsdpascalablelayerbylayersdpapproachforrobustnessanalysisof",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "SL-SDP: A Scalable Layer-by-Layer SDP Approach for Robustness Analysis of Deep Neural Networks",
+       "url": "https://openreview.net/forum?id=PLs454LkZw",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Splits SDP-based robustness verification into a chain of smaller layer-by-layer SDPs linked by propagated quadratic constraints; Schur-complement bounds with an ellipsoidal reading give cheap neuron-wise intervals that tighten ReLU relaxations, scaling to deeper networks where end-to-end SDPs time out while keeping competitive certified accuracy.",
+       "basis": "https://openreview.net/forum?id=PLs454LkZw",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027towards",
+       "key": "accepted/iclr2027/towardsrobustreasoningtrajectoriescertifyingchainofthoughtpr",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Towards Robust Reasoning Trajectories: Certifying Chain-of-Thought Prefix Stability under Local Perturbations",
+       "url": "https://openreview.net/forum?id=rJiqdyAaRm",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [
+        {
+         "key": "architectures",
+         "name": "Beyond feed-forward nets"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Certifies how long a language model's chain-of-thought prefix stays unchanged under bounded perturbations of its internal representations, combining perturbation-propagation bounds for causal Transformers with next-token decision margins; the certificate links perturbation location and size to the certifiable prefix length and matches the stability patterns seen on four reasoning models and three benchmarks.",
+       "basis": "https://openreview.net/forum?id=rJiqdyAaRm",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "duong2027zonogpt",
+       "key": "accepted/iclr2027/zonogpttowardsanabstractdomainforverifyinglargegptmodels",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
+       "url": "https://openreview.net/forum?id=AV3WQu1TNa",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "bounds",
+       "area_name": "Bound propagation & abstract interpretation",
+       "tags": [
+        {
+         "key": "architectures",
+         "name": "Beyond feed-forward nets"
+        }
+       ],
+       "authors": [
+        {
+         "name": "Hai Duong",
+         "slug": "hai-duong"
+        },
+        {
+         "name": "Thanh Le",
+         "slug": "thanh-le"
+        },
+        {
+         "name": "ThanhVu Nguyen",
+         "slug": "thanhvu-nguyen"
+        }
+       ],
+       "pres": "",
+       "tracked": true,
+       "summary": "ZonoGPT is an abstract domain for verifying large Transformers whose space cost does not grow with depth: a structured zonotope with generator reduction, fused transformers for Attention and LayerNorm and an affine transformer for GELU; it scales to GPT-2 Medium (24 blocks, over 300M parameters) and verifies 1,339 class-margin instances on text and vision tasks.",
+       "basis": "https://openreview.net/forum?id=AV3WQu1TNa",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      }
+     ],
+     "mean": 0,
+     "tldr": "Bound computation gets tighter and more scalable: semidefinite bound propagation for general activations (verified accuracy on CIFAR-10 from 23% to 87% over GenBaB), layer-by-layer and unconstrained SDPs for Lipschitz estimation and robustness, a W[1]-hardness result for ℓp-Lipschitz constants, ZonoGPT's abstract domain scaling to GPT-2 Medium, and certified stability of chain-of-thought prefixes."
+    },
+    {
+     "key": "probabilistic",
+     "name": "Probabilistic certification",
+     "papers": [
+      {
+       "id": "anon2027certified",
+       "key": "accepted/iclr2027/acertifiedrobustnessframeworkforbackdoorpoisoningattacksusin",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "A Certified Robustness Framework for Backdoor Poisoning Attacks using $f$-Divergences",
+       "url": "https://openreview.net/forum?id=m8PrG1xwE3",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "A general randomized-smoothing framework for data and backdoor poisoning that combines training-data subsampling with feature, label and test-sample noise; certificates built from f-divergences compose across threat models and noise types, recover several earlier regimes as special cases, and for the first time certify bagging against general ℓp-bounded poisoning with Laplace, Gaussian and uniform noise.",
+       "basis": "https://openreview.net/forum?id=m8PrG1xwE3",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027certifying",
+       "key": "accepted/iclr2027/certifyingrobustnessbybetting",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Certifying Robustness by Betting",
+       "url": "https://openreview.net/forum?id=esNaWlyXGa",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Casts randomized-smoothing certification as sequential hypothesis testing so the Monte Carlo budget can adapt to each input: betting-based e-processes for mean, mean-variance and CDF certificates stay valid under any stopping rule, and a futility rule stops uncertifiable inputs early, cutting the average number of evaluations on CIFAR-10 and ImageNet with no observed loss of certificates.",
+       "basis": "https://openreview.net/forum?id=esNaWlyXGa",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027enabling",
+       "key": "accepted/iclr2027/enablingcertifiedrobustnessforllmsatlargeperturbationradiivi",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Enabling Certified Robustness for LLMs at Large Perturbation Radii via Corruption-Rate Randomization",
+       "url": "https://openreview.net/forum?id=uYVLkvGOSL",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Shows that randomized smoothing for LLMs with fixed-rate masking or deletion has a certified radius that grows at most logarithmically with the sampling budget, and lifts this ceiling by also randomizing the corruption rate; the sampling needed becomes polynomial rather than exponential in the radius, certifying much longer adversarial suffixes for LLM harmful-content detection.",
+       "basis": "https://openreview.net/forum?id=uYVLkvGOSL",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027fast",
+       "key": "accepted/iclr2027/fastrandomizedsmoothingviarepresentationspacedenoising",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Fast Randomized Smoothing via Representation Space Denoising",
+       "url": "https://openreview.net/forum?id=l69cFqdnt6",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "RepDS replaces diffusion-denoised smoothing's pixel reconstruction with denoising in a pretrained vision encoder's feature space, one forward pass per noise sample; it reaches state-of-the-art certified accuracy at every reported ImageNet radius (64.2% vs 54.6% at radius 1.5) while running about 4× faster than a matched diffusion baseline.",
+       "basis": "https://openreview.net/forum?id=l69cFqdnt6",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027improved",
+       "key": "accepted/iclr2027/improvedcertifiedrobustnessandadversarialattacksforrateencod",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Improved Certified Robustness and Adversarial Attacks for Rate-Encoded Spiking Neural Networks",
+       "url": "https://openreview.net/forum?id=OqQi651YHl",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [
+        {
+         "key": "architectures",
+         "name": "Beyond feed-forward nets"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Improves the ℓ1 certified radius of rate-encoded spiking neural networks under Bernoulli smoothing from exponential to linear decay in latency T, extends the proof to signed rate encoding, and strengthens the ℓ0 sparse encoding attack into SEA-PGD.",
+       "basis": "https://openreview.net/forum?id=OqQi651YHl",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "niazi2027randomized",
+       "key": "accepted/iclr2027/randomizedmanifoldsmoothingforformalrobustnesstosemantically",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Randomized Manifold Smoothing for Formal Robustness to Semantically Meaningful Perturbations",
+       "url": "https://openreview.net/forum?id=junLsbcJhV",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "probabilistic",
+       "area_name": "Probabilistic certification",
+       "tags": [
+        {
+         "key": "inputs",
+         "name": "Beyond ℓp input properties"
+        }
+       ],
+       "authors": [
+        {
+         "name": "Daniya Niazi",
+         "slug": ""
+        },
+        {
+         "name": "Alaa Anani",
+         "slug": "alaa-anani"
+        },
+        {
+         "name": "Bernt Schiele",
+         "slug": "bernt-schiele"
+        },
+        {
+         "name": "Jonas Fischer",
+         "slug": ""
+        }
+       ],
+       "pres": "",
+       "tracked": true,
+       "summary": "Adapts randomized smoothing to the data manifold: Gaussian noise is shaped along the principal directions of a locally estimated subspace, giving anisotropic certificates over semantically meaningful variations; evaluated on classification, segmentation, concept representations and vision-language retrieval, it keeps task performance while certifying more along those directions than standard smoothing.",
+       "basis": "https://openreview.net/forum?id=junLsbcJhV",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      }
+     ],
+     "mean": 0,
+     "tldr": "Randomized smoothing gets cheaper and reaches further: sequential betting tests that adapt the sample budget to each input, denoising in a vision encoder's feature space instead of pixels, manifold-shaped noise for semantic perturbations, a corruption-rate trick that lifts the certified radius for LLM jailbreak suffixes, f-divergence certificates for data and backdoor poisoning, and a linear-in-latency radius for spiking networks."
+    },
+    {
+     "key": "training",
+     "name": "Certified training",
+     "papers": [
+      {
+       "id": "anon2027implicit",
+       "key": "accepted/iclr2027/implicitlowranktrainingdynamicsindirectlyparameterizedlipsch",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Implicit Low-Rank Training Dynamics in Directly Parameterized Lipschitz-Bounded deep Networks",
+       "url": "https://openreview.net/forum?id=3oPUUM5eEu",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "training",
+       "area_name": "Certified training",
+       "tags": [
+        {
+         "key": "bounds",
+         "name": "Bound propagation & abstract interpretation"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Shows that the effective weights of the 1-Lipschitz Sandwich layer, derived from an SDP certificate, stay in a low-dimensional subspace during gradient descent, in theory for shallow networks and empirically for deep ones, and builds a low-rank Sandwich layer that keeps the Lipschitz guarantee and matches the full layer's accuracy on image classification.",
+       "basis": "https://openreview.net/forum?id=3oPUUM5eEu",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "fingerhut2027training",
+       "key": "accepted/iclr2027/trainingmixedmonotoneneuralnetworksforverificationwithoutset",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Training Mixed-Monotone Neural Networks for Verification Without Set Propagation",
+       "url": "https://openreview.net/forum?id=cRsmDAYneb",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "training",
+       "area_name": "Certified training",
+       "tags": [
+        {
+         "key": "architectures",
+         "name": "Beyond feed-forward nets"
+        }
+       ],
+       "authors": [
+        {
+         "name": "Jonas Fingerhut",
+         "slug": ""
+        },
+        {
+         "name": "Lukas Koller",
+         "slug": "lukas-koller"
+        },
+        {
+         "name": "Matthias Althoff",
+         "slug": "matthias-althoff"
+        }
+       ],
+       "pres": "",
+       "tracked": true,
+       "summary": "Builds networks as the difference of monotone subnetworks, so a tight output enclosure takes two forward passes on opposite corners of the input interval and its size can be minimized during training; a proved lower bound shows trained enclosures within 0.5% of optimal, computed orders of magnitude faster than CROWN and α-CROWN and only 5.1% larger than α-CROWN's.",
+       "basis": "https://openreview.net/forum?id=cRsmDAYneb",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      }
+     ],
+     "mean": 0,
+     "tldr": "Certified training in two flavours: a low-rank view of the SDP-derived Sandwich layer that keeps the Lipschitz guarantee, and mixed-monotone networks whose output enclosure takes two forward passes and is optimized during training."
+    },
+    {
+     "key": "control",
+     "name": "NN control systems",
+     "papers": [
+      {
+       "id": "anon2027foserl",
+       "key": "accepted/iclr2027/foserlformalsequentialrobustnesscertificationforreinforcemen",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "FoSeRL: Formal Sequential Robustness Certification for Reinforcement Learning Policies",
+       "url": "https://openreview.net/forum?id=w2r3YhsbXj",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "control",
+       "area_name": "NN control systems",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Certifies deployed RL policies, unchanged and without smoothing, against sparse precommitted action attacks: the return gap between paired attacked and clean episodes becomes a state coordinate, turning the guarantee into a terminal-safety problem solved with time-dependent barrier conditions and finite-sample verification; across six stochastic control tasks and TD3, SAC and PPO policies it certifies larger attack budgets than adapted policy smoothing.",
+       "basis": "https://openreview.net/forum?id=w2r3YhsbXj",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      },
+      {
+       "id": "anon2027zubov",
+       "key": "accepted/iclr2027/zubovnetanchoredneuralnetworksforlearningmaximallyapunovfunc",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Zubov-Net: Anchored Neural Networks for Learning Maximal Lyapunov Functions with Formal Guarantees",
+       "url": "https://openreview.net/forum?id=x9LbWvc6fO",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "control",
+       "area_name": "NN control systems",
+       "tags": [],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Zubov-Net multiplies a known local Lyapunov function by a learned positive correction, so its output satisfies the Lyapunov conditions near the equilibrium for any weights and training only learns the basin's shape from trajectories and Zubov's equation; anchored networks can approximate a maximal Lyapunov function, and their formally verified regions of attraction are larger than baseline certificates' on systems with 2 to 20 states.",
+       "basis": "https://openreview.net/forum?id=x9LbWvc6fO",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      }
+     ],
+     "mean": 0,
+     "tldr": "Neural certificates for dynamical systems: Zubov-Net builds Lyapunov functions that hold by construction and give larger verified regions of attraction, and FoSeRL certifies the return loss of deployed RL policies under sparse action attacks with barrier conditions."
+    },
+    {
+     "key": "architectures",
+     "name": "Beyond feed-forward nets",
+     "papers": [
+      {
+       "id": "anon2027formal",
+       "key": "accepted/iclr2027/formalverificationofkolmogorovarnoldnetworks",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Formal Verification of Kolmogorov-Arnold Networks",
+       "url": "https://openreview.net/forum?id=ooPc1aQXLJ",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "architectures",
+       "area_name": "Beyond feed-forward nets",
+       "tags": [
+        {
+         "key": "bounds",
+         "name": "Bound propagation & abstract interpretation"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Set-based reachability verification built directly on the structure of Kolmogorov-Arnold Networks rather than converting them to larger ReLU networks: exact for degree-1 KANs without the base branch, sound otherwise; interval bound propagation, CROWN-style bounds, MILP and star sets are compared on robustness, output ranges, barrier conditions, monotonicity and reachability, including a 784-input MNIST KAN and a KAN barrier certificate.",
+       "basis": "https://openreview.net/forum?id=ooPc1aQXLJ",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      }
+     ],
+     "mean": 0,
+     "tldr": "Formal verification reaches Kolmogorov-Arnold networks, with exact reachability for degree-1 KANs and sound methods beyond, compared against IBP, CROWN, MILP and star sets."
+    },
+    {
+     "key": "relational",
+     "name": "Global & relational properties",
+     "papers": [
+      {
+       "id": "anon2027real",
+       "key": "accepted/iclr2027/realtimecertificationofrobustnessforaednnswiththediffmilpmod",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "REAL-TIME Certification of robustness for AE-DNNs with the Diff MILP Model",
+       "url": "https://openreview.net/forum?id=W7ueKChKEc",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "relational",
+       "area_name": "Global & relational properties",
+       "tags": [
+        {
+         "key": "complete",
+         "name": "Complete verification"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "Certifies inputs in real time by computing global robustness bounds offline for networks that first project inputs onto an autoencoder's latent space, which shrinks the bounds 3–15×; a Diff MILP encoding that models the perturbation explicitly keeps the bounds accurate, and online certification covers over 70% of MNIST, Fashion-MNIST and CIFAR-10 images under ℓ1 perturbations in 0.5 ms per image on one CPU core.",
+       "basis": "https://openreview.net/forum?id=W7ueKChKEc",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      }
+     ],
+     "mean": 0,
+     "tldr": "Global robustness: bounds on how much the output can differ under any perturbation are computed offline with a Diff MILP encoding, for networks that first project inputs onto an autoencoder's latent space, and then certify most incoming images in 0.5 ms."
+    },
+    {
+     "key": "quantized",
+     "name": "Quantized & bit-level",
+     "papers": [
+      {
+       "id": "duong2027towards",
+       "key": "accepted/iclr2027/towardsverifyingneuralnetworksagainstmultiparameterbitflippe",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Towards Verifying Neural Networks Against Multi-Parameter Bit-Flip Perturbations",
+       "url": "https://openreview.net/forum?id=Qb1S3aJ2Ir",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "quantized",
+       "area_name": "Quantized & bit-level",
+       "tags": [],
+       "authors": [
+        {
+         "name": "Hai Duong",
+         "slug": "hai-duong"
+        },
+        {
+         "name": "Thanh Le",
+         "slug": "thanh-le"
+        },
+        {
+         "name": "Ho Nguyen",
+         "slug": ""
+        },
+        {
+         "name": "ThanhVu Nguyen",
+         "slug": "thanhvu-nguyen"
+        }
+       ],
+       "pres": "",
+       "tracked": true,
+       "summary": "mBFV verifies quantized networks against simultaneous bit flips in several parameters without enumerating flip locations, using a bound propagation that aggregates the m worst-case contributions and branch-and-bound over perturbation locations; it verifies 293 of 625 instances (38 for a prior single-parameter verifier, 0 for exact MILP) and scales to 1.15M parameters with up to four flipped parameters.",
+       "basis": "https://openreview.net/forum?id=Qb1S3aJ2Ir",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      }
+     ],
+     "mean": 0,
+     "tldr": "mBFV verifies quantized networks against several simultaneous bit flips, scaling to 1.15M parameters."
+    },
+    {
+     "key": "repair",
+     "name": "Repair & patching",
+     "papers": [
+      {
+       "id": "anon2027verification",
+       "key": "accepted/iclr2027/verificationguidedsafetyrepairoflearnedcontrollers",
+       "date": "2027-05",
+       "venue": "iclr",
+       "venue_name": "ICLR",
+       "year": 2027,
+       "field": "ml",
+       "title": "Verification-Guided Safety-Repair of Learned Controllers",
+       "url": "https://openreview.net/forum?id=UIngjIIVGR",
+       "citations": null,
+       "arxiv": "",
+       "source": "author page",
+       "unofficial": true,
+       "issue": "",
+       "area": "repair",
+       "area_name": "Repair & patching",
+       "tags": [
+        {
+         "key": "control",
+         "name": "NN control systems"
+        }
+       ],
+       "authors": [],
+       "pres": "",
+       "tracked": false,
+       "summary": "ReachECO repairs learned controllers when multi-step reachability verification fails, turning the failed analysis into explicit constraints on controller behaviour; for differentiable weightless controllers the repairs compile into exact circuit patches that change nothing outside the targeted cells, with proved soundness and termination, repairing unsafe controllers on ACC, Docking2D and Car2D.",
+       "basis": "https://openreview.net/forum?id=UIngjIIVGR",
+       "accepted": "2026-12-16",
+       "approx": false,
+       "cycle": "",
+       "accepted_source": "https://iclr.cc/Conferences/2027/CallForPapers",
+       "late": ""
+      }
+     ],
+     "mean": 0,
+     "tldr": "ReachECO turns failed reachability analysis into exact circuit patches for learned controllers, with proved soundness and termination."
+    }
+   ],
    "label": "December 2026",
    "in_progress": true,
-   "intro": "ICLR 2027 decisions: bound computation leads, with semidefinite bound propagation for general activations, layer-by-layer SDPs and scalable SDP Lipschitz estimation, abstract domains for GPT-scale Transformers and multi-parameter bit-flip faults, and formal verification of Kolmogorov-Arnold networks. Randomized smoothing gets cheaper and wider, through sequential betting tests, feature-space denoising, manifold-shaped noise, poisoning certificates and longer certified LLM suffixes, while control work brings Zubov-Net Lyapunov functions, reachability-guided controller repair and return-loss certificates for RL policies.",
+   "intro": "",
    "papers": [
     {
      "id": "anon2027certified",
@@ -299,9 +1050,14 @@
      "source": "author page",
      "unofficial": true,
      "issue": "",
-     "area": "complete",
-     "area_name": "Complete verification",
-     "tags": [],
+     "area": "relational",
+     "area_name": "Global & relational properties",
+     "tags": [
+      {
+       "key": "complete",
+       "name": "Complete verification"
+      }
+     ],
      "authors": [],
      "pres": "",
      "tracked": false,
@@ -990,9 +1746,14 @@
        "source": "author page",
        "unofficial": true,
        "issue": "",
-       "area": "complete",
-       "area_name": "Complete verification",
-       "tags": [],
+       "area": "relational",
+       "area_name": "Global & relational properties",
+       "tags": [
+        {
+         "key": "complete",
+         "name": "Complete verification"
+        }
+       ],
        "authors": [],
        "pres": "",
        "tracked": false,
@@ -1398,6 +2159,7 @@
   },
   {
    "month": "2026-11",
+   "pie": "",
    "areas": [],
    "label": "November 2026",
    "in_progress": false,
@@ -1543,6 +2305,7 @@
   },
   {
    "month": "2026-10",
+   "pie": "",
    "areas": [],
    "label": "October 2026",
    "in_progress": false,
@@ -1678,6 +2441,7 @@
   },
   {
    "month": "2026-09",
+   "pie": "",
    "areas": [],
    "label": "September 2026",
    "in_progress": false,
@@ -5027,6 +5791,7 @@
   },
   {
    "month": "2026-08",
+   "pie": "",
    "areas": [],
    "label": "August 2026",
    "in_progress": false,
@@ -5156,6 +5921,7 @@
   },
   {
    "month": "2026-07",
+   "pie": "",
    "areas": [],
    "label": "July 2026",
    "in_progress": false,
@@ -5301,6 +6067,7 @@
   },
   {
    "month": "2026-06",
+   "pie": "",
    "areas": [],
    "label": "June 2026",
    "in_progress": false,
@@ -5875,6 +6642,7 @@
   },
   {
    "month": "2026-05",
+   "pie": "",
    "areas": [],
    "label": "May 2026",
    "in_progress": false,
@@ -6036,6 +6804,7 @@
   },
   {
    "month": "2026-04",
+   "pie": "",
    "areas": [],
    "label": "April 2026",
    "in_progress": false,
@@ -9321,6 +10090,7 @@
   },
   {
    "month": "2026-03",
+   "pie": "",
    "areas": [],
    "label": "March 2026",
    "in_progress": false,
@@ -9557,6 +10327,7 @@
   },
   {
    "month": "2026-02",
+   "pie": "",
    "areas": [],
    "label": "February 2026",
    "in_progress": false,
@@ -9796,6 +10567,7 @@
   },
   {
    "month": "2026-01",
+   "pie": "",
    "areas": [],
    "label": "January 2026",
    "in_progress": false,
@@ -11582,6 +12354,7 @@
   },
   {
    "month": "2025-12",
+   "pie": "",
    "areas": [],
    "label": "December 2025",
    "in_progress": false,
@@ -11912,6 +12685,7 @@
   },
   {
    "month": "2025-11",
+   "pie": "",
    "areas": [],
    "label": "November 2025",
    "in_progress": false,
@@ -13416,6 +14190,7 @@
   },
   {
    "month": "2025-09",
+   "pie": "",
    "areas": [],
    "label": "September 2025",
    "in_progress": false,
@@ -15582,6 +16357,7 @@
   },
   {
    "month": "2025-08",
+   "pie": "",
    "areas": [],
    "label": "August 2025",
    "in_progress": false,
@@ -15795,6 +16571,7 @@
   },
   {
    "month": "2025-07",
+   "pie": "",
    "areas": [],
    "label": "July 2025",
    "in_progress": false,
@@ -15922,6 +16699,7 @@
   },
   {
    "month": "2025-06",
+   "pie": "",
    "areas": [],
    "label": "June 2025",
    "in_progress": false,
@@ -16372,6 +17150,7 @@
   },
   {
    "month": "2025-05",
+   "pie": "",
    "areas": [],
    "label": "May 2025",
    "in_progress": false,
@@ -18333,6 +19112,7 @@
   },
   {
    "month": "2025-04",
+   "pie": "",
    "areas": [],
    "label": "April 2025",
    "in_progress": false,
@@ -19914,6 +20694,7 @@
   },
   {
    "month": "2025-03",
+   "pie": "",
    "areas": [],
    "label": "March 2025",
    "in_progress": false,
@@ -20059,6 +20840,7 @@
   },
   {
    "month": "2025-02",
+   "pie": "",
    "areas": [],
    "label": "February 2025",
    "in_progress": false,
@@ -20644,6 +21426,7 @@
   },
   {
    "month": "2025-01",
+   "pie": "",
    "areas": [],
    "label": "January 2025",
    "in_progress": false,
@@ -22856,6 +23639,7 @@
   },
   {
    "month": "2024-12",
+   "pie": "",
    "areas": [],
    "label": "December 2024",
    "in_progress": false,
@@ -24809,6 +25593,7 @@
   },
   {
    "month": "2024-11",
+   "pie": "",
    "areas": [],
    "label": "November 2024",
    "in_progress": false,
@@ -25052,6 +25837,7 @@
   },
   {
    "month": "2024-09",
+   "pie": "",
    "areas": [],
    "label": "September 2024",
    "in_progress": false,
@@ -27255,6 +28041,7 @@
   },
   {
    "month": "2024-08",
+   "pie": "",
    "areas": [],
    "label": "August 2024",
    "in_progress": false,
@@ -27392,6 +28179,7 @@
   },
   {
    "month": "2024-07",
+   "pie": "",
    "areas": [],
    "label": "July 2024",
    "in_progress": false,
@@ -28169,6 +28957,7 @@
   },
   {
    "month": "2024-06",
+   "pie": "",
    "areas": [],
    "label": "June 2024",
    "in_progress": false,
@@ -28535,6 +29324,7 @@
   },
   {
    "month": "2024-05",
+   "pie": "",
    "areas": [],
    "label": "May 2024",
    "in_progress": false,
@@ -30845,6 +31635,7 @@
   },
   {
    "month": "2024-04",
+   "pie": "",
    "areas": [],
    "label": "April 2024",
    "in_progress": false,
@@ -31064,6 +31855,7 @@
   },
   {
    "month": "2024-03",
+   "pie": "",
    "areas": [],
    "label": "March 2024",
    "in_progress": false,
@@ -31978,6 +32770,7 @@
   },
   {
    "month": "2024-02",
+   "pie": "",
    "areas": [],
    "label": "February 2024",
    "in_progress": false,
@@ -32749,6 +33542,7 @@
   },
   {
    "month": "2024-01",
+   "pie": "",
    "areas": [],
    "label": "January 2024",
    "in_progress": false,
@@ -35113,6 +35907,7 @@
   },
   {
    "month": "2023-12",
+   "pie": "",
    "areas": [],
    "label": "December 2023",
    "in_progress": false,
@@ -35845,6 +36640,7 @@
   },
   {
    "month": "2023-11",
+   "pie": "",
    "areas": [],
    "label": "November 2023",
    "in_progress": false,
@@ -35982,6 +36778,7 @@
   },
   {
    "month": "2023-10",
+   "pie": "",
    "areas": [],
    "label": "October 2023",
    "in_progress": false,
@@ -36236,6 +37033,7 @@
   },
   {
    "month": "2023-09",
+   "pie": "",
    "areas": [],
    "label": "September 2023",
    "in_progress": false,
@@ -39266,6 +40064,7 @@
   },
   {
    "month": "2023-08",
+   "pie": "",
    "areas": [],
    "label": "August 2023",
    "in_progress": false,
@@ -39387,6 +40186,7 @@
   },
   {
    "month": "2023-07",
+   "pie": "",
    "areas": [],
    "label": "July 2023",
    "in_progress": false,
@@ -40214,6 +41014,7 @@
   },
   {
    "month": "2023-06",
+   "pie": "",
    "areas": [],
    "label": "June 2023",
    "in_progress": false,
@@ -40425,6 +41226,7 @@
   },
   {
    "month": "2023-05",
+   "pie": "",
    "areas": [],
    "label": "May 2023",
    "in_progress": false,
@@ -40863,6 +41665,7 @@
   },
   {
    "month": "2023-04",
+   "pie": "",
    "areas": [],
    "label": "April 2023",
    "in_progress": false,
@@ -43052,6 +43855,7 @@
   },
   {
    "month": "2023-03",
+   "pie": "",
    "areas": [],
    "label": "March 2023",
    "in_progress": false,
@@ -43391,6 +44195,7 @@
   },
   {
    "month": "2023-02",
+   "pie": "",
    "areas": [],
    "label": "February 2023",
    "in_progress": false,
@@ -44117,6 +44922,7 @@
   },
   {
    "month": "2023-01",
+   "pie": "",
    "areas": [],
    "label": "January 2023",
    "in_progress": false,
@@ -46654,6 +47460,7 @@
   },
   {
    "month": "2022-12",
+   "pie": "",
    "areas": [],
    "label": "December 2022",
    "in_progress": false,
@@ -46775,6 +47582,7 @@
   },
   {
    "month": "2022-11",
+   "pie": "",
    "areas": [],
    "label": "November 2022",
    "in_progress": false,
@@ -47356,6 +48164,7 @@
   },
   {
    "month": "2022-10",
+   "pie": "",
    "areas": [],
    "label": "October 2022",
    "in_progress": false,
@@ -47507,6 +48316,7 @@
   },
   {
    "month": "2022-09",
+   "pie": "",
    "areas": [],
    "label": "September 2022",
    "in_progress": false,
@@ -51222,6 +52032,7 @@
   },
   {
    "month": "2022-07",
+   "pie": "",
    "areas": [],
    "label": "July 2022",
    "in_progress": false,
@@ -52201,6 +53012,7 @@
   },
   {
    "month": "2022-06",
+   "pie": "",
    "areas": [],
    "label": "June 2022",
    "in_progress": false,
@@ -52541,6 +53353,7 @@
   },
   {
    "month": "2022-05",
+   "pie": "",
    "areas": [],
    "label": "May 2022",
    "in_progress": false,
@@ -54176,6 +54989,7 @@
   },
   {
    "month": "2022-04",
+   "pie": "",
    "areas": [],
    "label": "April 2022",
    "in_progress": false,
@@ -55197,6 +56011,7 @@
   },
   {
    "month": "2022-03",
+   "pie": "",
    "areas": [],
    "label": "March 2022",
    "in_progress": false,
@@ -55578,6 +56393,7 @@
   },
   {
    "month": "2022-01",
+   "pie": "",
    "areas": [],
    "label": "January 2022",
    "in_progress": false,
@@ -57843,6 +58659,7 @@
   },
   {
    "month": "2021-12",
+   "pie": "",
    "areas": [],
    "label": "December 2021",
    "in_progress": false,
@@ -58137,6 +58954,7 @@
   },
   {
    "month": "2021-11",
+   "pie": "",
    "areas": [],
    "label": "November 2021",
    "in_progress": false,
@@ -59497,6 +60315,7 @@
   },
   {
    "month": "2021-10",
+   "pie": "",
    "areas": [],
    "label": "October 2021",
    "in_progress": false,
@@ -59642,6 +60461,7 @@
   },
   {
    "month": "2021-09",
+   "pie": "",
    "areas": [],
    "label": "September 2021",
    "in_progress": false,
@@ -61694,6 +62514,7 @@
   },
   {
    "month": "2021-08",
+   "pie": "",
    "areas": [],
    "label": "August 2021",
    "in_progress": false,
@@ -61823,6 +62644,7 @@
   },
   {
    "month": "2021-07",
+   "pie": "",
    "areas": [],
    "label": "July 2021",
    "in_progress": false,
@@ -62700,6 +63522,7 @@
   },
   {
    "month": "2021-06",
+   "pie": "",
    "areas": [],
    "label": "June 2021",
    "in_progress": false,
@@ -62829,6 +63652,7 @@
   },
   {
    "month": "2021-05",
+   "pie": "",
    "areas": [],
    "label": "May 2021",
    "in_progress": false,
@@ -63925,6 +64749,7 @@
   },
   {
    "month": "2021-04",
+   "pie": "",
    "areas": [],
    "label": "April 2021",
    "in_progress": false,
@@ -65495,6 +66320,7 @@
   },
   {
    "month": "2021-02",
+   "pie": "",
    "areas": [],
    "label": "February 2021",
    "in_progress": false,
@@ -66416,6 +67242,7 @@
   },
   {
    "month": "2021-01",
+   "pie": "",
    "areas": [],
    "label": "January 2021",
    "in_progress": false,
@@ -68266,6 +69093,7 @@
   },
   {
    "month": "2020-12",
+   "pie": "",
    "areas": [],
    "label": "December 2020",
    "in_progress": false,
@@ -69372,6 +70200,7 @@
   },
   {
    "month": "2020-11",
+   "pie": "",
    "areas": [],
    "label": "November 2020",
    "in_progress": false,
@@ -69493,6 +70322,7 @@
   },
   {
    "month": "2020-09",
+   "pie": "",
    "areas": [],
    "label": "September 2020",
    "in_progress": false,
@@ -72722,6 +73552,7 @@
   },
   {
    "month": "2020-08",
+   "pie": "",
    "areas": [],
    "label": "August 2020",
    "in_progress": false,
@@ -72835,6 +73666,7 @@
   },
   {
    "month": "2020-07",
+   "pie": "",
    "areas": [],
    "label": "July 2020",
    "in_progress": false,
@@ -73278,6 +74110,7 @@
   },
   {
    "month": "2020-06",
+   "pie": "",
    "areas": [],
    "label": "June 2020",
    "in_progress": false,
@@ -74644,6 +75477,7 @@
   },
   {
    "month": "2020-04",
+   "pie": "",
    "areas": [],
    "label": "April 2020",
    "in_progress": false,
@@ -75472,6 +76306,7 @@
   },
   {
    "month": "2020-02",
+   "pie": "",
    "areas": [],
    "label": "February 2020",
    "in_progress": false,
@@ -75703,6 +76538,7 @@
   },
   {
    "month": "2019-12",
+   "pie": "",
    "areas": [],
    "label": "December 2019",
    "in_progress": false,
@@ -77295,6 +78131,7 @@
   },
   {
    "month": "2019-11",
+   "pie": "",
    "areas": [],
    "label": "November 2019",
    "in_progress": false,
@@ -78281,6 +79118,7 @@
   },
   {
    "month": "2019-10",
+   "pie": "",
    "areas": [],
    "label": "October 2019",
    "in_progress": false,
@@ -78641,6 +79479,7 @@
   },
   {
    "month": "2019-09",
+   "pie": "",
    "areas": [],
    "label": "September 2019",
    "in_progress": false,
@@ -80112,6 +80951,7 @@
   },
   {
    "month": "2019-08",
+   "pie": "",
    "areas": [],
    "label": "August 2019",
    "in_progress": false,
@@ -80344,6 +81184,7 @@
   },
   {
    "month": "2019-07",
+   "pie": "",
    "areas": [],
    "label": "July 2019",
    "in_progress": false,
@@ -80628,6 +81469,7 @@
   },
   {
    "month": "2019-05",
+   "pie": "",
    "areas": [],
    "label": "May 2019",
    "in_progress": false,
@@ -81226,6 +82068,7 @@
   },
   {
    "month": "2019-04",
+   "pie": "",
    "areas": [],
    "label": "April 2019",
    "in_progress": false,
@@ -81864,6 +82707,7 @@
   },
   {
    "month": "2019-03",
+   "pie": "",
    "areas": [],
    "label": "March 2019",
    "in_progress": false,
@@ -82133,6 +82977,7 @@
   },
   {
    "month": "2019-02",
+   "pie": "",
    "areas": [],
    "label": "February 2019",
    "in_progress": false,
@@ -82362,6 +83207,7 @@
   },
   {
    "month": "2018-12",
+   "pie": "",
    "areas": [],
    "label": "December 2018",
    "in_progress": false,
@@ -82909,6 +83755,7 @@
   },
   {
    "month": "2018-11",
+   "pie": "",
    "areas": [],
    "label": "November 2018",
    "in_progress": false,
@@ -83398,6 +84245,7 @@
   },
   {
    "month": "2018-10",
+   "pie": "",
    "areas": [],
    "label": "October 2018",
    "in_progress": false,
@@ -83525,6 +84373,7 @@
   },
   {
    "month": "2018-09",
+   "pie": "",
    "areas": [],
    "label": "September 2018",
    "in_progress": false,
@@ -84316,6 +85165,7 @@
   },
   {
    "month": "2018-05",
+   "pie": "",
    "areas": [],
    "label": "May 2018",
    "in_progress": false,
@@ -84899,6 +85749,7 @@
   },
   {
    "month": "2018-04",
+   "pie": "",
    "areas": [],
    "label": "April 2018",
    "in_progress": false,
@@ -85018,6 +85869,7 @@
   },
   {
    "month": "2018-01",
+   "pie": "",
    "areas": [],
    "label": "January 2018",
    "in_progress": false,
@@ -85231,6 +86083,7 @@
   },
   {
    "month": "2017-11",
+   "pie": "",
    "areas": [],
    "label": "November 2017",
    "in_progress": false,
@@ -85560,6 +86413,7 @@
   },
   {
    "month": "2017-09",
+   "pie": "",
    "areas": [],
    "label": "September 2017",
    "in_progress": false,
@@ -85773,6 +86627,7 @@
   },
   {
    "month": "2017-06",
+   "pie": "",
    "areas": [],
    "label": "June 2017",
    "in_progress": false,
@@ -85910,6 +86765,7 @@
   },
   {
    "month": "2017-04",
+   "pie": "",
    "areas": [],
    "label": "April 2017",
    "in_progress": false,

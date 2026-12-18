@@ -4201,14 +4201,14 @@
    "emb": 0
   },
   "areas": {
-   "complete": 7,
+   "complete": 6,
    "bounds": 16,
    "probabilistic": 39,
    "training": 26,
    "repair": 2,
    "explanations": 5,
    "control": 8,
-   "relational": 1,
+   "relational": 2,
    "architectures": 9,
    "quantized": 3,
    "other": 11,
@@ -4565,9 +4565,14 @@
     "source": "author page",
     "unofficial": true,
     "issue": "",
-    "area": "complete",
-    "area_name": "Complete verification",
-    "tags": [],
+    "area": "relational",
+    "area_name": "Global & relational properties",
+    "tags": [
+     {
+      "key": "complete",
+      "name": "Complete verification"
+     }
+    ],
     "authors": [],
     "pres": ""
    },

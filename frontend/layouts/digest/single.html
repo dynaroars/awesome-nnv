@@ -7,10 +7,16 @@
 {{- with $m.intro }}<p class="digest-intro">{{ . }}</p>{{ end }}
 <p>{{ $m.count }} NNV paper{{ if ne (int $m.count) 1 }}s{{ end }} {{ if eq (int $m.by_conf) (int $m.count) }}listed{{ else }}accepted{{ end }} in {{ $m.label }}, at {{ delimit $m.venues ", " " and " }}.{{ with $m.by_conf }} {{ if eq (int .) (int $m.count) }}{{ if eq (int .) 1 }}It is{{ else }}They are{{ end }}{{ else }}{{ . }} of them {{ if eq (int .) 1 }}is{{ else }}are{{ end }}{{ end }} placed by conference date, as the notification date is not recorded.{{ end }}</p>
 {{- if $m.areas }}
-<p class="note">Grouped by area, highest average review score first. Each paper shows its reviewers' scores, with their confidence in brackets, from the public reviews on OpenReview.</p>
+<p class="note">Grouped by topic{{ with (index $m.areas 0).mean }}, highest average review score first{{ end }}. Open a topic to read its papers.</p>
+{{ $m.pie | safeHTML }}
 {{- range $m.areas }}
+<section class="digest-topic">
 <h2 class="digest-venue"><a href="{{ printf "areas/%s/" .key | relURL }}">{{ .name }}</a> <span class="note">{{ len .papers }} paper{{ if ne (len .papers) 1 }}s{{ end }}{{ with .mean }}, average score {{ printf "%.2f" . }}{{ end }}</span></h2>
+{{- with .tldr }}<p class="digest-tldr">{{ . }}</p>{{ end }}
+<details class="digest-more"><summary>{{ len .papers }} paper{{ if ne (len .papers) 1 }}s{{ end }}</summary>
 <ul class="papers digest">{{ range .papers }}{{ partial "digest-paper.html" . }}{{ end }}</ul>
+</details>
+</section>
 {{- end }}
 {{- else if or (gt (len $m.groups) 1) (index $m.groups 0).city }}
 {{- range $m.groups }}

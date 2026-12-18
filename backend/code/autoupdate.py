@@ -409,7 +409,7 @@ def digest_text(report, before):
     report["summaries"] = done
     sh("cd backend/code && python3 build_site_data.py")
     after = json.loads((FRONTEND / "data" / "digest.json").read_text())
-    changed = [m for m in after["months"] if sorted(p["key"] for p in m["papers"]) != before.get(m["month"])]
+    changed = [m for m in after["months"] if sorted(p["key"] for p in m["papers"]) != before.get(m["month"]) and not m.get("areas")]
     report["months_changed"] = [m["label"] for m in changed]
     if not changed:
         return

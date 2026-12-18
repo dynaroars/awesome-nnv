@@ -68,8 +68,11 @@ The top level holds only `backend/`, `frontend/`, `README.md`, `makefile`, `AGEN
     authors by hand only from a page that names the paper as theirs (source in `note`).
     The reviewers' scores and confidences of the accepted in-scope papers (public reviews; numbers only, never review
     text) go to `backend/data/json/review_scores.json`, keyed by forum (the maintainer's request, 2026-12-18). A
-    digest month in which most papers have scores is grouped by area instead of by conference, areas by average
-    score, papers by average score, each with its scores as "score (confidence)" (`areas` in `digest.json`).
+    digest month with rows in `backend/data/csv/digest_topics.csv` (month, area, tldr, written; the maintainer's
+    request of 2026-12-18, December 2026) is grouped by topic instead of by conference: each area shows a short TLDR
+    and its papers in a dropdown, areas by average review score (then paper count), papers by average score, each
+    with its scores as "score (confidence)" (`areas` in `digest.json`). Such a month has no month summary (the
+    maintainer did not want it) and the automatic update leaves it alone.
   - `fetch_pdfs.py` (`make pdfs`): a PDF of every NNV paper in `backend/data/pdf/<area>/<paper id>.pdf` (git-ignored;
     the area is the primary area, the id the Scholar-style id). Copied from the maintainer's `~/Area/llmwiki/raw` when
     a PDF there has the paper's title on its first page (matched by title, never by file name: ids clash), downloaded

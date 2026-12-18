@@ -206,10 +206,10 @@ def mean(scores):
     return round(sum(scores) / len(scores), 2) if scores else None
 
 
-def decisions(forums, year, refresh):
+def decisions(forums, year, refresh, wanted=()):
     path = WORK / f"iclr_{year}_decisions.json"
     known = {} if refresh or not path.exists() else json.loads(path.read_text(encoding="utf-8"))
-    todo = [f for f in forums if f not in known or known[f]["decision"] == "pending" or "meta-review" in known[f]["decision"] or known[f]["decision"] == "unclear" or "reviews" not in known[f]]
+    todo = [f for f in forums if f not in known or known[f]["decision"] == "pending" or "meta-review" in known[f]["decision"] or known[f]["decision"] == "unclear" or ("reviews" not in known[f] and f in wanted)]
     if not todo:
         return known
     cache = bulk(year, False)
@@ -334,7 +334,7 @@ def main():
             if found:
                 m.update(found)
                 m["researchers"] = sorted(set(m["researchers"]) | {names[norm_name(a)] for a in found["preprint_authors"] if norm_name(a) in names})
-    known = decisions(sorted(matches), args.year, args.refresh)
+    known = decisions(sorted(matches), args.year, args.refresh, {f for f, v in scope.items() if v == "yes"})
     shown = {f: known[f]["reviews"] for f in sorted(matches) if scope.get(f) == "yes" and known[f]["decision"].startswith("accept") and known[f].get("reviews")}
     write_json(JSON_DIR / "review_scores.json", {**read_json(JSON_DIR / "review_scores.json", {}), **shown})
     group = {p["slug"]: p["group"] for p in people}

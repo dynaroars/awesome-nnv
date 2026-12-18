@@ -24,11 +24,13 @@ import re
 import sys
 import zoneinfo
 
+import charts
 from common import CSV_DIR, FRONTEND, JSON_DIR, RAW, virtual_track, VENUE_NAME, conference_month, norm_title, read_csv, read_json
 
 ACCEPTANCE = CSV_DIR / "acceptance.csv"
 DIGEST = CSV_DIR / "digest.csv"
 DIGEST_MONTHS = CSV_DIR / "digest_months.csv"
+DIGEST_TOPICS = CSV_DIR / "digest_topics.csv"
 ACCEPTED = CSV_DIR / "accepted.csv"
 # Every conference year since 2017 is covered; the record started on LAUNCH, and only rows added after both their
 # month and the launch say "added later".
@@ -241,6 +243,7 @@ def build(papers, warn=lambda text: None, today=None):
     today = today or datetime.date.today()
     record, cycles, seen = read_record(), notifications(), seen_dates()
     intros = {r["month"]: r for r in read_csv(DIGEST_MONTHS)} if DIGEST_MONTHS.exists() else {}
+    topics = read_csv(DIGEST_TOPICS) if DIGEST_TOPICS.exists() else []
     months, undated, sw = {}, [], {}
     pr = presentations(in_scope(papers))
     for p in in_scope(papers):
@@ -308,9 +311,13 @@ def build(papers, warn=lambda text: None, today=None):
             a["papers"].sort(key=lambda e: (-e.get("mean", 0), e["title"].lower()))
             ms = [e["mean"] for e in a["papers"] if "mean" in e]
             a["mean"] = round(sum(ms) / len(ms), 2) if ms else 0
-        scored = sum(1 for e in items if "mean" in e)
+        tl = {r["area"]: r["tldr"] for r in topics if r["month"] == month}
+        for a in ar.values():
+            a["tldr"] = tl.get(a["key"], "")
+        pie = charts.pie(f"{month_label(month)}: papers per primary area", [(a["key"], a["name"], len(a["papers"])) for a in ar.values()],
+                         link="../../areas/{key}/") if tl else ""
         intro = intros.get(month, {})
-        out.append({"month": month, "areas": sorted(ar.values(), key=lambda a: (-a["mean"], a["name"])) if scored * 2 > len(items) else [], "label": month_label(month), "in_progress": month == today.strftime("%Y-%m"),
+        out.append({"month": month, "pie": pie, "areas": sorted(ar.values(), key=lambda a: (-a["mean"], -len(a["papers"]), a["name"])) if tl else [], "label": month_label(month), "in_progress": month == today.strftime("%Y-%m"),
                     "intro": intro.get("intro", ""), "papers": items, "count": len(items),
                     "by_conf": sum(1 for e in items if e.get("by_conf")),
                     "groups": sorted(gs.values(), key=lambda g: -len(g["papers"])),

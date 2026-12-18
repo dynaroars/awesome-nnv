@@ -271,9 +271,14 @@
   "source": "author page",
   "unofficial": true,
   "issue": "",
-  "area": "complete",
-  "area_name": "Complete verification",
-  "tags": [],
+  "area": "relational",
+  "area_name": "Global & relational properties",
+  "tags": [
+   {
+    "key": "complete",
+    "name": "Complete verification"
+   }
+  ],
   "authors": [],
   "pres": "",
   "tracked": false
