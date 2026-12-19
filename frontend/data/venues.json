@@ -4397,7 +4397,7 @@
     "pres": ""
    },
    {
-    "id": "anon2027formal",
+    "id": "wooding2027formal",
     "key": "accepted/iclr2027/formalverificationofkolmogorovarnoldnetworks",
     "date": "2027-05",
     "venue": "iclr",
@@ -4419,7 +4419,16 @@
       "name": "Bound propagation & abstract interpretation"
      }
     ],
-    "authors": [],
+    "authors": [
+     {
+      "name": "Ben Wooding",
+      "slug": "ben-wooding"
+     },
+     {
+      "name": "Taylor T. Johnson",
+      "slug": "taylor-t-johnson"
+     }
+    ],
     "pres": ""
    },
    {
