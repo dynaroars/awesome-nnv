@@ -10007,7 +10007,7 @@
     "authors": [
      {
       "name": "Jeongjin Shin",
-      "slug": ""
+      "slug": "jeongjin-shin"
      },
      {
       "name": "Jongheon Jeong",
@@ -10070,7 +10070,7 @@
     "authors": [
      {
       "name": "Daniya Niazi",
-      "slug": ""
+      "slug": "daniya-niazi"
      },
      {
       "name": "Alaa Anani",
@@ -10082,7 +10082,7 @@
      },
      {
       "name": "Jonas Fischer",
-      "slug": ""
+      "slug": "jonas-fischer"
      }
     ],
     "pres": ""
@@ -19657,7 +19657,7 @@
     "authors": [
      {
       "name": "Jonas Fingerhut",
-      "slug": ""
+      "slug": "jonas-fingerhut"
      },
      {
       "name": "Lukas Koller",
@@ -25937,7 +25937,7 @@
     "group_name": "Katz Lab"
    }
   ],
-  "group_pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Formal explanations: NNV papers of the leading groups\"><defs><pattern id=\"ap-pie-23080\" width=\"5\" height=\"5\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V5\" class=\"pat-area\"/></pattern></defs><a class=\"pie-item pie-g0\" href=\"../../groups/marabou/\" aria-label=\"Katz Lab: 11 papers (28%)\"><path class=\"slice\" d=\"M320,200 L320.0,60.0 A140,140 0 0 1 458.3,221.9 Z\"><title>Katz Lab: 11 papers (28%)</title></path><polyline class=\"leader\" points=\"428.0,107.8 480.0,97.4 490.0,97.4\"/><rect class=\"pie-hit\" x=\"494.0\" y=\"89.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"494.0\" y=\"101.4\">Katz Lab <tspan class=\"value\">11 (28%)</tspan></tspan></text></a><a class=\"pie-item pie-g1\" href=\"../../groups/formal-xai/\" aria-label=\"Formal XAI: 9 papers (22%)\"><path class=\"slice\" d=\"M320,200 L458.3,221.9 A140,140 0 0 1 320.0,340.0 Z\"><title>Formal XAI: 9 papers (22%)</title></path><polyline class=\"leader\" points=\"412.2,308.0 480.0,320.1 490.0,320.1\"/><rect class=\"pie-hit\" x=\"494.0\" y=\"312.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"494.0\" y=\"324.1\">Formal XAI <tspan class=\"value\">9 (22%)</tspan></tspan></text></a><a class=\"pie-item pie-g2\" href=\"../../groups/abcrown/\" aria-label=\"Huan Zhang group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L320.0,340.0 A140,140 0 0 1 276.7,333.1 Z\"><title>Huan Zhang group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"297.8,340.3 160.0,356.1 150.0,356.1\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"348.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"360.1\">Huan Zhang group <tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-g3\" href=\"../../groups/dlv/\" aria-label=\"Kwiatkowska group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L276.7,333.1 A140,140 0 0 1 237.7,313.3 Z\"><title>Kwiatkowska group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"255.5,326.5 160.0,340.8 150.0,340.8\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"333.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"344.8\">Kwiatkowska group <tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-g4\" href=\"../../groups/cora/\" aria-label=\"Cyber Physical Systems Group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L237.7,313.3 A140,140 0 0 1 206.7,282.3 Z\"><title>Cyber Physical Systems Group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"219.6,300.4 160.0,311.7 150.0,311.7\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"298.2\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"309.7\">Cyber Physical Systems Group</tspan><tspan x=\"146.0\" y=\"321.7\"><tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-g5\" href=\"../../groups/ian-horrocks/\" aria-label=\"Ian Horrocks group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L206.7,282.3 A140,140 0 0 1 186.9,243.3 Z\"><title>Ian Horrocks group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"193.5,264.5 160.0,271.7 150.0,271.7\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"264.2\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"275.7\">Ian Horrocks group <tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-g6\" href=\"../../groups/stefan-leue/\" aria-label=\"Stefan Leue group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L186.9,243.3 A140,140 0 0 1 180.0,200.0 Z\"><title>Stefan Leue group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"179.7,222.2 160.0,224.7 150.0,224.7\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"217.2\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"228.7\">Stefan Leue group <tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-g7\" href=\"../../groups/alban-grastien/\" aria-label=\"Alban Grastien group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L180.0,200.0 A140,140 0 0 1 186.9,156.7 Z\"><title>Alban Grastien group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"179.7,177.8 160.0,175.3 150.0,175.3\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"167.8\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"179.3\">Alban Grastien group <tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-g8\" href=\"../../groups/tobias-sutter/\" aria-label=\"Tobias Sutter group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L186.9,156.7 A140,140 0 0 1 206.7,117.7 Z\"><title>Tobias Sutter group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"193.5,135.5 160.0,128.3 150.0,128.3\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"120.8\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"132.3\">Tobias Sutter group <tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-rest\" href=\"../\" aria-label=\"Other groups: 6 papers (15%)\"><path class=\"slice\" d=\"M320,200 L206.7,117.7 A140,140 0 0 1 320.0,60.0 Z\"><title>Other groups: 6 papers (15%)</title></path><polyline class=\"leader\" points=\"255.5,73.5 160.0,59.2 150.0,59.2\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"51.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"63.2\">Other groups <tspan class=\"value\">6 (15%)</tspan></tspan></text></a></svg>",
+  "group_pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Formal explanations: NNV papers of the leading groups\"><defs><pattern id=\"ap-pie-23080\" width=\"5\" height=\"5\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><path d=\"M0 0V5\" class=\"pat-area\"/></pattern></defs><a class=\"pie-item pie-g0\" href=\"../../groups/marabou/\" aria-label=\"Katz Lab: 11 papers (29%)\"><path class=\"slice\" d=\"M320,200 L320.0,60.0 A140,140 0 0 1 455.7,234.4 Z\"><title>Katz Lab: 11 papers (29%)</title></path><polyline class=\"leader\" points=\"432.1,112.8 480.0,103.0 490.0,103.0\"/><rect class=\"pie-hit\" x=\"494.0\" y=\"95.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"494.0\" y=\"107.0\">Katz Lab <tspan class=\"value\">11 (29%)</tspan></tspan></text></a><a class=\"pie-item pie-g1\" href=\"../../groups/formal-xai/\" aria-label=\"Formal XAI: 9 papers (24%)\"><path class=\"slice\" d=\"M320,200 L455.7,234.4 A140,140 0 0 1 297.0,338.1 Z\"><title>Formal XAI: 9 papers (24%)</title></path><polyline class=\"leader\" points=\"397.7,318.9 480.0,332.3 490.0,332.3\"/><rect class=\"pie-hit\" x=\"494.0\" y=\"324.8\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"494.0\" y=\"336.3\">Formal XAI <tspan class=\"value\">9 (24%)</tspan></tspan></text></a><a class=\"pie-item pie-g2\" href=\"../../groups/abcrown/\" aria-label=\"Huan Zhang group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L297.0,338.1 A140,140 0 0 1 253.4,323.1 Z\"><title>Huan Zhang group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"273.9,334.3 160.0,349.4 150.0,349.4\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"341.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"353.4\">Huan Zhang group <tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-g3\" href=\"../../groups/cora/\" aria-label=\"Cyber Physical Systems Group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L253.4,323.1 A140,140 0 0 1 217.0,294.8 Z\"><title>Cyber Physical Systems Group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"232.8,312.1 160.0,324.7 150.0,324.7\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"311.2\" width=\"200\" height=\"27.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"322.7\">Cyber Physical Systems Group</tspan><tspan x=\"146.0\" y=\"334.7\"><tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-g4\" href=\"../../groups/stefan-leue/\" aria-label=\"Leue &amp; Sutter: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L217.0,294.8 A140,140 0 0 1 191.8,256.2 Z\"><title>Leue &amp; Sutter: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"201.1,277.7 160.0,286.4 150.0,286.4\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"278.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"290.4\">Leue &amp; Sutter <tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-g5\" href=\"../../groups/ian-horrocks/\" aria-label=\"Ian Horrocks group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L191.8,256.2 A140,140 0 0 1 180.5,211.6 Z\"><title>Ian Horrocks group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"182.3,234.9 160.0,238.8 150.0,238.8\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"231.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"242.8\">Ian Horrocks group <tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-g6\" href=\"../../groups/alban-grastien/\" aria-label=\"Alban Grastien group: 2 papers (5%)\"><path class=\"slice\" d=\"M320,200 L180.5,211.6 A140,140 0 0 1 184.3,165.6 Z\"><title>Alban Grastien group: 2 papers (5%)</title></path><polyline class=\"leader\" points=\"178.5,188.3 160.0,187.0 150.0,187.0\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"179.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"191.0\">Alban Grastien group <tspan class=\"value\">2 (5%)</tspan></tspan></text></a><a class=\"pie-item pie-rest\" href=\"../\" aria-label=\"Other groups: 8 papers (21%)\"><path class=\"slice\" d=\"M320,200 L184.3,165.6 A140,140 0 0 1 320.0,60.0 Z\"><title>Other groups: 8 papers (21%)</title></path><polyline class=\"leader\" points=\"232.8,87.9 160.0,75.3 150.0,75.3\"/><rect class=\"pie-hit\" x=\"-54.0\" y=\"67.8\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"146.0\" y=\"79.3\">Other groups <tspan class=\"value\">8 (21%)</tspan></tspan></text></a></svg>",
   "groups": [
    {
     "slug": "marabou",
@@ -25955,13 +25955,13 @@
     "papers": 2
    },
    {
-    "slug": "dlv",
-    "name": "Kwiatkowska group",
+    "slug": "cora",
+    "name": "Cyber Physical Systems Group",
     "papers": 2
    },
    {
-    "slug": "cora",
-    "name": "Cyber Physical Systems Group",
+    "slug": "stefan-leue",
+    "name": "Leue & Sutter",
     "papers": 2
    },
    {
@@ -25970,18 +25970,8 @@
     "papers": 2
    },
    {
-    "slug": "stefan-leue",
-    "name": "Stefan Leue group",
-    "papers": 2
-   },
-   {
     "slug": "alban-grastien",
     "name": "Alban Grastien group",
-    "papers": 2
-   },
-   {
-    "slug": "tobias-sutter",
-    "name": "Tobias Sutter group",
     "papers": 2
    }
   ],
@@ -26171,7 +26161,7 @@
      },
      {
       "name": "Jonas Fischer",
-      "slug": ""
+      "slug": "jonas-fischer"
      }
     ],
     "pres": ""
@@ -36279,7 +36269,7 @@
     "authors": [
      {
       "name": "Jonas Fingerhut",
-      "slug": ""
+      "slug": "jonas-fingerhut"
      },
      {
       "name": "Lukas Koller",
@@ -46347,7 +46337,7 @@
     "authors": [
      {
       "name": "Daniya Niazi",
-      "slug": ""
+      "slug": "daniya-niazi"
      },
      {
       "name": "Alaa Anani",
@@ -46359,7 +46349,7 @@
      },
      {
       "name": "Jonas Fischer",
-      "slug": ""
+      "slug": "jonas-fischer"
      }
     ],
     "pres": ""

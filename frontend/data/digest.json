@@ -32,6 +32,44 @@
       ]
      },
      {
+      "slug": "mpi-cispa",
+      "label": "Schiele & Fritz",
+      "name": "Schiele & Fritz",
+      "logo": "",
+      "country": "DE",
+      "institution": "Max Planck Institute for Informatics",
+      "count": 1,
+      "mean": 3.33,
+      "share": 1.0,
+      "papers": [
+       {
+        "id": "niazi2027randomized",
+        "short": "Manifold Smoothing",
+        "title": "Randomized Manifold Smoothing for Formal Robustness to Semantically Meaningful Perturbations",
+        "mean": 3.33
+       }
+      ]
+     },
+     {
+      "slug": "cora",
+      "label": "Cyber Physical Systems Group",
+      "name": "Cyber Physical Systems Group",
+      "logo": "img/groups/cora.png",
+      "country": "DE",
+      "institution": "Technical University of Munich",
+      "count": 1,
+      "mean": 3.0,
+      "share": 1.0,
+      "papers": [
+       {
+        "id": "fingerhut2027training",
+        "short": "Mixed-Monotone",
+        "title": "Training Mixed-Monotone Neural Networks for Verification Without Set Propagation",
+        "mean": 3.0
+       }
+      ]
+     },
+     {
       "slug": "abcrown",
       "label": "Huan Zhang group",
       "name": "Huan Zhang group",
@@ -46,6 +84,25 @@
         "id": "chiu2027semidefinite",
         "short": "General-Act. SDP",
         "title": "Semidefinite Bound Propagation for Neural Network Verification with General Activations",
+        "mean": 3.0
+       }
+      ]
+     },
+     {
+      "slug": "jongheon-jeong",
+      "label": "Jongheon Jeong group",
+      "name": "Jongheon Jeong group",
+      "logo": "",
+      "country": "KR",
+      "institution": "Korea University",
+      "count": 1,
+      "mean": 3.0,
+      "share": 1.0,
+      "papers": [
+       {
+        "id": "shin2027fast",
+        "short": "RepDS",
+        "title": "Fast Randomized Smoothing via Representation Space Denoising",
         "mean": 3.0
        }
       ]
@@ -70,59 +127,21 @@
       ]
      },
      {
-      "slug": "cora",
-      "label": "Cyber Physical Systems Group",
-      "name": "Cyber Physical Systems Group",
-      "logo": "img/groups/cora.png",
+      "slug": "stefan-leue",
+      "label": "Leue & Sutter",
+      "name": "Leue & Sutter",
+      "logo": "",
       "country": "DE",
-      "institution": "Technical University of Munich",
+      "institution": "University of Konstanz",
       "count": 1,
-      "mean": 3.0,
-      "share": 0.6667,
+      "mean": 3.67,
+      "share": 0.4286,
       "papers": [
        {
-        "id": "fingerhut2027training",
-        "short": "Mixed-Monotone",
-        "title": "Training Mixed-Monotone Neural Networks for Verification Without Set Propagation",
-        "mean": 3.0
-       }
-      ]
-     },
-     {
-      "slug": "dlv",
-      "label": "Kwiatkowska group",
-      "name": "Kwiatkowska group",
-      "logo": "",
-      "country": "GB",
-      "institution": "University of Oxford",
-      "count": 1,
-      "mean": 3.33,
-      "share": 0.5,
-      "papers": [
-       {
-        "id": "niazi2027randomized",
-        "short": "Manifold Smoothing",
-        "title": "Randomized Manifold Smoothing for Formal Robustness to Semantically Meaningful Perturbations",
-        "mean": 3.33
-       }
-      ]
-     },
-     {
-      "slug": "jongheon-jeong",
-      "label": "Jongheon Jeong group",
-      "name": "Jongheon Jeong group",
-      "logo": "",
-      "country": "KR",
-      "institution": "Korea University",
-      "count": 1,
-      "mean": 3.0,
-      "share": 0.5,
-      "papers": [
-       {
-        "id": "shin2027fast",
-        "short": "RepDS",
-        "title": "Fast Randomized Smoothing via Representation Space Denoising",
-        "mean": 3.0
+        "id": "boetius2027towards",
+        "short": "VeriDAP",
+        "title": "Towards Tractable, Provably Exact Shapley Interactions and Beyond in Neural Networks",
+        "mean": 3.67
        }
       ]
      },
@@ -155,44 +174,6 @@
       "count": 1,
       "mean": 3.67,
       "share": 0.2857,
-      "papers": [
-       {
-        "id": "boetius2027towards",
-        "short": "VeriDAP",
-        "title": "Towards Tractable, Provably Exact Shapley Interactions and Beyond in Neural Networks",
-        "mean": 3.67
-       }
-      ]
-     },
-     {
-      "slug": "stefan-leue",
-      "label": "Stefan Leue group",
-      "name": "Stefan Leue group",
-      "logo": "",
-      "country": "DE",
-      "institution": "University of Konstanz",
-      "count": 1,
-      "mean": 3.67,
-      "share": 0.2857,
-      "papers": [
-       {
-        "id": "boetius2027towards",
-        "short": "VeriDAP",
-        "title": "Towards Tractable, Provably Exact Shapley Interactions and Beyond in Neural Networks",
-        "mean": 3.67
-       }
-      ]
-     },
-     {
-      "slug": "tobias-sutter",
-      "label": "Tobias Sutter group",
-      "name": "Tobias Sutter group",
-      "logo": "",
-      "country": "CH",
-      "institution": "University of St. Gallen",
-      "count": 1,
-      "mean": 3.67,
-      "share": 0.1429,
       "papers": [
        {
         "id": "boetius2027towards",
@@ -574,7 +555,7 @@
        "authors": [
         {
          "name": "Daniya Niazi",
-         "slug": ""
+         "slug": "daniya-niazi"
         },
         {
          "name": "Alaa Anani",
@@ -586,7 +567,7 @@
         },
         {
          "name": "Jonas Fischer",
-         "slug": ""
+         "slug": "jonas-fischer"
         }
        ],
        "pres": "",
@@ -775,7 +756,7 @@
        "authors": [
         {
          "name": "Jeongjin Shin",
-         "slug": ""
+         "slug": "jeongjin-shin"
         },
         {
          "name": "Jongheon Jeong",
@@ -1404,7 +1385,7 @@
        "authors": [
         {
          "name": "Jonas Fingerhut",
-         "slug": ""
+         "slug": "jonas-fingerhut"
         },
         {
          "name": "Lukas Koller",
@@ -1960,7 +1941,7 @@
      "authors": [
       {
        "name": "Jeongjin Shin",
-       "slug": ""
+       "slug": "jeongjin-shin"
       },
       {
        "name": "Jongheon Jeong",
@@ -2460,7 +2441,7 @@
      "authors": [
       {
        "name": "Daniya Niazi",
-       "slug": ""
+       "slug": "daniya-niazi"
       },
       {
        "name": "Alaa Anani",
@@ -2472,7 +2453,7 @@
       },
       {
        "name": "Jonas Fischer",
-       "slug": ""
+       "slug": "jonas-fischer"
       }
      ],
      "pres": "",
@@ -2954,7 +2935,7 @@
      "authors": [
       {
        "name": "Jonas Fingerhut",
-       "slug": ""
+       "slug": "jonas-fingerhut"
       },
       {
        "name": "Lukas Koller",
@@ -3438,7 +3419,7 @@
        "authors": [
         {
          "name": "Jeongjin Shin",
-         "slug": ""
+         "slug": "jeongjin-shin"
         },
         {
          "name": "Jongheon Jeong",
@@ -3938,7 +3919,7 @@
        "authors": [
         {
          "name": "Daniya Niazi",
-         "slug": ""
+         "slug": "daniya-niazi"
         },
         {
          "name": "Alaa Anani",
@@ -3950,7 +3931,7 @@
         },
         {
          "name": "Jonas Fischer",
-         "slug": ""
+         "slug": "jonas-fischer"
         }
        ],
        "pres": "",
@@ -4432,7 +4413,7 @@
        "authors": [
         {
          "name": "Jonas Fingerhut",
-         "slug": ""
+         "slug": "jonas-fingerhut"
         },
         {
          "name": "Lukas Koller",
@@ -12430,7 +12411,7 @@
       },
       {
        "name": "Jonas Fischer",
-       "slug": ""
+       "slug": "jonas-fischer"
       }
      ],
      "pres": "",
@@ -13311,7 +13292,7 @@
         },
         {
          "name": "Jonas Fischer",
-         "slug": ""
+         "slug": "jonas-fischer"
         }
        ],
        "pres": "",

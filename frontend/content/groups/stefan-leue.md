@@ -1,4 +1,4 @@
 ---
-title: "Stefan Leue group"
+title: "Leue & Sutter"
 key: "stefan-leue"
 ---

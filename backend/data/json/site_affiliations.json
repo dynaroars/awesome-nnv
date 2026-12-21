@@ -827,6 +827,12 @@
   "venue": "ICML",
   "paper": "bansal2022certified"
  },
+ "jonas-fischer": {
+  "institution": "Max Planck Institute for Informatics",
+  "year": 2026,
+  "venue": "ICML",
+  "paper": "anani2026certified"
+ },
  "jonathan-uesato": {
   "institution": "Google DeepMind",
   "year": 2021,
