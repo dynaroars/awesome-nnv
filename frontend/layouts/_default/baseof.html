@@ -50,7 +50,8 @@
 </main>
 <footer>
 	{{ with hugo.Data.meta }}Data from <a href="https://dblp.org">dblp</a> (CC0), {{ .first_year }}&ndash;{{ .last_year }}, built {{ .generated_date }}.{{ end }}
-	<a href="{{ "about/" | relURL }}">Sources and rules</a> &middot; <a href="https://github.com/{{ site.Params.repository }}">Code and data</a>
+	<a href="{{ "about/" | relURL }}">Sources and rules</a> &middot; <a href="https://github.com/{{ site.Params.repository }}">Code and data</a><br>
+	Code <a href="https://github.com/{{ site.Params.repository }}/blob/main/LICENSE">AGPL-3.0</a>, data <a href="https://github.com/{{ site.Params.repository }}/blob/main/LICENSE-ODbL">ODbL</a>, text <a href="https://github.com/{{ site.Params.repository }}/blob/main/LICENSE-CC-BY-SA">CC BY-SA 4.0</a>, &copy; ROARS Lab. Logos and photos belong to their owners.
 </footer>
 <script src="{{ "site.js" | relURL }}?v={{ readFile "static/site.js" | md5 | truncate 10 "" }}" defer></script>
 {{- with site.Params.goatcounter }}{{ if not site.Params.local }}
