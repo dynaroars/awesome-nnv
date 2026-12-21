@@ -903,6 +903,8 @@ document.addEventListener("click", function (e) {
 		var el = h ? document.getElementById(decodeURIComponent(h.slice(1))) : null;
 		var d = el && el.closest("details");
 		if (d) d.open = true;
+		var det = el && el.querySelector("details.digest-detail");
+		if (det) det.open = true;
 		if (el) el.scrollIntoView({ block: "center" });
 	}
 	open(location.hash);

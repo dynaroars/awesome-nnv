@@ -8,9 +8,9 @@
 	<br><span class="authors">
 	{{- range $k, $a := .authors }}{{ if $k }}, {{ end }}{{ if $a.slug }}<a href="{{ printf "researchers/%s/" $a.slug | relURL }}">{{ $a.name }}</a>{{ else }}{{ $a.name }}{{ end }}{{ end }}</span>
 	{{- with .reviews }}<p class="digest-scores">Average score <b>{{ printf "%.2f" $.mean }}</b> &middot; reviews {{ range $k, $r := . }}{{ if $k }}, {{ end }}{{ $r.score }}{{ with $r.confidence }} ({{ . }}){{ end }}{{ end }} <span class="note">score (confidence)</span></p>{{ end }}
-	{{- if .network }}<table class="digest-facts"><thead><tr><th>Input property</th><th>Output property</th><th>Network</th></tr></thead><tbody><tr><td data-label="Input property">{{ .input | markdownify }}</td><td data-label="Output property">{{ .output | markdownify }}</td><td data-label="Network">{{ with .scale }}<b class="scale">{{ . }}</b>{{ end }}{{ .network | markdownify }}</td></tr></tbody></table>
+	{{- if .summary }}<p class="digest-summary">{{ .summary }}</p>{{ else if not .network }}<p class="digest-summary note">No summary yet: no abstract was found for this paper.</p>{{ end }}
+	{{- if .network }}<details class="digest-detail"><summary>Details</summary><table class="digest-facts"><thead><tr><th>Input property</th><th>Output property</th><th>Network</th></tr></thead><tbody><tr><td data-label="Input property">{{ .input | markdownify }}</td><td data-label="Output property">{{ .output | markdownify }}</td><td data-label="Network">{{ with .scale }}<b class="scale">{{ . }}</b>{{ end }}{{ .network | markdownify }}</td></tr></tbody></table>
 	{{- with .method }}<p class="digest-result"><b>Builds on.</b> {{ . | markdownify }}</p>{{ end }}
-	{{- with .result }}<p class="digest-result"><b>Result.</b> {{ . | markdownify }}</p>{{ end }}
-	{{- else if .summary }}<p class="digest-summary">{{ .summary }}</p>{{ else }}<p class="digest-summary note">No summary yet: no abstract was found for this paper.</p>{{ end }}
+	{{- with .result }}<p class="digest-result"><b>Result.</b> {{ . | markdownify }}</p>{{ end }}</details>{{ end }}
 	{{- with .where }}<p class="digest-where">{{ range . }}<span>{{ with .flag }}{{ partial "flag.html" . }} {{ end }}<b>{{ .city }}</b> &middot; {{ .kind }}{{ with .pos }} {{ . }}{{ end }}{{ with .room }}, {{ . }}{{ end }} &middot; {{ .when }} ({{ .zone }})</span>{{ end }}</p>{{ end }}
 </li>
