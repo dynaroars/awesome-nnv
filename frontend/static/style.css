@@ -1006,6 +1006,9 @@ tr.flt, li.flt { display: none ; }
     :root:not([data-theme="light"]) .chart.pie .pie-g15 .slice { fill: #eb6263 ; }
 }
 .digest-topic { margin: 1.4em 0 ; }
+.digest-groups { margin: 1.4em 0 1.8em ; }
+.digest-group-table { width: 100% ; max-width: 52rem ; margin: 0.5em 0 0.4em ; }
+.digest-group-table .group-home { display: inline ; margin-left: 0.25em ; }
 .digest-charts { margin: 0.6em 0 1.4em ; }
 .digest-charts figure { background: var(--surface) ; border: 1px solid var(--line) ; border-radius: var(--radius) ; padding: 0.8em 1em ; box-shadow: var(--shadow) ; }
 .chart.scale .scale-hit { fill: transparent ; }
@@ -1029,6 +1032,7 @@ tr.flt, li.flt { display: none ; }
 .digest-tldr { margin: 0.3em 0 0.5em ; max-width: 48rem ; }
 .digest-more > summary { cursor: pointer ; color: var(--hi) ; }
 .digest-more[open] > summary { margin-bottom: 0.6em ; }
+.newcomer { display: inline-block ; width: 0.75em ; height: 1em ; vertical-align: -0.14em ; margin-left: 0.3em ; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 26'%3E%3Cpath d='M1 1 L10 7 L10 25 L1 19 Z' fill='%23f5c400' stroke='%23ffffff' stroke-width='1.2'/%3E%3Cpath d='M19 1 L10 7 L10 25 L19 19 Z' fill='%2321a052' stroke='%23ffffff' stroke-width='1.2'/%3E%3C/svg%3E") no-repeat center / contain ; }
 .digest-detail { margin-top: 0.25em ; }
 .digest-detail > summary { cursor: pointer ; color: var(--hi) ; font-size: 0.9em ; width: fit-content ; }
 .digest-detail[open] > summary { margin-bottom: 0.2em ; }

@@ -7,7 +7,7 @@
 {{- with $m.intro }}<p class="digest-intro">{{ . }}</p>{{ end }}
 <p>{{ $m.count }} NNV paper{{ if ne (int $m.count) 1 }}s{{ end }} {{ if eq (int $m.by_conf) (int $m.count) }}listed{{ else }}accepted{{ end }} in {{ $m.label }}, at {{ delimit $m.venues ", " " and " }}.{{ with $m.by_conf }} {{ if eq (int .) (int $m.count) }}{{ if eq (int .) 1 }}It is{{ else }}They are{{ end }}{{ else }}{{ . }} of them {{ if eq (int .) 1 }}is{{ else }}are{{ end }}{{ end }} placed by conference date, as the notification date is not recorded.{{ end }}</p>
 {{- if $m.areas }}
-<p class="note">Grouped by topic, {{ if $m.scored }}topics and papers ordered by average review score, highest first{{ else }}largest topic first{{ end }}. Open a topic to read its papers.</p>
+<p class="note">Grouped by topic, {{ if $m.scored }}topics and papers ordered by average review score, highest first{{ else }}largest topic first{{ end }}. Open a topic to read its papers.{{ if where $m.papers "newcomer" true }} <span class="newcomer" aria-hidden="true"></span> marks a paper whose authors are all appearing in the tracked NNV papers for the first time.{{ end }}</p>
 {{- if $m.scale_chart }}
 <div class="fig-row digest-charts">
 <figure>
@@ -22,6 +22,27 @@
 {{- else }}
 {{ $m.pie | safeHTML }}
 {{- end }}
+{{- with $m.group_summary }}{{- if .rows }}
+<section class="digest-groups">
+<h2 class="digest-venue">Groups <span class="note">{{ len .rows }} group{{ if ne (len .rows) 1 }}s{{ end }}</span></h2>
+<div class="scroll">
+<table class="digest-group-table">
+<thead><tr><th class="l">Group</th><th title="Fractional paper count: each paper contributes (group authors / total authors) to the group">Papers</th><th>Avg. score</th><th class="l">Accepted papers</th></tr></thead>
+<tbody>
+{{- range .rows }}
+<tr>
+<td class="l"><a href="{{ printf "groups/%s/" .slug | relURL }}" title="{{ .name }}">{{ .label }}</a>{{ with .logo }} <img class="mini" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}{{ with .country }} <span class="group-home">{{ partial "flag.html" . }}</span>{{ end }}</td>
+<td class="total" title="{{ .count }} paper{{ if ne (int .count) 1 }}s{{ end }}">{{ printf "%.2f" .share }}</td>
+<td class="score">{{ if ne .mean nil }}{{ printf "%.2f" .mean }}{{ else }}&ndash;{{ end }}</td>
+<td class="l wrap-cell">{{ range $k, $p := .papers }}{{ if $k }}, {{ end }}<a href="#{{ $p.id }}" title="{{ $p.title }}{{ with $p.mean }} (avg {{ printf "%.2f" . }}){{ end }}">{{ $p.short }}</a>{{ end }}</td>
+</tr>
+{{- end }}
+</tbody>
+</table>
+</div>
+<p class="note">Sorted by fractional papers (sum of group authors / total authors per paper), then average review score. Covers the {{ .matched }} paper{{ if ne (int .matched) 1 }}s{{ end }} with a listed group{{ if gt (int .unlisted) 0 }}; {{ .unlisted }} paper{{ if ne (int .unlisted) 1 }}s have{{ else }} has{{ end }} authors not yet on the roster{{ end }}{{ if gt (int .anon) 0 }} and {{ .anon }} {{ if ne (int .anon) 1 }}are{{ else }}is{{ end }} still anonymous on OpenReview{{ end }}.</p>
+</section>
+{{- end }}{{- end }}
 {{- range $m.areas }}
 <section class="digest-topic">
 <h2 class="digest-venue"><a href="{{ printf "areas/%s/" .key | relURL }}">{{ .name }}</a> <span class="note">{{ len .papers }} paper{{ if ne (len .papers) 1 }}s{{ end }}</span></h2>

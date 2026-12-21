@@ -172,6 +172,56 @@ class AutoUpdateTest(unittest.TestCase):
         self.assertNotIn(("iclr", 2026), conference_windows(datetime.date(2026, 6, 1)))
 
 
+class NewcomerTest(unittest.TestCase):
+    def paper(self, key, year, date, authors):
+        return {"key": key, "year": year, "date": date, "authors": authors}
+
+    def author(self, name, slug="", pid=""):
+        return {"name": name, "slug": slug, "pid": pid}
+
+    def test_mark_newcomers(self):
+        papers = [
+            self.paper("old", 2017, "2017-07", [self.author("Ann Lee", "ann", "p/1")]),
+            self.paper("debut", 2020, "2020-06", [self.author("Bob Ray", "bob", "p/2"), self.author("Cy Moe", "", "p/3")]),
+            self.paper("repeat", 2021, "2021-06", [self.author("Bob Ray", "bob", "p/2"), self.author("Di Fox", "", "p/4")]),
+            self.paper("by_pid", 2022, "2022-06", [self.author("Cy Moe", "", "p/3")]),
+            self.paper("by_name", 2023, "2023-06", [self.author("Di Fox")]),
+            self.paper("anon", 2024, "2024-06", []),
+            self.paper("same_month", 2025, "2025-06", [self.author("Eve Roe", "", "p/5")]),
+            self.paper("same_month_b", 2025, "2025-06", [self.author("Eve Roe", "", "p/5")]),
+        ]
+        build_site_data.mark_newcomers(papers, {})
+        got = {p["key"]: p["newcomer"] for p in papers}
+        self.assertEqual(got, {"old": False, "debut": True, "repeat": False, "by_pid": False, "by_name": False,
+                               "anon": False, "same_month": True, "same_month_b": True})
+
+
+class GroupSummaryTest(unittest.TestCase):
+    def test_group_summary(self):
+        import digest
+        people = [{"slug": s, "group": g} for s, g in (("a1", "ga"), ("a2", "ga"), ("b1", "gb"), ("c1", "gc"), ("d1", "gd"))]
+        groups = [{"slug": g, "label": g.upper(), "name": g.upper()} for g in ("ga", "gb", "gc", "gd")]
+        au = lambda *slugs: [{"slug": s, "name": s} for s in slugs]
+        items = [
+            {"id": "p1", "title": "P1", "authors": au("a1"), "mean": 2.0},
+            {"id": "p2", "title": "P2", "authors": au("a2"), "mean": 3.0},
+            {"id": "p3", "title": "P3", "authors": au("b1", "x9"), "mean": 4.0},
+            {"id": "p4", "title": "P4", "authors": au("c1"), "mean": 4.0},
+            {"id": "p5", "title": "P5", "authors": au("d1", "b1"), "mean": 1.0},
+            {"id": "p6", "title": "P6", "authors": au("x1")},
+            {"id": "p7", "title": "P7", "authors": []},
+        ]
+        out = digest.group_summary(items, people, groups)
+        self.assertEqual([r["slug"] for r in out["rows"]], ["ga", "gc", "gb", "gd"])
+        self.assertEqual([r["count"] for r in out["rows"]], [2, 1, 2, 1])
+        self.assertEqual([r["share"] for r in out["rows"]], [2.0, 1.0, 1.0, 0.5])
+        self.assertEqual(out["rows"][0]["mean"], 2.5)
+        self.assertEqual(out["rows"][2]["mean"], 2.5)
+        self.assertEqual((out["matched"], out["unlisted"], out["anon"]), (5, 1, 1))
+        self.assertIn("p5", [p["id"] for r in out["rows"] if r["slug"] == "gd" for p in r["papers"]])
+        self.assertIn("p5", [p["id"] for r in out["rows"] if r["slug"] == "gb" for p in r["papers"]])
+
+
 class IclrMatchTest(unittest.TestCase):
     def test_preprint_matches_renamed_submission(self):
         from fetch_iclr import fuzzy

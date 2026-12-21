@@ -104,7 +104,7 @@ def nnv_papers(topics, by_pid, by_name):
         authors = []
         for a in p["authors"]:
             slug = by_pid.get(a["pid"]) if a.get("pid") else by_name.get(norm_name(a["name"]))
-            authors.append({"name": a["name"], "slug": slug or "", "inst": a.get("inst") or []})
+            authors.append({"name": a["name"], "slug": slug or "", "pid": a.get("pid") or "", "inst": a.get("inst") or []})
         out.append({**p, **t, "authors": authors, "url": p.get("url") or paper_url(p),
                     "citations": cites[p["key"]]["citations"] if p["key"] in cites else None,
                     "arxiv": cites.get(p["key"], {}).get("arxiv", "") or ax.get(p["key"], ""),
@@ -144,8 +144,45 @@ def geomean(values):
     return round(math.prod(v + 1 for v in values) ** (1 / len(values)), 3)
 
 
+def mark_newcomers(papers, acc):
+    ym_of = lambda p: (acc.get(p["key"]) or f"{p['date']}-01")[:7]
+    first_slug, first_pid, first_name, first_nopid = {}, {}, {}, {}
+    for p in papers:
+        ym = ym_of(p)
+        for a in p["authors"]:
+            s, pid, nm = a.get("slug") or "", a.get("pid") or "", norm_name(a["name"])
+            if s and (s not in first_slug or ym < first_slug[s]):
+                first_slug[s] = ym
+            if pid and (pid not in first_pid or ym < first_pid[pid]):
+                first_pid[pid] = ym
+            if nm and (nm not in first_name or ym < first_name[nm]):
+                first_name[nm] = ym
+            if nm and not pid and (nm not in first_nopid or ym < first_nopid[nm]):
+                first_nopid[nm] = ym
+    for p in papers:
+        if not p["authors"] or p["year"] <= FIRST_YEAR:
+            p["newcomer"] = False
+            continue
+        ym = ym_of(p)
+        ok = True
+        for a in p["authors"]:
+            s, pid, nm = a.get("slug") or "", a.get("pid") or "", norm_name(a["name"])
+            if s:
+                if first_slug[s] < ym:
+                    ok = False
+                    break
+            elif pid:
+                if first_pid[pid] < ym or first_nopid.get(nm, "9999-99") < ym:
+                    ok = False
+                    break
+            elif nm and first_name[nm] < ym:
+                ok = False
+                break
+        p["newcomer"] = ok
+
+
 def paper_entry(p, names):
-    return {"id": p["id"], "key": p["key"], "date": p["date"], "venue": p["venue"], "venue_name": VENUE_NAME[p["venue"]], "year": p["year"],
+    return {"newcomer": bool(p.get("newcomer")), "id": p["id"], "key": p["key"], "date": p["date"], "venue": p["venue"], "venue_name": VENUE_NAME[p["venue"]], "year": p["year"],
             "field": FIELD_OF[p["venue"]], "title": display_title(p["title"]), "url": p["url"], "citations": p["citations"],
             "arxiv": p["arxiv"], "source": p["source"], "unofficial": bool(p.get("unofficial")), "issue": p.get("issue", ""),
             "area": p["area"],
@@ -664,6 +701,7 @@ def main():
                 coverage[venue][y] = c
     ALL[:] = papers
     acc = digest.accepted(papers)
+    mark_newcomers(papers, acc)
     for p in papers:
         d = acc.get(p["key"]) or f"{p['date']}-01"
         p["recent"], p["five"] = d >= RECENT_FROM, d >= FIVE_FROM

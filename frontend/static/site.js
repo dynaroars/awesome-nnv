@@ -910,7 +910,7 @@ document.addEventListener("click", function (e) {
 	open(location.hash);
 	window.addEventListener("hashchange", function () { open(location.hash); });
 	document.addEventListener("click", function (e) {
-		var a = e.target.closest && e.target.closest("a.scale-item");
+		var a = e.target.closest && e.target.closest("a.scale-item, .digest-groups a[href^='#']");
 		if (a) open(a.getAttribute("href"));
 	});
 	document.querySelectorAll(".digest-charts").forEach(function (box) {

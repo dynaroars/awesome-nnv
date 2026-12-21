@@ -1,4 +1,4 @@
 ---
-title: "Henzinger group"
+title: "Henzinger & Lampert"
 key: "ista"
 ---

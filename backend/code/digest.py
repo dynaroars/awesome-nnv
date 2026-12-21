@@ -239,9 +239,56 @@ def accepted(papers, today=None):
     return out
 
 
+def group_summary(items, researchers, groups):
+    rgroup = {r["slug"]: r.get("group") or "" for r in researchers}
+    ginfo = {g["slug"]: g for g in groups}
+    by_g, matched, unlisted, anon = {}, 0, 0, 0
+    for e in items:
+        auths = e.get("authors") or []
+        if not auths:
+            anon += 1
+            continue
+        gs = {}
+        for a in auths:
+            g = rgroup.get(a.get("slug") or "", "")
+            if g and g in ginfo:
+                gs[g] = gs.get(g, 0) + 1
+        if not gs:
+            unlisted += 1
+            continue
+        matched += 1
+        n = len(auths)
+        for g, c in gs.items():
+            by_g.setdefault(g, {"papers": [], "share": 0.0})
+            by_g[g]["papers"].append(e)
+            by_g[g]["share"] += c / n
+    rows = []
+    for slug, v in by_g.items():
+        ps = sorted(v["papers"], key=lambda e: (-(e.get("mean") or 0), e["title"].lower()))
+        ms = [e["mean"] for e in ps if "mean" in e]
+        mean_s = round(sum(ms) / len(ms), 2) if ms else None
+        info = ginfo[slug]
+        rows.append({
+            "slug": slug,
+            "label": info.get("label") or info.get("name") or slug,
+            "name": info.get("name") or slug,
+            "logo": info.get("logo") or "",
+            "country": info.get("institution_country") or "",
+            "institution": info.get("institution") or "",
+            "count": len(ps),
+            "mean": mean_s,
+            "share": round(v["share"], 4),
+            "papers": [{"id": e["id"], "short": e.get("short") or e["title"], "title": e["title"], "mean": e.get("mean")} for e in ps],
+        })
+    rows.sort(key=lambda r: (-r["share"], -(r["mean"] or 0), -r["count"], r["label"].lower()))
+    return {"rows": rows, "matched": matched, "unlisted": unlisted, "anon": anon}
+
+
 def build(papers, warn=lambda text: None, today=None):
     """digest.json: the months (newest first) with their papers, and the in-scope papers without an acceptance date."""
     today = today or datetime.date.today()
+    researchers = read_json(FRONTEND / "data" / "researchers.json", [])
+    groups_data = read_json(FRONTEND / "data" / "groups.json", [])
     record, cycles, seen = read_record(), notifications(), seen_dates()
     intros = {r["month"]: r for r in read_csv(DIGEST_MONTHS)} if DIGEST_MONTHS.exists() else {}
     topics = read_csv(DIGEST_TOPICS) if DIGEST_TOPICS.exists() else []
@@ -327,7 +374,7 @@ def build(papers, warn=lambda text: None, today=None):
             for e in items:
                 e.pop("where", None)
         intro = intros.get(month, {})
-        out.append({"month": month, "pie": pie, "scored": any("mean" in e for e in items), "scale_chart": sc, "areas": sorted(ar.values(), key=lambda a: (-a["mean"], -len(a["papers"]), a["name"])) if tl else [], "label": month_label(month), "in_progress": month == today.strftime("%Y-%m"),
+        out.append({"month": month, "pie": pie, "group_summary": group_summary(items, researchers, groups_data) if tl and any("mean" in e for e in items) else None, "scored": any("mean" in e for e in items), "scale_chart": sc, "areas": sorted(ar.values(), key=lambda a: (-a["mean"], -len(a["papers"]), a["name"])) if tl else [], "label": month_label(month), "in_progress": month == today.strftime("%Y-%m"),
                     "intro": intro.get("intro", ""), "papers": items, "count": len(items),
                     "by_conf": sum(1 for e in items if e.get("by_conf")),
                     "groups": sorted(gs.values(), key=lambda g: -len(g["papers"])),

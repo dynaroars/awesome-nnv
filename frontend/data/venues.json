@@ -188,6 +188,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "qi2026cert",
     "key": "openreview/KmDPaiwdZh",
     "date": "2026-07",
@@ -230,6 +231,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anani2026certified",
     "key": "openreview/IU0c9sP5b5",
     "date": "2026-07",
@@ -272,6 +274,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "delattre2026certified",
     "key": "openreview/nf7JT1jCSy",
     "date": "2026-07",
@@ -314,6 +317,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "gosch2026certifying",
     "key": "openreview/kQuvO5gaNr",
     "date": "2026-07",
@@ -357,6 +361,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shen2026credit",
     "key": "openreview/DQKoxCegwH",
     "date": "2026-07",
@@ -399,6 +404,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "dhar2026does",
     "key": "openreview/Alelgxnwgs",
     "date": "2026-07",
@@ -505,6 +511,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zargarbashi2026front",
     "key": "openreview/OfXpAituJ9",
     "date": "2026-07",
@@ -539,6 +546,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhang2026higher",
     "key": "openreview/u96qokgpPR",
     "date": "2026-07",
@@ -569,6 +577,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhou2026neural",
     "key": "openreview/mJEVzcuDNF",
     "date": "2026-07",
@@ -603,6 +612,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "taheri2026probabilistic",
     "key": "openreview/itrFag3Z9v",
     "date": "2026-07",
@@ -633,6 +643,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "kaulen2026rethinking",
     "key": "openreview/XoaS2r1ezP",
     "date": "2026-07",
@@ -667,6 +678,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yang2026semantic",
     "key": "openreview/OXjToUQDz1",
     "date": "2026-07",
@@ -722,6 +734,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "boetius2026verified",
     "key": "openreview/48c42LVtLx",
     "date": "2026-07",
@@ -769,6 +782,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "sun2025average",
     "key": "conf/icml/SunMMV25",
     "date": "2025-07",
@@ -807,6 +821,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "azzolin2025beyond",
     "key": "conf/icml/AzzolinMPT25",
     "date": "2025-07",
@@ -850,6 +865,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wicker2025certification",
     "key": "conf/icml/WickerSSJMMWT25",
     "date": "2025-07",
@@ -904,6 +920,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "mao2025ctbench",
     "key": "conf/icml/MaoBV25",
     "date": "2025-07",
@@ -943,6 +960,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "massena2025efficient",
     "key": "conf/icml/MassenaABMFSG25",
     "date": "2025-07",
@@ -998,6 +1016,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "lai2025enhancing",
     "key": "conf/icml/LaiHKC25",
     "date": "2025-07",
@@ -1036,6 +1055,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "kofnov2025exact",
     "key": "conf/icml/KofnovKBB25",
     "date": "2025-07",
@@ -1079,6 +1099,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bassan2025explaining",
     "key": "conf/icml/BassanELAK25",
     "date": "2025-07",
@@ -1121,6 +1142,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "chehade2025levis",
     "key": "conf/icml/ChehadeLBBKZ25",
     "date": "2025-07",
@@ -1167,6 +1189,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "szasz2025no",
     "key": "conf/icml/SzaszBJ25",
     "date": "2025-07",
@@ -1206,6 +1229,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "anani2025pixel",
     "key": "conf/icml/Anani0FS25",
     "date": "2025-07",
@@ -1244,6 +1268,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "blohm2025probably",
     "key": "conf/icml/BlohmI0M25",
     "date": "2025-07",
@@ -1287,6 +1312,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "xin2025provably",
     "key": "conf/icml/XinC0025",
     "date": "2025-07",
@@ -1325,6 +1351,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chiu2025sdp",
     "key": "conf/icml/ChiuCZZ25",
     "date": "2025-07",
@@ -1363,6 +1390,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "boetius2025solving",
     "key": "conf/icml/BoetiusLS25",
     "date": "2025-07",
@@ -1402,6 +1430,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anani2024adaptive",
     "key": "conf/icml/Anani0SF24",
     "date": "2024-07",
@@ -1445,6 +1474,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "sun2024breaking",
     "key": "conf/icml/SunGW24",
     "date": "2024-07",
@@ -1484,6 +1514,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kang2024c",
     "key": "conf/icml/KangGYS024",
     "date": "2024-07",
@@ -1535,6 +1566,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kang2024certifiably",
     "key": "conf/icml/KangL0X024",
     "date": "2024-07",
@@ -1577,6 +1609,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lai2024collective",
     "key": "conf/icml/LaiPCY024",
     "date": "2024-07",
@@ -1628,6 +1661,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "entesari2024compositional",
     "key": "conf/icml/EntesariSF24",
     "date": "2024-07",
@@ -1662,6 +1696,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shu2024effects",
     "key": "conf/icml/ShuXWCCX0024",
     "date": "2024-07",
@@ -1716,6 +1751,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "eiras2024efficient",
     "key": "conf/icml/EirasBBD0K24",
     "date": "2024-07",
@@ -1762,6 +1798,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "yadav2024fairproof",
     "key": "conf/icml/Yadav0BC24",
     "date": "2024-07",
@@ -1800,6 +1837,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "havens2024fine",
     "key": "conf/icml/HavensAZ024",
     "date": "2024-07",
@@ -1843,6 +1881,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bassan2024local",
     "key": "conf/icml/BassanAK24",
     "date": "2024-07",
@@ -1877,6 +1916,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "yang2024lyapunov",
     "key": "conf/icml/YangDSHT024",
     "date": "2024-07",
@@ -1923,6 +1963,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "meng2024physics",
     "key": "conf/icml/MengZMFS024",
     "date": "2024-07",
@@ -1969,6 +2010,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "banerjee2024relational",
     "key": "conf/icml/Banerjee024",
     "date": "2024-07",
@@ -2004,6 +2046,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zargarbashi2024robust",
     "key": "conf/icml/ZargarbashiAB24",
     "date": "2024-07",
@@ -2038,6 +2081,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hojny2024verifying",
     "key": "conf/icml/HojnyZCM24",
     "date": "2024-07",
@@ -2081,6 +2125,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "baninajjar2024vnn",
     "key": "conf/icml/BaninajjarRA24",
     "date": "2024-07",
@@ -2115,6 +2160,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "boetius2023robust",
     "key": "conf/icml/BoetiusLS23",
     "date": "2023-07",
@@ -2149,6 +2195,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "adams2023bnn",
     "key": "conf/icml/AdamsPLL23",
     "date": "2023-07",
@@ -2187,6 +2234,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "petrov2023certifying",
     "key": "conf/icml/PetrovESTB23",
     "date": "2023-07",
@@ -2234,6 +2282,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ren2023dimension",
     "key": "conf/icml/00010JL023",
     "date": "2023-07",
@@ -2276,6 +2325,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "wang2023direct",
     "key": "conf/icml/WangM23",
     "date": "2023-07",
@@ -2306,6 +2356,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": false,
     "id": "delattre2023efficient",
     "key": "conf/icml/DelattreBAA23",
     "date": "2023-07",
@@ -2344,6 +2395,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jovanovic2023fare",
     "key": "conf/icml/0001BDV23",
     "date": "2023-07",
@@ -2382,6 +2434,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "voracek2023improving",
     "key": "conf/icml/Voracek023",
     "date": "2023-07",
@@ -2412,6 +2465,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bethune2023robust",
     "key": "conf/icml/BethuneNCBSVT23",
     "date": "2023-07",
@@ -2462,6 +2516,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "rezaei2023run",
     "key": "conf/icml/RezaeiBCF23",
     "date": "2023-07",
@@ -2500,6 +2555,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chiu2023tight",
     "key": "conf/icml/ChiuZ23",
     "date": "2023-07",
@@ -2530,6 +2586,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "meunier2022dynamical",
     "key": "conf/icml/MeunierDAA22",
     "date": "2022-07",
@@ -2568,6 +2625,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": true,
     "id": "li2022cerdeq",
     "key": "conf/icml/Li0L22",
     "date": "2022-07",
@@ -2607,6 +2665,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "kou2022certified",
     "key": "conf/icml/KouZW22",
     "date": "2022-07",
@@ -2641,6 +2700,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bansal2022certified",
     "key": "conf/icml/BansalCCJWMDG22",
     "date": "2022-07",
@@ -2695,6 +2755,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhao2022certified",
     "key": "conf/icml/ZhaoMDLDZ22",
     "date": "2022-07",
@@ -2746,6 +2807,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "weber2022certifying",
     "key": "conf/icml/WeberLWZ0022",
     "date": "2022-07",
@@ -2792,6 +2854,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "li2022double",
     "key": "conf/icml/LiZ0L22",
     "date": "2022-07",
@@ -2830,6 +2893,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "hao2022gsmooth",
     "key": "conf/icml/HaoYD0SZ22",
     "date": "2022-07",
@@ -2881,6 +2945,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2022improved",
     "key": "conf/icml/00020F22",
     "date": "2022-07",
@@ -2915,6 +2980,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "jin2022input",
     "key": "conf/icml/JinZZW22",
     "date": "2022-07",
@@ -2958,6 +3024,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "sukenik2022intriguing",
     "key": "conf/icml/SukenikKG22",
     "date": "2022-07",
@@ -2992,6 +3059,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chen2022linearity",
     "key": "conf/icml/ChenZZCLCW22",
     "date": "2022-07",
@@ -3042,6 +3110,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chen2022collective",
     "key": "conf/icml/ChenLLYW22",
     "date": "2022-07",
@@ -3089,6 +3158,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "wu2022retrievalguard",
     "key": "conf/icml/WuZH22",
     "date": "2022-07",
@@ -3128,6 +3198,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "wang2022robustness",
     "key": "conf/icml/Wang022",
     "date": "2022-07",
@@ -3163,6 +3234,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": false,
     "id": "chu2022tpc",
     "key": "conf/icml/ChuLL22",
     "date": "2022-07",
@@ -3202,6 +3274,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xie2021crfl",
     "key": "conf/icml/Xie0CL21",
     "date": "2021-07",
@@ -3240,6 +3313,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "silva2021explanations",
     "key": "conf/icml/0001GCIN21",
     "date": "2021-07",
@@ -3282,6 +3356,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "leino2021globally",
     "key": "conf/icml/LeinoWF21",
     "date": "2021-07",
@@ -3316,6 +3391,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "levine2021improved",
     "key": "conf/icml/0001F21",
     "date": "2021-07",
@@ -3346,6 +3422,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": false,
     "id": "jordan2021provable",
     "key": "conf/icml/JordanD21",
     "date": "2021-07",
@@ -3376,6 +3453,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "fischer2021scalable",
     "key": "conf/icml/FischerBV21",
     "date": "2021-07",
@@ -3415,6 +3493,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "singla2021skew",
     "key": "conf/icml/0002F21",
     "date": "2021-07",
@@ -3445,6 +3524,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2021towards",
     "key": "conf/icml/ZhangCLHW21",
     "date": "2021-07",
@@ -3487,6 +3567,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "ashtiani2020black",
     "key": "conf/icml/AshtianiPU20",
     "date": "2020-07",
@@ -3521,6 +3602,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "rosenfeld2020certified",
     "key": "conf/icml/RosenfeldWRK20",
     "date": "2020-07",
@@ -3559,6 +3641,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kumar2020curse",
     "key": "conf/icml/Kumar0GF20",
     "date": "2020-07",
@@ -3597,6 +3680,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bojchevski2020efficient",
     "key": "conf/icml/BojchevskiKG20",
     "date": "2020-07",
@@ -3636,6 +3720,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "lim2020hierarchical",
     "key": "conf/icml/LimUY20",
     "date": "2020-07",
@@ -3670,6 +3755,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2020neural",
     "key": "conf/icml/WangWD20",
     "date": "2020-07",
@@ -3704,6 +3790,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yang2020randomized",
     "key": "conf/icml/YangDHSR020",
     "date": "2020-07",
@@ -3750,6 +3837,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2020robustness",
     "key": "conf/icml/ZhangAD20",
     "date": "2020-07",
@@ -3789,6 +3877,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "phan2020scalable",
     "key": "conf/icml/PhanTHJSD20",
     "date": "2020-07",
@@ -3835,6 +3924,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "singla2020second",
     "key": "conf/icml/0002F20",
     "date": "2020-07",
@@ -3870,6 +3960,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "cohen2019certified",
     "key": "conf/icml/CohenRK19",
     "date": "2019-07",
@@ -3904,6 +3995,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "liu2019certifying",
     "key": "conf/icml/LiuTC19",
     "date": "2019-07",
@@ -3938,6 +4030,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ko2019popqorn",
     "key": "conf/icml/KoLWDWL19",
     "date": "2019-07",
@@ -3989,6 +4082,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "weng2019proven",
     "key": "conf/icml/WengCNSBOD19",
     "date": "2019-07",
@@ -4044,6 +4138,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "mirman2018differentiable",
     "key": "conf/icml/MirmanGV18",
     "date": "2018-07",
@@ -4083,6 +4178,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "wong2018provable",
     "key": "conf/icml/WongK18",
     "date": "2018-07",
@@ -4118,6 +4214,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "weng2018towards",
     "key": "conf/icml/WengZCSHDBD18",
     "date": "2018-07",
@@ -4314,6 +4411,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "rose2027certified",
     "key": "accepted/iclr2027/acertifiedrobustnessframeworkforbackdoorpoisoningattacksusin",
     "date": "2027-05",
@@ -4344,6 +4442,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anon2027certifying",
     "key": "accepted/iclr2027/certifyingrobustnessbybetting",
     "date": "2027-05",
@@ -4365,6 +4464,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anon2027enabling",
     "key": "accepted/iclr2027/enablingcertifiedrobustnessforllmsatlargeperturbationradiivi",
     "date": "2027-05",
@@ -4386,6 +4486,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shin2027fast",
     "key": "accepted/iclr2027/fastrandomizedsmoothingviarepresentationspacedenoising",
     "date": "2027-05",
@@ -4416,6 +4517,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wooding2027formal",
     "key": "accepted/iclr2027/formalverificationofkolmogorovarnoldnetworks",
     "date": "2027-05",
@@ -4451,6 +4553,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "taheri2027foserl",
     "key": "accepted/iclr2027/foserlformalsequentialrobustnesscertificationforreinforcemen",
     "date": "2027-05",
@@ -4489,6 +4592,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anon2027implicit",
     "key": "accepted/iclr2027/implicitlowranktrainingdynamicsindirectlyparameterizedlipsch",
     "date": "2027-05",
@@ -4515,6 +4619,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anon2027improved",
     "key": "accepted/iclr2027/improvedcertifiedrobustnessandadversarialattacksforrateencod",
     "date": "2027-05",
@@ -4541,6 +4646,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "das2027parameterized",
     "key": "accepted/iclr2027/parameterizedcomplexityoflplipschitzconstantsforinputconvexn",
     "date": "2027-05",
@@ -4599,6 +4705,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "niazi2027randomized",
     "key": "accepted/iclr2027/randomizedmanifoldsmoothingforformalrobustnesstosemantically",
     "date": "2027-05",
@@ -4642,6 +4749,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anon2027real",
     "key": "accepted/iclr2027/realtimecertificationofrobustnessforaednnswiththediffmilpmod",
     "date": "2027-05",
@@ -4668,6 +4776,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anon2027scalip",
     "key": "accepted/iclr2027/scalipbridgingthescalabilitytightnessgapinlipschitzestimatio",
     "date": "2027-05",
@@ -4689,6 +4798,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chiu2027semidefinite",
     "key": "accepted/iclr2027/semidefiniteboundpropagationforneuralnetworkverificationwith",
     "date": "2027-05",
@@ -4727,6 +4837,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anon2027sl",
     "key": "accepted/iclr2027/slsdpascalablelayerbylayersdpapproachforrobustnessanalysisof",
     "date": "2027-05",
@@ -4748,6 +4859,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anon2027towards",
     "key": "accepted/iclr2027/towardsrobustreasoningtrajectoriescertifyingchainofthoughtpr",
     "date": "2027-05",
@@ -4774,6 +4886,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "boetius2027towards",
     "key": "accepted/iclr2027/towardstractableprovablyexactshapleyinteractionsandbeyondinn",
     "date": "2027-05",
@@ -4829,6 +4942,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "duong2027towards",
     "key": "accepted/iclr2027/towardsverifyingneuralnetworksagainstmultiparameterbitflippe",
     "date": "2027-05",
@@ -4867,6 +4981,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "fingerhut2027training",
     "key": "accepted/iclr2027/trainingmixedmonotoneneuralnetworksforverificationwithoutset",
     "date": "2027-05",
@@ -4906,6 +5021,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kresse2027verification",
     "key": "accepted/iclr2027/verificationguidedsafetyrepairoflearnedcontrollers",
     "date": "2027-05",
@@ -4957,6 +5073,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "duong2027zonogpt",
     "key": "accepted/iclr2027/zonogpttowardsanabstractdomainforverifyinglargegptmodels",
     "date": "2027-05",
@@ -4996,6 +5113,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anon2027zubov",
     "key": "accepted/iclr2027/zubovnetanchoredneuralnetworksforlearningmaximallyapunovfunc",
     "date": "2027-05",
@@ -5017,6 +5135,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "dhar2026certified",
     "key": "conf/iclr/DharXPHASZZ26",
     "date": "2026-04",
@@ -5076,6 +5195,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "liu2026certifying",
     "key": "conf/iclr/LiuYLCZ26",
     "date": "2026-04",
@@ -5127,6 +5247,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "sun2026dual",
     "key": "conf/iclr/SunMV26",
     "date": "2026-04",
@@ -5161,6 +5282,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2026ensembleshap",
     "key": "conf/iclr/WangJ26",
     "date": "2026-04",
@@ -5196,6 +5318,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "mao2026expressiveness",
     "key": "conf/iclr/MaoZV26",
     "date": "2026-04",
@@ -5230,6 +5353,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "boumazouza2026fame",
     "key": "conf/iclr/BoumazouzaEDBK26",
     "date": "2026-04",
@@ -5272,6 +5396,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hadad2026formal",
     "key": "conf/iclr/HadadKB26",
     "date": "2026-04",
@@ -5306,6 +5431,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2026how",
     "key": "conf/iclr/WangCHRGS26",
     "date": "2026-04",
@@ -5361,6 +5487,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hu2026lipnext",
     "key": "conf/iclr/HuHF26",
     "date": "2026-04",
@@ -5395,6 +5522,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "koller2026out",
     "key": "conf/iclr/KollerLA26",
     "date": "2026-04",
@@ -5429,6 +5557,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "froese2026parameterized",
     "key": "conf/iclr/FroeseGHS26",
     "date": "2026-04",
@@ -5472,6 +5601,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bassan2026provably",
     "key": "conf/iclr/BassanELSKAK26",
     "date": "2026-04",
@@ -5522,6 +5652,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bassan2026unifying",
     "key": "conf/iclr/BassanHK26",
     "date": "2026-04",
@@ -5556,6 +5687,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "rocamora2025certified",
     "key": "conf/iclr/Abad-Rocamora0C25",
     "date": "2025-05",
@@ -5599,6 +5731,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chaudhary2025certifying",
     "key": "conf/iclr/ChaudharyH0Z0025",
     "date": "2025-05",
@@ -5654,6 +5787,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "he2025certifying",
     "key": "conf/iclr/HeYZ0HY025",
     "date": "2025-05",
@@ -5709,6 +5843,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "sabanayagam2025exact",
     "key": "conf/iclr/SabanayagamGGG25",
     "date": "2025-05",
@@ -5752,6 +5887,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "liu2025multi",
     "key": "conf/iclr/LiuCMER25",
     "date": "2025-05",
@@ -5794,6 +5930,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "scholten2025provably",
     "key": "conf/iclr/ScholtenG25",
     "date": "2025-05",
@@ -5824,6 +5961,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "li2025provably",
     "key": "conf/iclr/LiPD0W25",
     "date": "2025-05",
@@ -5875,6 +6013,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zargarbashi2025robust",
     "key": "conf/iclr/ZargarbashiB25",
     "date": "2025-05",
@@ -5905,6 +6044,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lei2025robust",
     "key": "conf/iclr/LeiBWCXBR0A25",
     "date": "2025-05",
@@ -5963,6 +6103,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "emde2025shh",
     "key": "conf/iclr/EmdePAKRL0B25",
     "date": "2025-05",
@@ -6026,6 +6167,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xu2025support",
     "key": "conf/iclr/XuBV025",
     "date": "2025-05",
@@ -6069,6 +6211,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "wu2025towards",
     "key": "conf/iclr/WuJDG25",
     "date": "2025-05",
@@ -6107,6 +6250,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "emde2025towards",
     "key": "conf/iclr/EmdePL0B25",
     "date": "2025-05",
@@ -6154,6 +6298,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "salzer2025transformer",
     "key": "conf/iclr/SalzerAL25",
     "date": "2025-05",
@@ -6193,6 +6338,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yang2025verifying",
     "key": "conf/iclr/YangELMZ25",
     "date": "2025-05",
@@ -6240,6 +6386,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hu2024recipe",
     "key": "conf/iclr/HuLWF24",
     "date": "2024-05",
@@ -6278,6 +6425,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "mukhoty2024certified",
     "key": "conf/iclr/MukhotyAMX024",
     "date": "2024-05",
@@ -6325,6 +6473,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kang2024colep",
     "key": "conf/iclr/KangGL024",
     "date": "2024-05",
@@ -6368,6 +6517,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "saha2024drsm",
     "key": "conf/iclr/Saha0KFD24",
     "date": "2024-05",
@@ -6415,6 +6565,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "palma2024expressive",
     "key": "conf/iclr/PalmaBDKSL24",
     "date": "2024-05",
@@ -6461,6 +6612,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "baader2024expressivity",
     "key": "conf/iclr/BaaderMMV24",
     "date": "2024-05",
@@ -6504,6 +6656,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xia2024gnncert",
     "key": "conf/iclr/XiaYWJ24",
     "date": "2024-05",
@@ -6551,6 +6704,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": false,
     "id": "ugare2024incremental",
     "key": "conf/iclr/UgareSB0M24",
     "date": "2024-05",
@@ -6593,6 +6747,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "banerjee2024interpreting",
     "key": "conf/iclr/BanerjeeS024",
     "date": "2024-05",
@@ -6632,6 +6787,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ghazanfari2024lipsim",
     "key": "conf/iclr/GhazanfariAKKG24",
     "date": "2024-05",
@@ -6679,6 +6835,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "xia2024mitigating",
     "key": "conf/iclr/XiaY0D24",
     "date": "2024-05",
@@ -6717,6 +6874,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "pauli2024novel",
     "key": "conf/iclr/PauliHAGKA024",
     "date": "2024-05",
@@ -6767,6 +6925,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2024scalability",
     "key": "conf/iclr/Wang0HAZCJ24",
     "date": "2024-05",
@@ -6817,6 +6976,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yan2024provably",
     "key": "conf/iclr/YanRW24",
     "date": "2024-05",
@@ -6851,6 +7011,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "delattre2024lipschitz",
     "key": "conf/iclr/DelattreABA24",
     "date": "2024-05",
@@ -6894,6 +7055,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "mao2024understanding",
     "key": "conf/iclr/MaoM0V24",
     "date": "2024-05",
@@ -6932,6 +7094,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "carlini2023certified",
     "key": "conf/iclr/CarliniTDRSK23",
     "date": "2023-05",
@@ -6978,6 +7141,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "araujo2023unified",
     "key": "conf/iclr/AraujoHDA023",
     "date": "2023-05",
@@ -7020,6 +7184,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": false,
     "id": "sun2023certifiably",
     "key": "conf/iclr/SunZHLFGH23",
     "date": "2023-05",
@@ -7070,6 +7235,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yatsura2023certified",
     "key": "conf/iclr/YatsuraSH0M23",
     "date": "2023-05",
@@ -7125,6 +7291,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "muller2023certified",
     "key": "conf/iclr/MullerE0V23",
     "date": "2023-05",
@@ -7163,6 +7330,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": false,
     "id": "wu2023denoising",
     "key": "conf/iclr/WuYGZ0H23",
     "date": "2023-05",
@@ -7214,6 +7382,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xiao2023densepure",
     "key": "conf/iclr/XiaoCJWNLA0S23",
     "date": "2023-05",
@@ -7272,6 +7441,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zeqiri2023efficient",
     "key": "conf/iclr/ZeqiriM0V23",
     "date": "2023-05",
@@ -7319,6 +7489,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "salzer2023fundamental",
     "key": "conf/iclr/SalzerL23",
     "date": "2023-05",
@@ -7354,6 +7525,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "schuchardt2023localized",
     "key": "conf/iclr/SchuchardtWBG23",
     "date": "2023-05",
@@ -7392,6 +7564,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": false,
     "id": "mangal2023perils",
     "key": "conf/iclr/MangalWZLPF23",
     "date": "2023-05",
@@ -7438,6 +7611,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yang2023provable",
     "key": "conf/iclr/YangLM023",
     "date": "2023-05",
@@ -7481,6 +7655,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": false,
     "id": "kumar2023provable",
     "key": "conf/iclr/Kumar0GF23",
     "date": "2023-05",
@@ -7519,6 +7694,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wicker2023robust",
     "key": "conf/iclr/WickerHCW23",
     "date": "2023-05",
@@ -7562,6 +7738,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "voracek2023sound",
     "key": "conf/iclr/Voracek023",
     "date": "2023-05",
@@ -7597,6 +7774,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zeng2023towards",
     "key": "conf/iclr/ZengS0KLHJ23",
     "date": "2023-05",
@@ -7647,6 +7825,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "delgrange2023wasserstein",
     "key": "conf/iclr/DelgrangeN023",
     "date": "2023-05",
@@ -7681,6 +7860,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "gendler2022adversarially",
     "key": "conf/iclr/GendlerWDR22",
     "date": "2022-04",
@@ -7719,6 +7899,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jia2022almost",
     "key": "conf/iclr/JiaWCLG22",
     "date": "2022-04",
@@ -7761,6 +7942,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "horvath2022boosting",
     "key": "conf/iclr/HorvathM0V22",
     "date": "2022-04",
@@ -7799,6 +7981,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "zhang2022boosting",
     "key": "conf/iclr/ZhangJH022",
     "date": "2022-04",
@@ -7837,6 +8020,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wei2022certified",
     "key": "conf/iclr/WeiK22",
     "date": "2022-04",
@@ -7872,6 +8056,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ferrari2022complete",
     "key": "conf/iclr/FerrariMJV22",
     "date": "2022-04",
@@ -7915,6 +8100,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wu2022copa",
     "key": "conf/iclr/WuL0KKZ022",
     "date": "2022-04",
@@ -7970,6 +8156,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wu2022crop",
     "key": "conf/iclr/WuLHVZ022",
     "date": "2022-04",
@@ -8021,6 +8208,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2022how",
     "key": "conf/iclr/ZhangYJYHC022",
     "date": "2022-04",
@@ -8071,6 +8259,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "singla2022improved",
     "key": "conf/iclr/0002SF22",
     "date": "2022-04",
@@ -8105,6 +8294,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "yang2022certified",
     "key": "conf/iclr/YangLXK0L22",
     "date": "2022-04",
@@ -8156,6 +8346,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2022convergence",
     "key": "conf/iclr/WangSGH22",
     "date": "2022-04",
@@ -8194,6 +8385,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kumar2022policy",
     "key": "conf/iclr/Kumar0F22",
     "date": "2022-04",
@@ -8233,6 +8425,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "dimitrov2022provably",
     "key": "conf/iclr/Dimitrov0GV22",
     "date": "2022-04",
@@ -8271,6 +8464,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "fu2022sound",
     "key": "conf/iclr/FuL22",
     "date": "2022-04",
@@ -8301,6 +8495,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "muller2021certify",
     "key": "conf/iclr/MullerBV21",
     "date": "2021-05",
@@ -8335,6 +8530,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "schuchardt2021collective",
     "key": "conf/iclr/SchuchardtBKG21",
     "date": "2021-05",
@@ -8378,6 +8574,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "levine2021deep",
     "key": "conf/iclr/0001F21",
     "date": "2021-05",
@@ -8408,6 +8605,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "metzen2021efficient",
     "key": "conf/iclr/MetzenY21",
     "date": "2021-05",
@@ -8447,6 +8645,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "donti2021enforcing",
     "key": "conf/iclr/DontiRFK21",
     "date": "2021-05",
@@ -8485,6 +8684,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "pabbaraju2021estimating",
     "key": "conf/iclr/PabbarajuWK21",
     "date": "2021-05",
@@ -8524,6 +8724,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "singla2021fantastic",
     "key": "conf/iclr/0002F21",
     "date": "2021-05",
@@ -8554,6 +8755,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xu2021fast",
     "key": "conf/iclr/XuZ0WJLH21",
     "date": "2021-05",
@@ -8609,6 +8811,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "fromherz2021fast",
     "key": "conf/iclr/FromherzLFPP21",
     "date": "2021-05",
@@ -8651,6 +8854,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": true,
     "id": "zombori2021fooling",
     "key": "conf/iclr/ZomboriBCMJ21",
     "date": "2021-05",
@@ -8693,6 +8897,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "trockman2021orthogonalizing",
     "key": "conf/iclr/TrockmanK21",
     "date": "2021-05",
@@ -8723,6 +8928,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "sheikholeslami2021provably",
     "key": "conf/iclr/SheikholeslamiL21",
     "date": "2021-05",
@@ -8757,6 +8963,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "sahoo2021scaling",
     "key": "conf/iclr/SahooV0S021",
     "date": "2021-05",
@@ -8799,6 +9006,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "palma2021scaling",
     "key": "conf/iclr/PalmaBBTK21",
     "date": "2021-05",
@@ -8841,6 +9049,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "dvijotham2020framework",
     "key": "conf/iclr/DvijothamHBKQGX20",
     "date": "2020-04",
@@ -8899,6 +9108,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "balunovic2020adversarial",
     "key": "conf/iclr/BalunovicV20",
     "date": "2020-04",
@@ -8929,6 +9139,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "chiang2020certified",
     "key": "conf/iclr/ChiangNAZSG20",
     "date": "2020-04",
@@ -8984,6 +9195,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "jia2020certified",
     "key": "conf/iclr/JiaCWG20",
     "date": "2020-04",
@@ -9022,6 +9234,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "narodytska2020search",
     "key": "conf/iclr/NarodytskaZGW20",
     "date": "2020-04",
@@ -9060,6 +9273,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "latorre2020lipschitz",
     "key": "conf/iclr/GomezRC20",
     "date": "2020-04",
@@ -9094,6 +9308,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhai2020macer",
     "key": "conf/iclr/ZhaiDHZGRH020",
     "date": "2020-04",
@@ -9153,6 +9368,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lu2020neural",
     "key": "conf/iclr/LuK20",
     "date": "2020-04",
@@ -9183,6 +9399,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "croce2020provable",
     "key": "conf/iclr/Croce020",
     "date": "2020-04",
@@ -9213,6 +9430,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shi2020robustness",
     "key": "conf/iclr/ShiZCHH20",
     "date": "2020-04",
@@ -9260,6 +9478,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "meinke2020towards",
     "key": "conf/iclr/Meinke020",
     "date": "2020-04",
@@ -9295,6 +9514,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2020towards",
     "key": "conf/iclr/ZhangCXGSLBH20",
     "date": "2020-04",
@@ -9354,6 +9574,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "welbl2020towards",
     "key": "conf/iclr/WelblHSGDSK20",
     "date": "2020-04",
@@ -9413,6 +9634,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "baader2020universal",
     "key": "conf/iclr/BaaderMV20",
     "date": "2020-04",
@@ -9452,6 +9674,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "webb2019statistical",
     "key": "conf/iclr/WebbRTK19",
     "date": "2019-05",
@@ -9490,6 +9713,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "singh2019boosting",
     "key": "conf/iclr/SinghGPV19",
     "date": "2019-05",
@@ -9533,6 +9757,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "tjeng2019evaluating",
     "key": "conf/iclr/TjengXT19",
     "date": "2019-05",
@@ -9567,6 +9792,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "xiao2019training",
     "key": "conf/iclr/XiaoTSM19",
     "date": "2019-05",
@@ -9605,6 +9831,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "qin2019verification",
     "key": "conf/iclr/QinDOBSGUSK19",
     "date": "2019-05",
@@ -9668,6 +9895,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "raghunathan2018certified",
     "key": "conf/iclr/RaghunathanSL18",
     "date": "2018-05",
@@ -9707,6 +9935,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "sinha2018certifying",
     "key": "conf/iclr/SinhaND18",
     "date": "2018-05",
@@ -9883,6 +10112,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "chiu2026affine",
     "key": "openreview/jJKsS0Cmjn",
     "date": "2026-12",
@@ -9921,6 +10151,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhao2026cast",
     "key": "openreview/bmqxbwQYk6",
     "date": "2026-12",
@@ -9976,6 +10207,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "luca2026certification",
     "key": "openreview/hRqL7vRChh",
     "date": "2026-12",
@@ -10011,6 +10243,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhong2026certified",
     "key": "openreview/XhTzs21IA3",
     "date": "2026-12",
@@ -10061,6 +10294,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "cheng2026certified",
     "key": "openreview/tbVIr983oG",
     "date": "2026-12",
@@ -10096,6 +10330,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "figueiredo2026clustered",
     "key": "openreview/OeD82ZRKWm",
     "date": "2026-12",
@@ -10142,6 +10377,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "refaeli2026do",
     "key": "openreview/hOaJ6pyv0j",
     "date": "2026-12",
@@ -10180,6 +10416,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hekal2026end",
     "key": "openreview/SHNolnMBUT",
     "date": "2026-12",
@@ -10218,6 +10455,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lv2026ensuring",
     "key": "openreview/fMUyPAggFz",
     "date": "2026-12",
@@ -10269,6 +10507,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "chen2026flip",
     "key": "openreview/TJXYYcODy8",
     "date": "2026-12",
@@ -10299,6 +10538,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": false,
     "id": "deng2026focusbranch",
     "key": "openreview/VoRt2Q8ngL",
     "date": "2026-12",
@@ -10337,6 +10577,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "cullen2026halt",
     "key": "openreview/1Zs088RXoL",
     "date": "2026-12",
@@ -10371,6 +10612,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "bournez2026iterated",
     "key": "openreview/tnelXgpZB7",
     "date": "2026-12",
@@ -10405,6 +10647,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "delattre2026joint",
     "key": "openreview/RhmrtYOQxz",
     "date": "2026-12",
@@ -10448,6 +10691,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "palma2026learning",
     "key": "openreview/3ccTPcDlNx",
     "date": "2026-12",
@@ -10474,6 +10718,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "wang2026learning",
     "key": "openreview/yy5SiFn9vr",
     "date": "2026-12",
@@ -10516,6 +10761,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "sasaki2026learning",
     "key": "openreview/CENjUqCe8j",
     "date": "2026-12",
@@ -10555,6 +10801,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "cao2026multi",
     "key": "openreview/sAdaZuWvkE",
     "date": "2026-12",
@@ -10585,6 +10832,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "elboher2026pareto",
     "key": "openreview/ZDDAP6WLxi",
     "date": "2026-12",
@@ -10631,6 +10879,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "saxena2026provable",
     "key": "openreview/I4p58bdzvx",
     "date": "2026-12",
@@ -10669,6 +10918,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "yun2026provably",
     "key": "openreview/PHVIRBgte1",
     "date": "2026-12",
@@ -10703,6 +10953,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "alavi2026scalable",
     "key": "openreview/0mIVNtnfDp",
     "date": "2026-12",
@@ -10742,6 +10993,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zargarbashi2026should",
     "key": "openreview/KfO6qMzPTr",
     "date": "2026-12",
@@ -10776,6 +11028,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "gursoy2026sparse",
     "key": "openreview/fO3zFhG0ES",
     "date": "2026-12",
@@ -10806,6 +11059,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "szasz2026towards",
     "key": "openreview/nHbkxmdykn",
     "date": "2026-12",
@@ -10845,6 +11099,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "duong2026verifyingc",
     "key": "openreview/U2N3YhilwS",
     "date": "2026-12",
@@ -10879,6 +11134,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "cullen2026what",
     "key": "openreview/zdRy5kB5qm",
     "date": "2026-12",
@@ -10926,6 +11182,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ji2025abstract",
     "key": "conf/nips/JiLZZM25",
     "date": "2025-12",
@@ -10977,6 +11234,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "huang2025adaptdel",
     "key": "conf/nips/HuangMOR25",
     "date": "2025-12",
@@ -11020,6 +11278,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kang2025c",
     "key": "conf/nips/KangCL25",
     "date": "2025-12",
@@ -11063,6 +11322,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "long2025certifying",
     "key": "conf/nips/LongCA25",
     "date": "2025-12",
@@ -11097,6 +11357,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhou2025clip",
     "key": "conf/nips/ZhouCCHZ25",
     "date": "2025-12",
@@ -11144,6 +11405,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "duong2025compositional",
     "key": "conf/nips/DuongSND25",
     "date": "2025-12",
@@ -11182,6 +11444,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "liu2025fortifying",
     "key": "conf/nips/LiuALE25",
     "date": "2025-12",
@@ -11225,6 +11488,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "duong2025generating",
     "key": "conf/nips/DuongND25",
     "date": "2025-12",
@@ -11259,6 +11523,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lorenz2025mibp",
     "key": "conf/nips/LorenzKF25",
     "date": "2025-12",
@@ -11293,6 +11558,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zargarbashi2025one",
     "key": "conf/nips/ZargarbashiAB25",
     "date": "2025-12",
@@ -11327,6 +11593,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jin2025probabilistic",
     "key": "conf/nips/JinXYGW25",
     "date": "2025-12",
@@ -11374,6 +11641,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "tao2025provable",
     "key": "conf/nips/TaoT25",
     "date": "2025-12",
@@ -11404,6 +11672,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "shen2025reliabilityrag",
     "key": "conf/nips/ShenIWXMK25",
     "date": "2025-12",
@@ -11450,6 +11719,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2025scalable",
     "key": "conf/nips/ZhangKL25",
     "date": "2025-12",
@@ -11489,6 +11759,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hashemi2025scaling",
     "key": "conf/nips/HashemiSOMJ25",
     "date": "2025-12",
@@ -11540,6 +11811,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "morris2025sound",
     "key": "conf/nips/MorrisH25",
     "date": "2025-12",
@@ -11575,6 +11847,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "li2025two",
     "key": "conf/nips/LiZHZ25",
     "date": "2025-12",
@@ -11613,6 +11886,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": true,
     "id": "sun2024achieving",
     "key": "conf/nips/SunMGV24",
     "date": "2024-12",
@@ -11651,6 +11925,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lyu2024adaptive",
     "key": "conf/nips/LyuSSSL24",
     "date": "2024-12",
@@ -11693,6 +11968,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "rekavandi2024certified",
     "key": "conf/nips/RekavandiFOR24",
     "date": "2024-12",
@@ -11731,6 +12007,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "gao2024certified",
     "key": "conf/nips/GaoHXL24",
     "date": "2024-12",
@@ -11774,6 +12051,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "li2024consistency",
     "key": "conf/nips/LiCJWL0X24",
     "date": "2024-12",
@@ -11824,6 +12102,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chen2024diffusion",
     "key": "conf/nips/ChenDSHYSZ24",
     "date": "2024-12",
@@ -11874,6 +12153,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "banerjee2024dynamic",
     "key": "conf/nips/BanerjeeRBD24",
     "date": "2024-12",
@@ -11912,6 +12192,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "xu2024eclipse",
     "key": "conf/nips/XuS24",
     "date": "2024-12",
@@ -11942,6 +12223,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "yang2024fedgmark",
     "key": "conf/nips/YangLHW24",
     "date": "2024-12",
@@ -11985,6 +12267,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "altstidl2024scalability",
     "key": "conf/nips/AltstidlDKEGS24",
     "date": "2024-12",
@@ -12036,6 +12319,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "tao2024provable",
     "key": "conf/nips/TaoT24",
     "date": "2024-12",
@@ -12066,6 +12350,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "teuber2024provably",
     "key": "conf/nips/TeuberMP24",
     "date": "2024-12",
@@ -12100,6 +12385,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "suresh2024relational",
     "key": "conf/nips/SureshB024",
     "date": "2024-12",
@@ -12134,6 +12420,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhou2024scalable",
     "key": "conf/nips/ZhouBH024",
     "date": "2024-12",
@@ -12172,6 +12459,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2024seev",
     "key": "conf/nips/ZhangQG024",
     "date": "2024-12",
@@ -12215,6 +12503,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "voracek2024treatment",
     "key": "conf/nips/Voracek24",
     "date": "2024-12",
@@ -12241,6 +12530,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jeary2024verifiably",
     "key": "conf/nips/JearyKHP24",
     "date": "2024-12",
@@ -12279,6 +12569,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wu2024verified",
     "key": "conf/nips/0001ZV24",
     "date": "2024-12",
@@ -12313,6 +12604,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "schuchardt2023provable",
     "key": "conf/nips/SchuchardtSG23",
     "date": "2023-12",
@@ -12356,6 +12648,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "pfrommer2023asymmetric",
     "key": "conf/nips/PfrommerAPS23",
     "date": "2023-12",
@@ -12394,6 +12687,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "tian2023boosting",
     "key": "conf/nips/TianZ0WC023",
     "date": "2023-12",
@@ -12445,6 +12739,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xiang2023cbd",
     "key": "conf/nips/XiangXL23",
     "date": "2023-12",
@@ -12479,6 +12774,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "lin2023certifiably",
     "key": "conf/nips/LinXDZW23",
     "date": "2023-12",
@@ -12530,6 +12826,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wicker2023certification",
     "key": "conf/nips/WickerPW23",
     "date": "2023-12",
@@ -12564,6 +12861,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "fazlyab2023certified",
     "key": "conf/nips/FazlyabERC23",
     "date": "2023-12",
@@ -12602,6 +12900,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zikelic2023compositional",
     "key": "conf/nips/ZikelicLVCH23",
     "date": "2023-12",
@@ -12644,6 +12943,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "mao2023connecting",
     "key": "conf/nips/MaoM0V23",
     "date": "2023-12",
@@ -12682,6 +12982,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2023exact",
     "key": "conf/nips/Zhang0V023",
     "date": "2023-12",
@@ -12725,6 +13026,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "havens2023exploiting",
     "key": "conf/nips/HavensAGK023",
     "date": "2023-12",
@@ -12772,6 +13074,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "scholten2023hierarchical",
     "key": "conf/nips/ScholtenSBG23",
     "date": "2023-12",
@@ -12810,6 +13113,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jeong2023multi",
     "key": "conf/nips/JeongS23",
     "date": "2023-12",
@@ -12840,6 +13144,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wu2023neural",
     "key": "conf/nips/00010KV23",
     "date": "2023-12",
@@ -12878,6 +13183,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kotha2023provably",
     "key": "conf/nips/KothaBKD023",
     "date": "2023-12",
@@ -12920,6 +13226,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "huang2023rs",
     "key": "conf/nips/HuangMLBOR23",
     "date": "2023-12",
@@ -12975,6 +13282,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xue2023stability",
     "key": "conf/nips/XueA023",
     "date": "2023-12",
@@ -13014,6 +13322,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2023temporal",
     "key": "conf/nips/0002F23",
     "date": "2023-12",
@@ -13044,6 +13353,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ye2023unit",
     "key": "conf/nips/Ye0ZDCWM23",
     "date": "2023-12",
@@ -13103,6 +13413,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hu2023unlocking",
     "key": "conf/nips/HuZWLF23",
     "date": "2023-12",
@@ -13145,6 +13456,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wu2023verix",
     "key": "conf/nips/Wu0B23",
     "date": "2023-12",
@@ -13179,6 +13491,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2022quantitative",
     "key": "conf/nips/WangPJ22",
     "date": "2022-12",
@@ -13213,6 +13526,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "vaishnavi2022accelerating",
     "key": "conf/nips/VaishnaviER22",
     "date": "2022-12",
@@ -13247,6 +13561,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2022bagflip",
     "key": "conf/nips/ZhangAD22",
     "date": "2022-12",
@@ -13281,6 +13596,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jin2022certifying",
     "key": "conf/nips/JinYZ22",
     "date": "2022-12",
@@ -13324,6 +13640,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kang2022certifying",
     "key": "conf/nips/KangLWL0022",
     "date": "2022-12",
@@ -13370,6 +13687,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "liu2022copur",
     "key": "conf/nips/LiuXK022",
     "date": "2022-12",
@@ -13408,6 +13726,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "cullen2022double",
     "key": "conf/nips/CullenMLER22",
     "date": "2022-12",
@@ -13450,6 +13769,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shi2022efficiently",
     "key": "conf/nips/ShiW0KH22",
     "date": "2022-12",
@@ -13492,6 +13812,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2022general",
     "key": "conf/nips/ZhangWXLLJHK22",
     "date": "2022-12",
@@ -13551,6 +13872,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "singla2022improvedb",
     "key": "conf/nips/0002F22",
     "date": "2022-12",
@@ -13581,6 +13903,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yang2022improving",
     "key": "conf/nips/YangZWZLPKLGZL22",
     "date": "2022-12",
@@ -13652,6 +13975,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "schuchardt2022invariance",
     "key": "conf/nips/SchuchardtG22",
     "date": "2022-12",
@@ -13687,6 +14011,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2022lethal",
     "key": "conf/nips/00020F22",
     "date": "2022-12",
@@ -13721,6 +14046,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xu2022lot",
     "key": "conf/nips/XuL022",
     "date": "2022-12",
@@ -13755,6 +14081,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jia2022multiguard",
     "key": "conf/nips/Jia0G22",
     "date": "2022-12",
@@ -13789,6 +14116,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "abate2022neural",
     "key": "conf/nips/AbateEG22",
     "date": "2022-12",
@@ -13828,6 +14156,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhou2022neural",
     "key": "conf/nips/ZhouQSL22",
     "date": "2022-12",
@@ -13866,6 +14195,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bethune2022pay",
     "key": "conf/nips/BethuneBSMFG22",
     "date": "2022-12",
@@ -13912,6 +14242,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "bharti2022provable",
     "key": "conf/nips/BhartiZSZ22",
     "date": "2022-12",
@@ -13955,6 +14286,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "meinke2022provably",
     "key": "conf/nips/MeinkeB022",
     "date": "2022-12",
@@ -13998,6 +14330,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "scholten2022randomized",
     "key": "conf/nips/ScholtenSGBG22",
     "date": "2022-12",
@@ -14049,6 +14382,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2022rethinking",
     "key": "conf/nips/ZhangJH022",
     "date": "2022-12",
@@ -14087,6 +14421,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "mazouz2022safety",
     "key": "conf/nips/MazouzMRLL22",
     "date": "2022-12",
@@ -14129,6 +14464,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "melcer2022shield",
     "key": "conf/nips/MelcerAT22",
     "date": "2022-12",
@@ -14163,6 +14499,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "pautov2022smoothed",
     "key": "conf/nips/PautovKTPO22",
     "date": "2022-12",
@@ -14205,6 +14542,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "rocamora2022sound",
     "key": "conf/nips/Abad-RocamoraS022",
     "date": "2022-12",
@@ -14252,6 +14590,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "liang2022toward",
     "key": "conf/nips/LiangX00022",
     "date": "2022-12",
@@ -14299,6 +14638,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jordan2022zonotope",
     "key": "conf/nips/JordanHDO22",
     "date": "2022-12",
@@ -14337,6 +14677,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2021beta",
     "key": "conf/nips/WangZXLJHK21",
     "date": "2021-12",
@@ -14392,6 +14733,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kumar2021center",
     "key": "conf/nips/KumarG21",
     "date": "2021-12",
@@ -14427,6 +14769,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shi2021fast",
     "key": "conf/nips/ShiWZYH21",
     "date": "2021-12",
@@ -14469,6 +14812,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lechner2021infinite",
     "key": "conf/nips/LechnerZCH21",
     "date": "2021-12",
@@ -14507,6 +14851,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "berrada2021make",
     "key": "conf/nips/BerradaDDSBUGK21",
     "date": "2021-12",
@@ -14566,6 +14911,7 @@
     "pres": "spotlight"
    },
    {
+    "newcomer": false,
     "id": "behl2021overcoming",
     "key": "conf/nips/BehlKTD21",
     "date": "2021-12",
@@ -14604,6 +14950,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "tsay2021partition",
     "key": "conf/nips/TsayKTM21",
     "date": "2021-12",
@@ -14642,6 +14989,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "leino2021relaxing",
     "key": "conf/nips/LeinoF21",
     "date": "2021-12",
@@ -14672,6 +15020,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "han2021scalecert",
     "key": "conf/nips/HanXHCLDGWC21",
     "date": "2021-12",
@@ -14735,6 +15084,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chen2021semialgebraic",
     "key": "conf/nips/ChenLMP21",
     "date": "2021-12",
@@ -14778,6 +15128,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jeong2021smoothmix",
     "key": "conf/nips/JeongPKLKS21",
     "date": "2021-12",
@@ -14829,6 +15180,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lee2021towards",
     "key": "conf/nips/LeeLPL21",
     "date": "2021-12",
@@ -14867,6 +15219,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "huang2021training",
     "key": "conf/nips/HuangZSKA21",
     "date": "2021-12",
@@ -14909,6 +15262,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "levine2020de",
     "key": "conf/nips/0001F20a",
     "date": "2020-12",
@@ -14944,6 +15298,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bunel2020efficient",
     "key": "conf/nips/BunelHBD20",
     "date": "2020-12",
@@ -14982,6 +15337,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xu2020automatic",
     "key": "conf/nips/XuS0WCHKLH20",
     "date": "2020-12",
@@ -15045,6 +15401,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2020black",
     "key": "conf/nips/ZhangYGZ020",
     "date": "2020-12",
@@ -15087,6 +15444,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bitterwolf2020certifiably",
     "key": "conf/nips/BitterwolfM020",
     "date": "2020-12",
@@ -15130,6 +15488,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "fischer2020certified",
     "key": "conf/nips/FischerBV20",
     "date": "2020-12",
@@ -15169,6 +15528,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "liu2020certified",
     "key": "conf/nips/LiuHZ020",
     "date": "2020-12",
@@ -15212,6 +15572,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "jin2020certified",
     "key": "conf/nips/JinSPZ20",
     "date": "2020-12",
@@ -15259,6 +15620,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kumar2020certifying",
     "key": "conf/nips/Kumar0FG20",
     "date": "2020-12",
@@ -15302,6 +15664,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "curry2020certifying",
     "key": "conf/nips/CurryCG020",
     "date": "2020-12",
@@ -15340,6 +15703,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "jeong2020consistency",
     "key": "conf/nips/JeongS20",
     "date": "2020-12",
@@ -15375,6 +15739,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "sivaraman2020counterexample",
     "key": "conf/nips/SivaramanFMB20",
     "date": "2020-12",
@@ -15418,6 +15783,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "salman2020denoised",
     "key": "conf/nips/SalmanSYKK20",
     "date": "2020-12",
@@ -15460,6 +15826,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chiang2020detection",
     "key": "conf/nips/ChiangCAK0G20",
     "date": "2020-12",
@@ -15515,6 +15882,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "jia2020efficient",
     "key": "conf/nips/JiaR20",
     "date": "2020-12",
@@ -15550,6 +15918,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "dathathri2020enabling",
     "key": "conf/nips/DathathriDKRUBS20",
     "date": "2020-12",
@@ -15616,6 +15985,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jordan2020exactly",
     "key": "conf/nips/JordanD20",
     "date": "2020-12",
@@ -15651,6 +16021,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "mohapatra2020higher",
     "key": "conf/nips/MohapatraKWC0D20",
     "date": "2020-12",
@@ -15697,6 +16068,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ruoss2020learning",
     "key": "conf/nips/RuossBFV20",
     "date": "2020-12",
@@ -15740,6 +16112,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "krishnan2020lipschitz",
     "key": "conf/nips/KrishnanMP20",
     "date": "2020-12",
@@ -15774,6 +16147,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "lee2020lipschitz",
     "key": "conf/nips/Lee0P20",
     "date": "2020-12",
@@ -15808,6 +16182,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anderson2020neurosymbolic",
     "key": "conf/nips/AndersonVDC20",
     "date": "2020-12",
@@ -15846,6 +16221,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhang2020tightness",
     "key": "conf/nips/Zhang20",
     "date": "2020-12",
@@ -15872,6 +16248,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "chen2020semialgebraic",
     "key": "conf/nips/0002LMP20",
     "date": "2020-12",
@@ -15910,6 +16287,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "tjandraatmadja2020convex",
     "key": "conf/nips/TjandraatmadjaA20",
     "date": "2020-12",
@@ -15956,6 +16334,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "salman2019convex",
     "key": "conf/nips/SalmanY0HZ19",
     "date": "2019-12",
@@ -15998,6 +16377,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "prabhakar2019abstraction",
     "key": "conf/nips/PrabhakarA19",
     "date": "2019-12",
@@ -16028,6 +16408,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "singh2019beyond",
     "key": "conf/nips/SinghGPV19",
     "date": "2019-12",
@@ -16066,6 +16447,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bojchevski2019certifiable",
     "key": "conf/nips/BojchevskiG19",
     "date": "2019-12",
@@ -16101,6 +16483,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "li2019certified",
     "key": "conf/nips/LiCWC19",
     "date": "2019-12",
@@ -16139,6 +16522,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "balunovic2019certifying",
     "key": "conf/nips/BalunovicBSGV19",
     "date": "2019-12",
@@ -16186,6 +16570,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "sotoudeh2019computing",
     "key": "conf/nips/SotoudehT19",
     "date": "2019-12",
@@ -16221,6 +16606,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "fazlyab2019efficient",
     "key": "conf/nips/FazlyabRHMP19",
     "date": "2019-12",
@@ -16263,6 +16649,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chang2019neural",
     "key": "conf/nips/ChangRG19",
     "date": "2019-12",
@@ -16297,6 +16684,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ignatiev2019relating",
     "key": "conf/nips/IgnatievNM19",
     "date": "2019-12",
@@ -16331,6 +16719,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "li2019preventing",
     "key": "conf/nips/LiHALGJ19",
     "date": "2019-12",
@@ -16377,6 +16766,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "jordan2019provable",
     "key": "conf/nips/JordanLD19",
     "date": "2019-12",
@@ -16411,6 +16801,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "salman2019provably",
     "key": "conf/nips/SalmanLRZZBY19",
     "date": "2019-12",
@@ -16466,6 +16857,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "pinot2019theoretical",
     "key": "conf/nips/PinotMAKYGA19",
     "date": "2019-12",
@@ -16516,6 +16908,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "lee2019tight",
     "key": "conf/nips/LeeYCJ19",
     "date": "2019-12",
@@ -16554,6 +16947,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "bunel2018unified",
     "key": "conf/nips/BunelTTKM18",
     "date": "2018-12",
@@ -16596,6 +16990,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2018efficient",
     "key": "conf/nips/WangPWYJ18",
     "date": "2018-12",
@@ -16643,6 +17038,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2018efficient",
     "key": "conf/nips/ZhangWCHD18",
     "date": "2018-12",
@@ -16685,6 +17081,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "singh2018fast",
     "key": "conf/nips/SinghGMPV18",
     "date": "2018-12",
@@ -16727,6 +17124,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "virmaux2018lipschitz",
     "key": "conf/nips/VirmauxS18",
     "date": "2018-12",
@@ -16757,6 +17155,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "tsuzuku2018lipschitz",
     "key": "conf/nips/TsuzukuSS18",
     "date": "2018-12",
@@ -16791,6 +17190,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wong2018scaling",
     "key": "conf/nips/WongSMK18",
     "date": "2018-12",
@@ -16834,6 +17234,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "raghunathan2018semidefinite",
     "key": "conf/nips/RaghunathanSL18",
     "date": "2018-12",
@@ -16868,6 +17269,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hein2017formal",
     "key": "conf/nips/HeinA17",
     "date": "2017-12",
@@ -16903,6 +17305,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "berkenkamp2017safe",
     "key": "conf/nips/BerkenkampTS017",
     "date": "2017-12",
@@ -17058,6 +17461,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "durand2026lipschitz",
     "key": "conf/cvpr/DurandKGL26",
     "date": "2026-06",
@@ -17101,6 +17505,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "duong2026verifying",
     "key": "conf/cvpr/DuongNLN26",
     "date": "2026-06",
@@ -17144,6 +17549,7 @@
     "pres": "highlight"
    },
    {
+    "newcomer": true,
     "id": "bahari2025certified",
     "key": "conf/cvpr/BahariSAMA25",
     "date": "2025-06",
@@ -17191,6 +17597,7 @@
     "pres": "highlight"
    },
    {
+    "newcomer": false,
     "id": "li2025deterministic",
     "key": "conf/cvpr/LiPDW25",
     "date": "2025-06",
@@ -17234,6 +17641,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jacob2025patchdemux",
     "key": "conf/cvpr/Jacob0M25",
     "date": "2025-06",
@@ -17273,6 +17681,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xiao2025tightening",
     "key": "conf/cvpr/0003CMFBGCC025",
     "date": "2025-06",
@@ -17331,6 +17740,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "prach20241",
     "key": "conf/cvpr/PrachBBL24",
     "date": "2024-06",
@@ -17369,6 +17779,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2024mmcert",
     "key": "conf/cvpr/WangFZ024",
     "date": "2024-06",
@@ -17412,6 +17823,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xiao2024towards",
     "key": "conf/cvpr/XiaoMZF0024",
     "date": "2024-06",
@@ -17458,6 +17870,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "chaouai2024universal",
     "key": "conf/cvpr/ChaouaiT24",
     "date": "2024-06",
@@ -17493,6 +17906,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2023boosting",
     "key": "conf/cvpr/ZhangXC0ZL023",
     "date": "2023-06",
@@ -17543,6 +17957,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hanspal2023efficient",
     "key": "conf/cvpr/HanspalL23",
     "date": "2023-06",
@@ -17578,6 +17993,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2023pointcert",
     "key": "conf/cvpr/ZhangJ0G23",
     "date": "2023-06",
@@ -17621,6 +18037,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "s20223deformrs",
     "key": "conf/cvpr/SPAGG22",
     "date": "2022-06",
@@ -17668,6 +18085,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "salman2022certified",
     "key": "conf/cvpr/SalmanJWM22",
     "date": "2022-06",
@@ -17715,6 +18133,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "chen2022towards",
     "key": "conf/cvpr/Chen0XWDZ22",
     "date": "2022-06",
@@ -17770,6 +18189,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "serrurier2021achieving",
     "key": "conf/cvpr/SerrurierMGBLB21",
     "date": "2021-06",
@@ -17816,6 +18236,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "liu2021pointguard",
     "key": "conf/cvpr/LiuJG21",
     "date": "2021-06",
@@ -17855,6 +18276,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhen2021simpler",
     "key": "conf/cvpr/ZhenCS21",
     "date": "2021-06",
@@ -17894,6 +18316,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lyu2021towards",
     "key": "conf/cvpr/LyuGWXZL21",
     "date": "2021-06",
@@ -17945,6 +18368,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wu2020robustness",
     "key": "conf/cvpr/WuK20",
     "date": "2020-06",
@@ -17980,6 +18404,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "mohapatra2020towards",
     "key": "conf/cvpr/MohapatraWC0D20",
     "date": "2020-06",
@@ -18027,6 +18452,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2019knowing",
     "key": "conf/cvpr/WangBDHGK19",
     "date": "2019-06",
@@ -18078,6 +18504,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "lin2019robustness",
     "key": "conf/cvpr/LinYCZLLH19",
     "date": "2019-06",
@@ -18210,6 +18637,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "zhang2023trajpac",
     "key": "conf/iccv/ZhangXYJHZ23",
     "date": "2023-10",
@@ -18265,6 +18693,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lin2021integer",
     "key": "conf/iccv/Lin00S21",
     "date": "2021-10",
@@ -18308,6 +18737,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lorenz2021robustness",
     "key": "conf/iccv/0002RB0V21",
     "date": "2021-10",
@@ -18359,6 +18789,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "gowal2019scalable",
     "key": "conf/iccv/GowalDSBQUAMK19",
     "date": "2019-10",
@@ -18500,6 +18931,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "massena2026fast",
     "key": "conf/eccv/MassenaFMS26",
     "date": "2026-10",
@@ -18543,6 +18975,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bruckner2026ioucert",
     "key": "conf/eccv/BrucknerMZKL26",
     "date": "2026-10",
@@ -18594,6 +19027,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "yudin2026pay",
     "key": "conf/eccv/YudinKGR26",
     "date": "2026-10",
@@ -18637,6 +19071,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "choi2024adversarial",
     "key": "conf/eccv/ChoiJJS24",
     "date": "2024-09",
@@ -18675,6 +19110,7 @@
     "pres": "oral"
    },
    {
+    "newcomer": false,
     "id": "jiang2024certifiably",
     "key": "conf/eccv/JiangGHJG24",
     "date": "2024-09",
@@ -18717,6 +19153,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xu2024cross",
     "key": "conf/eccv/XuS24",
     "date": "2024-09",
@@ -18752,6 +19189,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2024protip",
     "key": "conf/eccv/ZhangTRHKJZ24",
     "date": "2024-09",
@@ -18811,6 +19249,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "paik2024towards",
     "key": "conf/eccv/PaikKHKS24",
     "date": "2024-09",
@@ -18853,6 +19292,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "sun2022spectral",
     "key": "conf/eccv/SunMKCHHM22",
     "date": "2022-10",
@@ -18903,6 +19343,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "prach2022almost",
     "key": "conf/eccv/PrachL22",
     "date": "2022-10",
@@ -18933,6 +19374,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "peychev2022latent",
     "key": "conf/eccv/PeychevRBBV22",
     "date": "2022-10",
@@ -18980,6 +19422,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hong2022unicr",
     "key": "conf/eccv/HongWH22",
     "date": "2022-10",
@@ -19014,6 +19457,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "li2022vip",
     "key": "conf/eccv/LiZX22",
     "date": "2022-10",
@@ -19154,6 +19598,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "gu2026sail",
     "key": "journals/pacmpl/GuSS26",
     "date": "2026-06",
@@ -19188,6 +19633,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "banerjee2024input",
     "key": "journals/pacmpl/BanerjeeXS24",
     "date": "2024-06",
@@ -19222,6 +19668,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "muller2023abstract",
     "key": "journals/pacmpl/Muller0SV23",
     "date": "2023-06",
@@ -19265,6 +19712,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "tao2023architecture",
     "key": "journals/pacmpl/TaoNMT23",
     "date": "2023-06",
@@ -19303,6 +19751,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ugare2023incremental",
     "key": "journals/pacmpl/UgareBM023",
     "date": "2023-06",
@@ -19341,6 +19790,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bonaert2021fast",
     "key": "conf/pldi/BonaertDBV21",
     "date": "2021-06",
@@ -19379,6 +19829,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "sotoudeh2021provable",
     "key": "conf/pldi/SotoudehT21",
     "date": "2021-06",
@@ -19409,6 +19860,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "mirman2021robustness",
     "key": "conf/pldi/MirmanHBGV21",
     "date": "2021-06",
@@ -19451,6 +19903,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhu2019inductive",
     "key": "conf/pldi/ZhuXMJ19",
     "date": "2019-06",
@@ -19489,6 +19942,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "anderson2019optimization",
     "key": "conf/pldi/AndersonPDC19",
     "date": "2019-06",
@@ -19624,6 +20078,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "ma2024relu",
     "key": "journals/pacmpl/MaLB24",
     "date": "2024-01",
@@ -19658,6 +20113,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "laurel2022dual",
     "key": "journals/pacmpl/LaurelYSM22",
     "date": "2022-01",
@@ -19696,6 +20152,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2022interval",
     "key": "journals/pacmpl/WangAPJ22",
     "date": "2022-01",
@@ -19734,6 +20191,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "muller2022prima",
     "key": "journals/pacmpl/MullerMSPV22",
     "date": "2022-01",
@@ -19776,6 +20234,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "singh2019abstract",
     "key": "journals/pacmpl/SinghGPV19",
     "date": "2019-01",
@@ -19890,6 +20349,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "daggitt2026compositional",
     "key": "journals/pacmpl/DaggittKSBTSP26",
     "date": "2026-09",
@@ -20042,6 +20502,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "xu2026sart",
     "key": "journals/pacmpl/XuZD26",
     "date": "2026-10",
@@ -20076,6 +20537,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "singh2025automated",
     "key": "journals/pacmpl/SinghSMS25",
     "date": "2025-10",
@@ -20114,6 +20576,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ma2025convex",
     "key": "journals/pacmpl/MaWB25",
     "date": "2025-10",
@@ -20148,6 +20611,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2025correct",
     "key": "journals/pacmpl/Zhang025",
     "date": "2025-10",
@@ -20183,6 +20647,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhang2025efficient",
     "key": "journals/pacmpl/ZhangZBCZS25",
     "date": "2025-10",
@@ -20229,6 +20694,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kabaha2025guarding",
     "key": "journals/pacmpl/KabahaD25",
     "date": "2025-10",
@@ -20259,6 +20725,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shaday2025mini",
     "key": "journals/pacmpl/Tzour-ShadayD25",
     "date": "2025-10",
@@ -20289,6 +20756,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kabaha2025quantization",
     "key": "journals/pacmpl/KabahaD25a",
     "date": "2025-10",
@@ -20319,6 +20787,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2025verification",
     "key": "journals/pacmpl/ZhangHGSSD25",
     "date": "2025-10",
@@ -20365,6 +20834,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kabaha2024verification",
     "key": "journals/pacmpl/KabahaD24",
     "date": "2024-10",
@@ -20395,6 +20865,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shapira2023deep",
     "key": "journals/pacmpl/ShapiraAD23",
     "date": "2023-10",
@@ -20429,6 +20900,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "astorga2023perception",
     "key": "journals/pacmpl/AstorgaHMM23",
     "date": "2023-10",
@@ -20467,6 +20939,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ugare2022proof",
     "key": "journals/pacmpl/UgareSM22",
     "date": "2022-10",
@@ -20506,6 +20979,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wu2022scalable",
     "key": "journals/pacmpl/WuBSNS22",
     "date": "2022-10",
@@ -20548,6 +21022,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "urban2020perfectly",
     "key": "journals/pacmpl/UrbanCWZ20",
     "date": "2020-10",
@@ -20586,6 +21061,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "bastani2019probabilistic",
     "key": "journals/pacmpl/Bastani0S19",
     "date": "2019-10",
@@ -20625,6 +21101,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "albarghouthi2017fairsquare",
     "key": "journals/pacmpl/AlbarghouthiDDN17",
     "date": "2017-10",
@@ -20755,6 +21232,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "liu2026precondition",
     "key": "journals/pacmse/LiuXYW26",
     "date": "2026-07",
@@ -20793,6 +21271,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "duong2026verifyingb",
     "key": "journals/pacmse/DuongLNN26",
     "date": "2026-07",
@@ -20836,6 +21315,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhou2024crosscert",
     "key": "journals/pacmse/ZhouW00C24",
     "date": "2024-07",
@@ -20883,6 +21363,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "duong2024harnessing",
     "key": "journals/pacmse/Duong0ND24",
     "date": "2024-07",
@@ -21043,6 +21524,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "ma2027local",
     "key": "accepted/icse2027/localnonlinearsubstitutionforboundingactivationfunctions",
     "date": "2027-05",
@@ -21085,6 +21567,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kim2025fairquant",
     "key": "conf/icse/KimWW25",
     "date": "2025-04",
@@ -21119,6 +21602,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chi2025patch",
     "key": "conf/icse/ChiMYHL0H025",
     "date": "2025-04",
@@ -21173,6 +21657,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ma2024vere",
     "key": "conf/icse/MaYWSHW24",
     "date": "2024-05",
@@ -21224,6 +21709,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "biswas2023fairify",
     "key": "conf/icse/BiswasR23",
     "date": "2023-05",
@@ -21259,6 +21745,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "li2022towards",
     "key": "conf/icse/LiYHS0Z22",
     "date": "2022-05",
@@ -21305,6 +21792,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "baluta2021scalable",
     "key": "conf/icse/BalutaCMS21",
     "date": "2021-05",
@@ -21343,6 +21831,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "paulsen2020reludiff",
     "key": "conf/icse/PaulsenWW20",
     "date": "2020-05",
@@ -21464,6 +21953,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "li2025destabilizing",
     "key": "conf/kbse/LiN25",
     "date": "2025-11",
@@ -21494,6 +21984,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ma2025provableb",
     "key": "conf/kbse/MaWXW25",
     "date": "2025-11",
@@ -21537,6 +22028,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhong2023expediting",
     "key": "conf/kbse/ZhongWK23",
     "date": "2023-09",
@@ -21571,6 +22063,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "li2023hobat",
     "key": "conf/kbse/LiL23",
     "date": "2023-09",
@@ -21601,6 +22094,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2022provably",
     "key": "conf/kbse/ZhangWLLZ22",
     "date": "2022-10",
@@ -21643,6 +22137,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2022qvip",
     "key": "conf/kbse/ZhangZCSZCS22",
     "date": "2022-10",
@@ -21698,6 +22193,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "toledo2021distribution",
     "key": "conf/kbse/ToledoSED21",
     "date": "2021-11",
@@ -21736,6 +22232,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "paulsen2020neurodiff",
     "key": "conf/kbse/PaulsenWWW20",
     "date": "2020-09",
@@ -21779,6 +22276,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "gopinath2019property",
     "key": "conf/kbse/GopinathCPT19",
     "date": "2019-11",
@@ -21898,6 +22396,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "yang2026arq",
     "key": "researchr/issta2026/7759d38a-5271-49ae-a40e-2ad7679f519c",
     "date": "2026-07",
@@ -21945,6 +22444,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "pham2024certified",
     "key": "conf/issta/Pham024",
     "date": "2024-09",
@@ -21980,6 +22480,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xue2023tale",
     "key": "conf/issta/XueLZWZ23",
     "date": "2023-07",
@@ -22022,6 +22523,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "huang2022weakened",
     "key": "conf/issta/00020LJMZ22",
     "date": "2022-07",
@@ -22205,6 +22707,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "liu2026atkverifier",
     "key": "conf/cav/LiuTDZHW26",
     "date": "2026-07",
@@ -22260,6 +22763,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ladner2026perception",
     "key": "conf/cav/LadnerSA26",
     "date": "2026-07",
@@ -22303,6 +22807,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "liu2026precise",
     "key": "conf/cav/LiuZZ26",
     "date": "2026-07",
@@ -22342,6 +22847,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "wang2026qav",
     "key": "conf/cav/WangDXS26",
     "date": "2026-07",
@@ -22380,6 +22886,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "aleksandrov2026rocq",
     "key": "conf/cav/AleksandrovJV26",
     "date": "2026-07",
@@ -22419,6 +22926,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "roy2026vnn",
     "key": "conf/cav/RoyAGD26",
     "date": "2026-07",
@@ -22457,6 +22965,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "tobler2025formally",
     "key": "conf/cav/ToblerSM25",
     "date": "2025-07",
@@ -22491,6 +23000,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2025deductive",
     "key": "conf/cav/WangZ25",
     "date": "2025-07",
@@ -22521,6 +23031,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "hwang2025floating",
     "key": "conf/cav/HwangLPPS25",
     "date": "2025-07",
@@ -22568,6 +23079,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wei2025modelverification",
     "key": "conf/cav/WeiHMYNLL25",
     "date": "2025-07",
@@ -22618,6 +23130,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "duong2025neuralsat",
     "key": "conf/cav/DuongND25",
     "date": "2025-07",
@@ -22652,6 +23165,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "badings2025policy",
     "key": "conf/cav/BadingsKJJ25",
     "date": "2025-07",
@@ -22690,6 +23204,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "labbaf2025space",
     "key": "conf/cav/LabbafKBFWS25",
     "date": "2025-07",
@@ -22736,6 +23251,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "tran2025starv",
     "key": "conf/cav/TranCLLOHF25",
     "date": "2025-07",
@@ -22795,6 +23311,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shapira2024boosting",
     "key": "conf/cav/ShapiraWSD24",
     "date": "2024-07",
@@ -22833,6 +23350,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2024certified",
     "key": "conf/cav/ZhangS24",
     "date": "2024-07",
@@ -22863,6 +23381,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wu2024marabou",
     "key": "conf/cav/WuIZTDKRAJBHLWZKKB24",
     "date": "2024-07",
@@ -22958,6 +23477,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2024safe",
     "key": "conf/cav/WangZ24",
     "date": "2024-07",
@@ -22988,6 +23508,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhi2024unifying",
     "key": "conf/cav/ZhiWLOZ24",
     "date": "2024-07",
@@ -23035,6 +23556,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "athavale2024verifying",
     "key": "conf/cav/AthavaleBCMNW24",
     "date": "2024-07",
@@ -23081,6 +23603,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yang2023hybrid",
     "key": "conf/cav/YangZZTPZ23",
     "date": "2023-07",
@@ -23127,6 +23650,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lopez2023nnv",
     "key": "conf/cav/LopezCTJ23",
     "date": "2023-07",
@@ -23174,6 +23698,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2023qebverif",
     "key": "conf/cav/ZhangSS23",
     "date": "2023-07",
@@ -23213,6 +23738,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "amir2023verifying",
     "key": "conf/cav/AmirMZKS23",
     "date": "2023-07",
@@ -23255,6 +23781,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "paulsen2022example",
     "key": "conf/cav/PaulsenW22",
     "date": "2022-07",
@@ -23285,6 +23812,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "casadio2022neural",
     "key": "conf/cav/CasadioKDKKAR22",
     "date": "2022-07",
@@ -23340,6 +23868,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "goubault2022rino",
     "key": "conf/cav/GoubaultP22",
     "date": "2022-07",
@@ -23370,6 +23899,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "fischer2022shared",
     "key": "conf/cav/FischerSDSV22",
     "date": "2022-07",
@@ -23412,6 +23942,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jin2022trainify",
     "key": "conf/cav/JinTZWZ22",
     "date": "2022-07",
@@ -23459,6 +23990,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "pham2022verifying",
     "key": "conf/cav/PhamS22",
     "date": "2022-07",
@@ -23494,6 +24026,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yang2021iterative",
     "key": "conf/cav/YangZLZTZL21",
     "date": "2021-07",
@@ -23544,6 +24077,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "christakis2021automated",
     "key": "conf/cav/ChristakisEHHKL21",
     "date": "2021-07",
@@ -23603,6 +24137,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhang2021bdd4bnn",
     "key": "conf/cav/ZhangZCSC21",
     "date": "2021-07",
@@ -23645,6 +24180,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shriver2021dnnv",
     "key": "conf/cav/ShriverED21",
     "date": "2021-07",
@@ -23684,6 +24220,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "usman2021nnrepair",
     "key": "conf/cav/UsmanGSNP21",
     "date": "2021-07",
@@ -23726,6 +24263,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "khedr2021peregrinn",
     "key": "conf/cav/KhedrFS21",
     "date": "2021-07",
@@ -23760,6 +24298,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "tran2021robustness",
     "key": "conf/cav/TranPMLHYBJ21",
     "date": "2021-07",
@@ -23823,6 +24362,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ryou2021scalable",
     "key": "conf/cav/RyouCBSDV21",
     "date": "2021-07",
@@ -23874,6 +24414,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ivanov2021verisig",
     "key": "conf/cav/IvanovCWAPL21",
     "date": "2021-07",
@@ -23920,6 +24461,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "elboher2020abstraction",
     "key": "conf/cav/ElboherGK20",
     "date": "2020-07",
@@ -23954,6 +24496,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "bak2020improved",
     "key": "conf/cav/BakTHJ20",
     "date": "2020-07",
@@ -23992,6 +24535,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "tran2020nnv",
     "key": "conf/cav/TranYLMNXBJ20",
     "date": "2020-07",
@@ -24055,6 +24599,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "xu2020systematic",
     "key": "conf/cav/XuSDE20",
     "date": "2020-07",
@@ -24093,6 +24638,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "tran2020verification",
     "key": "conf/cav/TranBXJ20",
     "date": "2020-07",
@@ -24131,6 +24677,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "katz2019marabou",
     "key": "conf/cav/KatzHIJLLSTWZDK19",
     "date": "2019-07",
@@ -24210,6 +24757,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "katz2017reluplex",
     "key": "conf/cav/KatzBDJK17",
     "date": "2017-07",
@@ -24252,6 +24800,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "huang2017safety",
     "key": "conf/cav/HuangKWW17",
     "date": "2017-07",
@@ -24505,6 +25054,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "zhou2026certified",
     "key": "conf/aaai/ZhouWC26",
     "date": "2026-01",
@@ -24548,6 +25098,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "lyu2026certmask",
     "key": "conf/aaai/LyuLABCG26",
     "date": "2026-01",
@@ -24599,6 +25150,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ren2026efficient",
     "key": "conf/aaai/RenXWX26",
     "date": "2026-01",
@@ -24642,6 +25194,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wu2026efficiently",
     "key": "conf/aaai/WuLWB26",
     "date": "2026-01",
@@ -24680,6 +25233,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "soria2026formal",
     "key": "conf/aaai/SoriaCGGXC26",
     "date": "2026-01",
@@ -24726,6 +25280,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "he2026hiq",
     "key": "conf/aaai/HeXXLLW26",
     "date": "2026-01",
@@ -24772,6 +25327,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ma2026learning",
     "key": "conf/aaai/MaWSKV26",
     "date": "2026-01",
@@ -24819,6 +25375,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "casablanca2026lucid",
     "key": "conf/aaai/CasablancaSZS26",
     "date": "2026-01",
@@ -24862,6 +25419,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "marzari2026probabilistic",
     "key": "conf/aaai/MarzariBCF26",
     "date": "2026-01",
@@ -24905,6 +25463,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "huang2026parameterized",
     "key": "conf/aaai/HuangWIWWB26",
     "date": "2026-01",
@@ -24956,6 +25515,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "vinzent2026probabilistic",
     "key": "conf/aaai/VinzentHH26",
     "date": "2026-01",
@@ -24995,6 +25555,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lin2026tighter",
     "key": "conf/aaai/LinCWZZ26",
     "date": "2026-01",
@@ -25042,6 +25603,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zaid2026veriflow",
     "key": "conf/aaai/ZaidNY26",
     "date": "2026-01",
@@ -25076,6 +25638,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "korzh2025certification",
     "key": "conf/aaai/KorzhKPRO25",
     "date": "2025-02",
@@ -25123,6 +25686,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "qiao2025certified",
     "key": "conf/aaai/QiaoYCM25",
     "date": "2025-02",
@@ -25161,6 +25725,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "huang2025commit",
     "key": "conf/aaai/0002CLXL25",
     "date": "2025-02",
@@ -25212,6 +25777,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2025formal",
     "key": "conf/aaai/ZhangXWXLD25",
     "date": "2025-02",
@@ -25258,6 +25824,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhang2025learning",
     "key": "conf/aaai/0002LCLZZL025",
     "date": "2025-02",
@@ -25312,6 +25879,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yu2025neural",
     "key": "conf/aaai/YuZH25",
     "date": "2025-02",
@@ -25351,6 +25919,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "court2025probabilistic",
     "key": "conf/aaai/CourtBG25",
     "date": "2025-02",
@@ -25385,6 +25954,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "feng2025prosac",
     "key": "conf/aaai/FengLZBGR25",
     "date": "2025-02",
@@ -25431,6 +26001,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "cai2025scalable",
     "key": "conf/aaai/CaiFB25",
     "date": "2025-02",
@@ -25465,6 +26036,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "li2025sparse",
     "key": "conf/aaai/LiC00W25",
     "date": "2025-02",
@@ -25507,6 +26079,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "liu2025training",
     "key": "conf/aaai/Liu0S000025",
     "date": "2025-02",
@@ -25557,6 +26130,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "biradar2024axiomatic",
     "key": "conf/aaai/BiradarILVZ24",
     "date": "2024-02",
@@ -25599,6 +26173,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "goyal2024deepsade",
     "key": "conf/aaai/GoyalDB24",
     "date": "2024-02",
@@ -25638,6 +26213,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "izza2024delivering",
     "key": "conf/aaai/IzzaIS024",
     "date": "2024-02",
@@ -25676,6 +26252,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2024drf",
     "key": "conf/aaai/WangZ024",
     "date": "2024-02",
@@ -25710,6 +26287,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "fu2024reglo",
     "key": "conf/aaai/FuWZWFH0C024",
     "date": "2024-02",
@@ -25773,6 +26351,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhi2024robustness",
     "key": "conf/aaai/ZhiWCZ24",
     "date": "2024-02",
@@ -25811,6 +26390,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "khedr2023certifair",
     "key": "conf/aaai/KhedrS23",
     "date": "2023-02",
@@ -25841,6 +26421,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jeong2023confidence",
     "key": "conf/aaai/JeongKS23",
     "date": "2023-02",
@@ -25880,6 +26461,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yu2023eliminating",
     "key": "conf/aaai/YuISN023",
     "date": "2023-02",
@@ -25922,6 +26504,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "liu2023enhancing",
     "key": "conf/aaai/LiuCMER23",
     "date": "2023-02",
@@ -25964,6 +26547,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zikelic2023learning",
     "key": "conf/aaai/ZikelicLHC23",
     "date": "2023-02",
@@ -26002,6 +26586,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "huang2023solving",
     "key": "conf/aaai/HuangI023",
     "date": "2023-02",
@@ -26036,6 +26621,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "pautov2022cc",
     "key": "conf/aaai/PautovTMMPO22",
     "date": "2022-02",
@@ -26082,6 +26668,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "alfarra2022deformrs",
     "key": "conf/aaai/AlfarraBKTG22",
     "date": "2022-02",
@@ -26129,6 +26716,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "delgrange2022distillation",
     "key": "conf/aaai/DelgrangeN022",
     "date": "2022-02",
@@ -26168,6 +26756,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "gruenbacher2022gotube",
     "key": "conf/aaai/GruenbacherLHRH22",
     "date": "2022-02",
@@ -26227,6 +26816,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "chen2022input",
     "key": "conf/aaai/Chen0YL022",
     "date": "2022-02",
@@ -26269,6 +26859,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "gu2022recurrent",
     "key": "conf/aaai/GuYGAS022",
     "date": "2022-02",
@@ -26315,6 +26906,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lechner2022stability",
     "key": "conf/aaai/LechnerZCH22",
     "date": "2022-02",
@@ -26353,6 +26945,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lan2022tight",
     "key": "conf/aaai/Lan0L22",
     "date": "2022-02",
@@ -26392,6 +26985,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "huai2022towards",
     "key": "conf/aaai/HuaiLMYZ22",
     "date": "2022-02",
@@ -26439,6 +27033,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "schilling2022verification",
     "key": "conf/aaai/0001FG22",
     "date": "2022-02",
@@ -26473,6 +27068,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2021adaptive",
     "key": "conf/aaai/0002ELJM21",
     "date": "2021-02",
@@ -26515,6 +27111,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "fan2021adversarial",
     "key": "conf/aaai/FanL21",
     "date": "2021-02",
@@ -26545,6 +27142,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ruoss2021efficient",
     "key": "conf/aaai/RuossBBV21",
     "date": "2021-02",
@@ -26588,6 +27186,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "boopathy2021fast",
     "key": "conf/aaai/BoopathyW0CZD21",
     "date": "2021-02",
@@ -26634,6 +27233,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jia2021intrinsic",
     "key": "conf/aaai/JiaCG21",
     "date": "2021-02",
@@ -26673,6 +27273,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "araujo2021lipschitz",
     "key": "conf/aaai/AraujoNCA21",
     "date": "2021-02",
@@ -26716,6 +27317,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "gruenbacher2021verification",
     "key": "conf/aaai/GruenbacherHLCS21",
     "date": "2021-02",
@@ -26771,6 +27373,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "cao2021provably",
     "key": "conf/aaai/CaoJG21",
     "date": "2021-02",
@@ -26805,6 +27408,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "henzinger2021scalable",
     "key": "conf/aaai/HenzingerLZ21",
     "date": "2021-02",
@@ -26844,6 +27448,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "wu2021tightening",
     "key": "conf/aaai/WuZ21",
     "date": "2021-02",
@@ -26874,6 +27479,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "botoeva2020efficient",
     "key": "conf/aaai/BotoevaKKLM20",
     "date": "2020-02",
@@ -26916,6 +27522,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lyu2020fastened",
     "key": "conf/aaai/LyuKKWLD20",
     "date": "2020-02",
@@ -26962,6 +27569,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "feng2020regularized",
     "key": "conf/aaai/FengWCZN20",
     "date": "2020-02",
@@ -27009,6 +27617,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "levine2020robustness",
     "key": "conf/aaai/LevineF20",
     "date": "2020-02",
@@ -27039,6 +27648,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "weng2020towards",
     "key": "conf/aaai/WengZ0CLD20",
     "date": "2020-02",
@@ -27085,6 +27695,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ignatiev2019abduction",
     "key": "conf/aaai/IgnatievNM19",
     "date": "2019-01",
@@ -27119,6 +27730,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "boopathy2019cnn",
     "key": "conf/aaai/BoopathyWC0D19",
     "date": "2019-01",
@@ -27161,6 +27773,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "dathathri2019inverse",
     "key": "conf/aaai/DathathriGM19",
     "date": "2019-01",
@@ -27195,6 +27808,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2019recurjac",
     "key": "conf/aaai/ZhangZH19",
     "date": "2019-01",
@@ -27229,6 +27843,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "akintunde2019verification",
     "key": "conf/aaai/AkintundeKLP19",
     "date": "2019-01",
@@ -27272,6 +27887,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "fulton2018safe",
     "key": "conf/aaai/FultonP18",
     "date": "2018-02",
@@ -27302,6 +27918,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "alshiekh2018safe",
     "key": "conf/aaai/AlshiekhBEKNT18",
     "date": "2018-02",
@@ -27348,6 +27965,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "narodytska2018verifying",
     "key": "conf/aaai/NarodytskaKRSW18",
     "date": "2018-02",
@@ -27522,6 +28140,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "splittgerber2026exlipbab",
     "key": "conf/ijcai/Splittgerber26",
     "date": "2026-08",
@@ -27553,6 +28172,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "gimelli2026leveraging",
     "key": "conf/ijcai/GimelliOT26",
     "date": "2026-08",
@@ -27587,6 +28207,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "davis2026lookahead",
     "key": "conf/ijcai/DavisZZKBW26",
     "date": "2026-08",
@@ -27633,6 +28254,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "marzari2026probabilisticb",
     "key": "conf/ijcai/MarzariM26",
     "date": "2026-08",
@@ -27672,6 +28294,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "alfano2026semifactual",
     "key": "conf/ijcai/AlfanoGMPST26",
     "date": "2026-08",
@@ -27723,6 +28346,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "jiang2026synthesis",
     "key": "conf/ijcai/JiangHRL26",
     "date": "2026-08",
@@ -27766,6 +28390,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "alsmann2026complexity",
     "key": "conf/ijcai/AlsmannLS26",
     "date": "2026-08",
@@ -27800,6 +28425,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "silva2025efficient",
     "key": "conf/ijcai/0001LM25",
     "date": "2025-08",
@@ -27834,6 +28460,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "fayyazi2025efficient",
     "key": "conf/ijcai/FayyaziX0P25",
     "date": "2025-08",
@@ -27877,6 +28504,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2025formalb",
     "key": "conf/ijcai/ZhangLLD25",
     "date": "2025-08",
@@ -27915,6 +28543,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yang2025graphprot",
     "key": "conf/ijcai/YangLZLLZ25",
     "date": "2025-08",
@@ -27966,6 +28595,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "liu2025neuron",
     "key": "conf/ijcai/LiuD0WT25",
     "date": "2025-08",
@@ -28008,6 +28638,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "salzer2025verifying",
     "key": "conf/ijcai/SalzerST25",
     "date": "2025-08",
@@ -28047,6 +28678,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kouvaros2024formal",
     "key": "conf/ijcai/KouvarosBB24",
     "date": "2024-08",
@@ -28081,6 +28713,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "benamira2024truth",
     "key": "conf/ijcai/BenamiraPYGH24",
     "date": "2024-08",
@@ -28123,6 +28756,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "harzli2023cardinality",
     "key": "conf/ijcai/HarzliG023",
     "date": "2023-08",
@@ -28157,6 +28791,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "selvey2023formal",
     "key": "conf/ijcai/SelveyGT23",
     "date": "2023-08",
@@ -28196,6 +28831,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "yang2023safe",
     "key": "conf/ijcai/YangMRR23",
     "date": "2023-08",
@@ -28234,6 +28870,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "marzari2023dnn",
     "key": "conf/ijcai/MarzariCCF23",
     "date": "2023-08",
@@ -28277,6 +28914,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "muravev2022certified",
     "key": "conf/ijcai/MuravevP22",
     "date": "2022-07",
@@ -28312,6 +28950,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "benussi2022individual",
     "key": "conf/ijcai/BenussiPWLK22",
     "date": "2022-07",
@@ -28354,6 +28993,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "xie2022neuro",
     "key": "conf/ijcai/XieKN22",
     "date": "2022-07",
@@ -28388,6 +29028,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "henriksen2021deepsplit",
     "key": "conf/ijcai/HenriksenL21",
     "date": "2021-08",
@@ -28418,6 +29059,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "batten2021efficient",
     "key": "conf/ijcai/BattenKLZ21",
     "date": "2021-08",
@@ -28461,6 +29103,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "malfa2021guaranteed",
     "key": "conf/ijcai/MalfaMZPK21",
     "date": "2021-08",
@@ -28503,6 +29146,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2021probabilistic",
     "key": "conf/ijcai/WangKB21",
     "date": "2021-08",
@@ -28537,6 +29181,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "kouvaros2021towards",
     "key": "conf/ijcai/KouvarosL21",
     "date": "2021-08",
@@ -28567,6 +29212,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "bacci2021verifying",
     "key": "conf/ijcai/BacciG021",
     "date": "2021-08",
@@ -28601,6 +29247,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "yeom2020individual",
     "key": "conf/ijcai/YeomF20",
     "date": "2020-07",
@@ -28636,6 +29283,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "ma2020metamorphic",
     "key": "conf/ijcai/0004WL20",
     "date": "2020-07",
@@ -28675,6 +29323,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "carr2020verifiable",
     "key": "conf/ijcai/CarrJT20",
     "date": "2020-07",
@@ -28714,6 +29363,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "carr2019counterexample",
     "key": "conf/ijcai/Carr0WS0T19",
     "date": "2019-08",
@@ -28765,6 +29415,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "phan2019heterogeneous",
     "key": "conf/ijcai/PhanVLJDWT19",
     "date": "2019-08",
@@ -28815,6 +29466,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "li2019robustra",
     "key": "conf/ijcai/LiZL019",
     "date": "2019-08",
@@ -28853,6 +29505,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "cardelli2019statistical",
     "key": "conf/ijcai/CardelliKLPPW19",
     "date": "2019-08",
@@ -28904,6 +29557,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "ruan2018reachability",
     "key": "conf/ijcai/RuanHK18",
     "date": "2018-07",
@@ -29022,6 +29676,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "ma2025provable",
     "key": "conf/ccs/Ma00025",
     "date": "2025-10",
@@ -29060,6 +29715,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yang2024distributed",
     "key": "conf/ccs/YangLJHW24",
     "date": "2024-10",
@@ -29107,6 +29763,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xie2023unraveling",
     "key": "conf/ccs/XieLCLKL23",
     "date": "2023-11",
@@ -29158,6 +29815,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "du2021cert",
     "key": "conf/ccs/DuJSZLSFYB021",
     "date": "2021-11",
@@ -29225,6 +29883,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xiang2021detectorguard",
     "key": "conf/ccs/0001M21",
     "date": "2021-11",
@@ -29264,6 +29923,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chen2021learning",
     "key": "conf/ccs/Chen0QLJW21",
     "date": "2021-11",
@@ -29315,6 +29975,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "li2021tss",
     "key": "conf/ccs/LiWXRK00021",
     "date": "2021-11",
@@ -29374,6 +30035,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "baluta2019quantitative",
     "key": "conf/ccs/BalutaSSMS19",
     "date": "2019-11",
@@ -29503,6 +30165,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "yang2026ensemble",
     "key": "conf/sp/YangLFSW26",
     "date": "2026-05",
@@ -29545,6 +30208,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhang2025fairzk",
     "key": "conf/sp/ZhangDKSZ25",
     "date": "2025-05",
@@ -29592,6 +30256,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2024fcert",
     "key": "conf/sp/WangZJ24",
     "date": "2024-05",
@@ -29626,6 +30291,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "cullen2024it",
     "key": "conf/sp/CullenMLER24",
     "date": "2024-05",
@@ -29668,6 +30334,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "lai2024node",
     "key": "conf/sp/LaiZPZ24",
     "date": "2024-05",
@@ -29715,6 +30382,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2024text",
     "key": "conf/sp/ZhangHHHWBR24",
     "date": "2024-05",
@@ -29774,6 +30442,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xiang2023objectseeker",
     "key": "conf/sp/XiangVMM23",
     "date": "2023-05",
@@ -29821,6 +30490,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "weber2023rab",
     "key": "conf/sp/WeberXKZL23",
     "date": "2023-05",
@@ -29868,6 +30538,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "li2023sok",
     "key": "conf/sp/LiXL23",
     "date": "2023-05",
@@ -29902,6 +30573,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "lecuyer2019certified",
     "key": "conf/sp/LecuyerAG0J19",
     "date": "2019-05",
@@ -29944,6 +30616,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "gehr2018ai2",
     "key": "conf/sp/GehrMDTCV18",
     "date": "2018-05",
@@ -30097,6 +30770,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "li2025agnncert",
     "key": "conf/uss/LiW25",
     "date": "2025-08",
@@ -30136,6 +30810,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2025camp",
     "key": "conf/uss/WangMGK00D00C025",
     "date": "2025-08",
@@ -30207,6 +30882,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yang2025certphash",
     "key": "conf/uss/YangLB0C25",
     "date": "2025-08",
@@ -30254,6 +30930,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "yan2025certta",
     "key": "conf/uss/YanLXLL025",
     "date": "2025-08",
@@ -30305,6 +30982,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "dahiya2024machine",
     "key": "conf/uss/DahiyaS024",
     "date": "2024-08",
@@ -30344,6 +31022,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xiang2024patchcure",
     "key": "conf/uss/0001WDPJM24",
     "date": "2024-08",
@@ -30395,6 +31074,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2023diffsmooth",
     "key": "conf/uss/ZhangCZX023",
     "date": "2023-08",
@@ -30437,6 +31117,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "guo2023patrol",
     "key": "conf/uss/0002WWXS23",
     "date": "2023-08",
@@ -30484,6 +31165,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jia2023pore",
     "key": "conf/uss/JiaLHG23",
     "date": "2023-08",
@@ -30522,6 +31204,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "yuan2023precise",
     "key": "conf/uss/Yuan0023",
     "date": "2023-08",
@@ -30556,6 +31239,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "xiang2022patchcleanser",
     "key": "conf/uss/0001MM22",
     "date": "2022-08",
@@ -30595,6 +31279,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "xiang2021patchguard",
     "key": "conf/uss/0001BSM21",
     "date": "2021-08",
@@ -30638,6 +31323,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chen2020training",
     "key": "conf/uss/Chen0SJ20",
     "date": "2020-08",
@@ -30676,6 +31362,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "wang2018formal",
     "key": "conf/uss/WangPWYJ18",
     "date": "2018-08",
@@ -30794,6 +31481,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "pei2024textguard",
     "key": "conf/ndss/Pei000S24",
     "date": "2024-02",
@@ -30836,6 +31524,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "wang2023bars",
     "key": "conf/ndss/WangWHC0SY23",
     "date": "2023-02",
@@ -30973,6 +31662,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "nath2026formal",
     "key": "conf/icra/NathYC26",
     "date": "2026-06",
@@ -31007,6 +31697,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "chung2025guaranteed",
     "key": "conf/icra/ChungJPSSKBPK25",
     "date": "2025-05",
@@ -31065,6 +31756,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "chen2023one",
     "key": "conf/icra/ChenPF23",
     "date": "2023-05",
@@ -31099,6 +31791,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "entesari2023reachlipbnb",
     "key": "conf/icra/EntesariSF23",
     "date": "2023-05",
@@ -31138,6 +31831,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "sun2022formal",
     "key": "conf/icra/SunZLVPZ22",
     "date": "2022-05",
@@ -31184,6 +31878,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "sun2022romax",
     "key": "conf/icra/SunKH22",
     "date": "2022-05",
@@ -31223,6 +31918,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "everett2021efficient",
     "key": "conf/icra/EverettHH21",
     "date": "2021-05",
@@ -31257,6 +31953,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "vincent2021reachable",
     "key": "conf/icra/VincentS21",
     "date": "2021-05",
@@ -31374,6 +32071,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "he2026safety",
     "key": "openalex/W7161246425",
     "date": "2026-10",
@@ -31424,6 +32122,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "seferis2025feasibility",
     "key": "conf/iros/SeferisK25",
     "date": "2025-10",
@@ -31454,6 +32153,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "majd2024repairing",
     "key": "conf/iros/MajdCFA24",
     "date": "2024-10",
@@ -31497,6 +32197,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "qin2022quantifying",
     "key": "conf/iros/QinWG22",
     "date": "2022-10",
@@ -31536,6 +32237,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "huang2020practical",
     "key": "conf/iros/HuangZSSM020",
     "date": "2020-10",
@@ -31658,6 +32360,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "shen2026parallel",
     "key": "rss2026/p191",
     "date": "2026-07",
@@ -31697,6 +32400,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "bouvier2024policed",
     "key": "conf/rss/BouvierNM24",
     "date": "2024-07",
@@ -31731,6 +32435,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "dai2021lyapunov",
     "key": "conf/rss/DaiLYPT21",
     "date": "2021-07",
@@ -31849,6 +32554,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "moon2023randomized",
     "key": "conf/acl/MoonJZTX23",
     "date": "2023-07",
@@ -31891,6 +32597,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jones2020robust",
     "key": "conf/acl/JonesJRL20",
     "date": "2020-07",
@@ -31929,6 +32636,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "ye2020safer",
     "key": "conf/acl/YeGL20",
     "date": "2020-07",
@@ -32039,6 +32747,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "guo2026crico",
     "key": "conf/emnlp/GuoLWSLL26",
     "date": "2026-11",
@@ -32085,6 +32794,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "seferis2025randomized",
     "key": "conf/emnlp/SeferisWKBC25",
     "date": "2025-11",
@@ -32127,6 +32837,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhang2021certified",
     "key": "conf/emnlp/ZhangAD21",
     "date": "2021-11",
@@ -32161,6 +32872,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zhang2021profanity",
     "key": "conf/emnlp/ZhangZL0SL21",
     "date": "2021-11",
@@ -32207,6 +32919,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "olivier2021sequential",
     "key": "conf/emnlp/OlivierR21",
     "date": "2021-11",
@@ -32237,6 +32950,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "huang2019achieving",
     "key": "conf/emnlp/HuangSWDYGDK19",
     "date": "2019-11",
@@ -32291,6 +33005,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "jia2019certified",
     "key": "conf/emnlp/JiaRGL19",
     "date": "2019-11",
@@ -32411,6 +33126,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "wang2021certifiedb",
     "key": "conf/naacl/WangTLX21",
     "date": "2021-06",
@@ -32551,6 +33267,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "hu2026provably",
     "key": "conf/dac/HuZCYYW26",
     "date": "2026-07",
@@ -32597,6 +33314,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhao2024neural",
     "key": "conf/dac/ZhaoQRZZY24",
     "date": "2024-06",
@@ -32643,6 +33361,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zeng2024safe",
     "key": "conf/dac/ZengLZ0Y24",
     "date": "2024-06",
@@ -32685,6 +33404,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zhao2023safe",
     "key": "conf/dac/ZhaoZQYZ23",
     "date": "2023-07",
@@ -32727,6 +33447,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "xia2022accelerated",
     "key": "conf/dac/Xia0CC22",
     "date": "2022-07",
@@ -32765,6 +33486,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2022design",
     "key": "conf/dac/Wang0WW022",
     "date": "2022-07",
@@ -32807,6 +33529,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "sha2021synthesizing",
     "key": "conf/dac/ShaCJZYLTCL21",
     "date": "2021-12",
@@ -32943,6 +33666,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": true,
     "id": "zheng2023towards",
     "key": "conf/iccad/ZhengZCGH23",
     "date": "2023-11",
@@ -32985,6 +33709,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2020energy",
     "key": "conf/iccad/WangHZ20",
     "date": "2020-11",
@@ -33019,6 +33744,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "cheng2019nn",
     "key": "conf/iccad/ChengHN19",
     "date": "2019-11",
@@ -33155,6 +33881,7 @@
   ],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "dong2026certified",
     "key": "conf/kdd/DongZTL26",
     "date": "2026-08",
@@ -33193,6 +33920,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shao2024certified",
     "key": "conf/kdd/ShaoWWRY24",
     "date": "2024-08",
@@ -33235,6 +33963,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "shao2023robustness",
     "key": "conf/kdd/ShaoWY23",
     "date": "2023-08",
@@ -33269,6 +33998,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "wang2021certified",
     "key": "conf/kdd/WangJCG21",
     "date": "2021-08",
@@ -33307,6 +34037,7 @@
     "pres": ""
    },
    {
+    "newcomer": false,
     "id": "zugner2020certifiable",
     "key": "conf/kdd/ZugnerG20",
     "date": "2020-08",
@@ -33337,6 +34068,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "zugner2019certifiable",
     "key": "conf/kdd/ZugnerG19",
     "date": "2019-08",
@@ -33451,6 +34183,7 @@
   "researchers": [],
   "paper_list": [
    {
+    "newcomer": false,
     "id": "ivanov2021compositional",
     "key": "journals/tecs/IvanovJHVAB21",
     "date": "2021-10",
@@ -33497,6 +34230,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "huang2019reachnn",
     "key": "journals/tecs/HuangFLC019",
     "date": "2019-10",
@@ -33539,6 +34273,7 @@
     "pres": ""
    },
    {
+    "newcomer": true,
     "id": "tran2019safety",
     "key": "journals/tecs/TranCLMJK19",
     "date": "2019-10",
