@@ -75,7 +75,7 @@
   "tracked": false
  },
  {
-  "id": "anon2027fast",
+  "id": "shin2027fast",
   "key": "accepted/iclr2027/fastrandomizedsmoothingviarepresentationspacedenoising",
   "date": "2027-05",
   "venue": "iclr",
@@ -92,9 +92,18 @@
   "area": "probabilistic",
   "area_name": "Probabilistic certification",
   "tags": [],
-  "authors": [],
+  "authors": [
+   {
+    "name": "Jeongjin Shin",
+    "slug": ""
+   },
+   {
+    "name": "Jongheon Jeong",
+    "slug": "jongheon-jeong"
+   }
+  ],
   "pres": "",
-  "tracked": false
+  "tracked": true
  },
  {
   "id": "wooding2027formal",
@@ -378,7 +387,7 @@
   "tracked": false
  },
  {
-  "id": "anon2027semidefinite",
+  "id": "chiu2027semidefinite",
   "key": "accepted/iclr2027/semidefiniteboundpropagationforneuralnetworkverificationwith",
   "date": "2027-05",
   "venue": "iclr",
@@ -395,9 +404,26 @@
   "area": "bounds",
   "area_name": "Bound propagation & abstract interpretation",
   "tags": [],
-  "authors": [],
+  "authors": [
+   {
+    "name": "Hong-Ming Chiu",
+    "slug": "hong-ming-chiu"
+   },
+   {
+    "name": "Haoyu Li",
+    "slug": "haoyu-li"
+   },
+   {
+    "name": "Huan Zhang",
+    "slug": "huan-zhang"
+   },
+   {
+    "name": "Richard Y. Zhang",
+    "slug": "richard-y-zhang"
+   }
+  ],
   "pres": "",
-  "tracked": false
+  "tracked": true
  },
  {
   "id": "anon2027sl",
@@ -447,6 +473,62 @@
   "authors": [],
   "pres": "",
   "tracked": false
+ },
+ {
+  "id": "boetius2027towards",
+  "key": "accepted/iclr2027/towardstractableprovablyexactshapleyinteractionsandbeyondinn",
+  "date": "2027-05",
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "year": 2027,
+  "field": "ml",
+  "title": "Towards Tractable, Provably Exact Shapley Interactions and Beyond in Neural Networks",
+  "url": "https://openreview.net/forum?id=qLuXowoPJt",
+  "citations": null,
+  "arxiv": "",
+  "source": "author page",
+  "unofficial": true,
+  "issue": "",
+  "area": "explanations",
+  "area_name": "Formal explanations",
+  "tags": [
+   {
+    "key": "bounds",
+    "name": "Bound propagation & abstract interpretation"
+   }
+  ],
+  "authors": [
+   {
+    "name": "David Boetius",
+    "slug": "david-boetius"
+   },
+   {
+    "name": "Santo M. A. R. Thies",
+    "slug": ""
+   },
+   {
+    "name": "Guy Katz",
+    "slug": "guy-katz"
+   },
+   {
+    "name": "Stefan Leue",
+    "slug": "stefan-leue"
+   },
+   {
+    "name": "Tobias Sutter",
+    "slug": "tobias-sutter"
+   },
+   {
+    "name": "Fabian Fumagalli",
+    "slug": ""
+   },
+   {
+    "name": "Shahaf Bassan",
+    "slug": "shahaf-bassan"
+   }
+  ],
+  "pres": "",
+  "tracked": true
  },
  {
   "id": "duong2027towards",

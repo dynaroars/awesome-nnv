@@ -8849,3 +8849,4 @@ conf/uss/LiuCLWHWW26,uss,2026,Robust Watermarks Meet Backdoored Models: Evading 
 conf/uss/SongLLL26,uss,2026,SafeAdapt: Safety Alignment with Adaptive Thinking Allocation for Large Reasoning Models,no,,,"title, prefilter author, Claude 2026-11-27"
 conf/uss/ZhaoDWSLGZ26,uss,2026,Unveiling the Pitfalls of Data-Free Backdoor Detection Against Pre-Trained Models,no,,,"title, Claude 2026-11-27"
 conf/uss/ZhuDTLL26,uss,2026,When the Aggregator Cheats: Data-Free Backdoors in Federated LLM-based QA Systems,no,,,"title, Claude 2026-11-27"
+accepted/iclr2027/towardstractableprovablyexactshapleyinteractionsandbeyondinn,iclr,2027,"Towards Tractable, Provably Exact Shapley Interactions and Beyond in Neural Networks",yes,explanations,bounds,"active lab website scan + PDF (OpenReview), 2026-12-21"

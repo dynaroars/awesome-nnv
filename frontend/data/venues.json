@@ -161,16 +161,6 @@
     "papers": 3
    },
    {
-    "slug": "alaa-anani",
-    "name": "Alaa Anani",
-    "papers": 3
-   },
-   {
-    "slug": "bernt-schiele",
-    "name": "Bernt Schiele",
-    "papers": 3
-   },
-   {
     "slug": "david-boetius",
     "name": "David Boetius",
     "papers": 3
@@ -183,6 +173,16 @@
    {
     "slug": "tobias-sutter",
     "name": "Tobias Sutter",
+    "papers": 3
+   },
+   {
+    "slug": "alaa-anani",
+    "name": "Alaa Anani",
+    "papers": 3
+   },
+   {
+    "slug": "bernt-schiele",
+    "name": "Bernt Schiele",
     "papers": 3
    }
   ],
@@ -4181,13 +4181,13 @@
   "full_name": "International Conference on Learning Representations",
   "field": "ml",
   "field_name": "ML",
-  "papers": 131,
+  "papers": 132,
   "citations": 6852,
   "venues": {
-   "iclr": 131
+   "iclr": 132
   },
   "fields": {
-   "ml": 131,
+   "ml": 132,
    "cv": 0,
    "pl": 0,
    "se": 0,
@@ -4206,7 +4206,7 @@
    "probabilistic": 39,
    "training": 26,
    "repair": 2,
-   "explanations": 5,
+   "explanations": 6,
    "control": 8,
    "relational": 2,
    "architectures": 10,
@@ -4226,7 +4226,7 @@
    "2024": 16,
    "2025": 15,
    "2026": 13,
-   "2027": 20
+   "2027": 21
   },
   "all_years": {
    "2017": 198,
@@ -4242,7 +4242,7 @@
    "2027": 0
   },
   "all_papers": 16565,
-  "share": 0.79,
+  "share": 0.8,
   "missing": [],
   "not_held": [],
   "researchers": [
@@ -4272,6 +4272,11 @@
     "papers": 7
    },
    {
+    "slug": "huan-zhang",
+    "name": "Huan Zhang",
+    "papers": 6
+   },
+   {
     "slug": "bo-li",
     "name": "Bo Li",
     "papers": 6
@@ -4282,18 +4287,23 @@
     "papers": 6
    },
    {
-    "slug": "huan-zhang",
-    "name": "Huan Zhang",
-    "papers": 5
-   },
-   {
     "slug": "jinyuan-jia",
     "name": "Jinyuan Jia",
     "papers": 5
    },
    {
+    "slug": "guy-katz",
+    "name": "Guy Katz",
+    "papers": 5
+   },
+   {
     "slug": "alexandre-araujo",
     "name": "Alexandre Araujo",
+    "papers": 5
+   },
+   {
+    "slug": "shahaf-bassan",
+    "name": "Shahaf Bassan",
     "papers": 5
    },
    {
@@ -4376,7 +4386,7 @@
     "pres": ""
    },
    {
-    "id": "anon2027fast",
+    "id": "shin2027fast",
     "key": "accepted/iclr2027/fastrandomizedsmoothingviarepresentationspacedenoising",
     "date": "2027-05",
     "venue": "iclr",
@@ -4393,7 +4403,16 @@
     "area": "probabilistic",
     "area_name": "Probabilistic certification",
     "tags": [],
-    "authors": [],
+    "authors": [
+     {
+      "name": "Jeongjin Shin",
+      "slug": ""
+     },
+     {
+      "name": "Jongheon Jeong",
+      "slug": "jongheon-jeong"
+     }
+    ],
     "pres": ""
    },
    {
@@ -4670,7 +4689,7 @@
     "pres": ""
    },
    {
-    "id": "anon2027semidefinite",
+    "id": "chiu2027semidefinite",
     "key": "accepted/iclr2027/semidefiniteboundpropagationforneuralnetworkverificationwith",
     "date": "2027-05",
     "venue": "iclr",
@@ -4687,7 +4706,24 @@
     "area": "bounds",
     "area_name": "Bound propagation & abstract interpretation",
     "tags": [],
-    "authors": [],
+    "authors": [
+     {
+      "name": "Hong-Ming Chiu",
+      "slug": "hong-ming-chiu"
+     },
+     {
+      "name": "Haoyu Li",
+      "slug": "haoyu-li"
+     },
+     {
+      "name": "Huan Zhang",
+      "slug": "huan-zhang"
+     },
+     {
+      "name": "Richard Y. Zhang",
+      "slug": "richard-y-zhang"
+     }
+    ],
     "pres": ""
    },
    {
@@ -4735,6 +4771,61 @@
      }
     ],
     "authors": [],
+    "pres": ""
+   },
+   {
+    "id": "boetius2027towards",
+    "key": "accepted/iclr2027/towardstractableprovablyexactshapleyinteractionsandbeyondinn",
+    "date": "2027-05",
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "year": 2027,
+    "field": "ml",
+    "title": "Towards Tractable, Provably Exact Shapley Interactions and Beyond in Neural Networks",
+    "url": "https://openreview.net/forum?id=qLuXowoPJt",
+    "citations": null,
+    "arxiv": "",
+    "source": "author page",
+    "unofficial": true,
+    "issue": "",
+    "area": "explanations",
+    "area_name": "Formal explanations",
+    "tags": [
+     {
+      "key": "bounds",
+      "name": "Bound propagation & abstract interpretation"
+     }
+    ],
+    "authors": [
+     {
+      "name": "David Boetius",
+      "slug": "david-boetius"
+     },
+     {
+      "name": "Santo M. A. R. Thies",
+      "slug": ""
+     },
+     {
+      "name": "Guy Katz",
+      "slug": "guy-katz"
+     },
+     {
+      "name": "Stefan Leue",
+      "slug": "stefan-leue"
+     },
+     {
+      "name": "Tobias Sutter",
+      "slug": "tobias-sutter"
+     },
+     {
+      "name": "Fabian Fumagalli",
+      "slug": ""
+     },
+     {
+      "name": "Shahaf Bassan",
+      "slug": "shahaf-bassan"
+     }
+    ],
     "pres": ""
    },
    {
@@ -9650,7 +9741,7 @@
     "pres": ""
    }
   ],
-  "panel": "<svg class=\"chart mini\" viewBox=\"0 0 240 96\" role=\"img\" aria-label=\"ICLR: NNV papers per year\"><line class=\"grid\" x1=\"22\" y1=\"8\" x2=\"234\" y2=\"8\"/><text x=\"18\" y=\"12\" text-anchor=\"end\">30</text><line class=\"axis\" x1=\"22\" y1=\"78\" x2=\"234\" y2=\"78\"/><text x=\"18\" y=\"82\" text-anchor=\"end\">0</text><rect class=\"hit\" x=\"22.0\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2017: 0 of 198 papers (0.0%)</title></rect><path class=\"ar-ml\" d=\"M44.9,78 V75.8 Q44.9,73.3 47.4,73.3 H54.4 Q56.9,73.3 56.9,75.8 V78 Z\"/><rect class=\"hit\" x=\"41.3\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2018: 2 of 336 papers (0.6%)</title></rect><path class=\"ar-ml\" d=\"M64.2,78 V68.8 Q64.2,66.3 66.7,66.3 H73.7 Q76.2,66.3 76.2,68.8 V78 Z\"/><rect class=\"hit\" x=\"60.5\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2019: 5 of 502 papers (1.0%)</title></rect><path class=\"ar-ml\" d=\"M83.5,78 V47.8 Q83.5,45.3 86.0,45.3 H92.9 Q95.4,45.3 95.4,47.8 V78 Z\"/><rect class=\"hit\" x=\"79.8\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2020: 14 of 687 papers (2.0%)</title></rect><path class=\"ar-ml\" d=\"M102.8,78 V47.8 Q102.8,45.3 105.3,45.3 H112.2 Q114.7,45.3 114.7,47.8 V78 Z\"/><rect class=\"hit\" x=\"99.1\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2021: 14 of 860 papers (1.6%)</title></rect><path class=\"ar-ml\" d=\"M122.0,78 V45.5 Q122.0,43.0 124.5,43.0 H131.5 Q134.0,43.0 134.0,45.5 V78 Z\"/><rect class=\"hit\" x=\"118.4\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2022: 15 of 1,094 papers (1.4%)</title></rect><path class=\"ar-ml\" d=\"M141.3,78 V40.8 Q141.3,38.3 143.8,38.3 H150.7 Q153.2,38.3 153.2,40.8 V78 Z\"/><rect class=\"hit\" x=\"137.6\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2023: 17 of 1,573 papers (1.1%)</title></rect><path class=\"ar-ml\" d=\"M160.6,78 V43.2 Q160.6,40.7 163.1,40.7 H170.0 Q172.5,40.7 172.5,43.2 V78 Z\"/><rect class=\"hit\" x=\"156.9\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2024: 16 of 2,260 papers (0.7%)</title></rect><path class=\"ar-ml\" d=\"M179.8,78 V45.5 Q179.8,43.0 182.3,43.0 H189.3 Q191.8,43.0 191.8,45.5 V78 Z\"/><rect class=\"hit\" x=\"176.2\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2025: 15 of 3,704 papers (0.4%)</title></rect><path class=\"ar-ml\" d=\"M199.1,78 V50.2 Q199.1,47.7 201.6,47.7 H208.6 Q211.1,47.7 211.1,50.2 V78 Z\"/><rect class=\"hit\" x=\"195.5\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2026: 13 of 5,351 papers (0.2%)</title></rect><path class=\"ar-ml\" d=\"M218.4,78 V33.8 Q218.4,31.3 220.9,31.3 H227.8 Q230.3,31.3 230.3,33.8 V78 Z\"/><rect class=\"hit\" x=\"214.7\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2027: 20 of 0 papers</title></rect><text x=\"31.6\" y=\"92\" text-anchor=\"middle\">2017</text><text x=\"224.4\" y=\"92\" text-anchor=\"middle\">2027</text></svg>",
+  "panel": "<svg class=\"chart mini\" viewBox=\"0 0 240 96\" role=\"img\" aria-label=\"ICLR: NNV papers per year\"><line class=\"grid\" x1=\"22\" y1=\"8\" x2=\"234\" y2=\"8\"/><text x=\"18\" y=\"12\" text-anchor=\"end\">30</text><line class=\"axis\" x1=\"22\" y1=\"78\" x2=\"234\" y2=\"78\"/><text x=\"18\" y=\"82\" text-anchor=\"end\">0</text><rect class=\"hit\" x=\"22.0\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2017: 0 of 198 papers (0.0%)</title></rect><path class=\"ar-ml\" d=\"M44.9,78 V75.8 Q44.9,73.3 47.4,73.3 H54.4 Q56.9,73.3 56.9,75.8 V78 Z\"/><rect class=\"hit\" x=\"41.3\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2018: 2 of 336 papers (0.6%)</title></rect><path class=\"ar-ml\" d=\"M64.2,78 V68.8 Q64.2,66.3 66.7,66.3 H73.7 Q76.2,66.3 76.2,68.8 V78 Z\"/><rect class=\"hit\" x=\"60.5\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2019: 5 of 502 papers (1.0%)</title></rect><path class=\"ar-ml\" d=\"M83.5,78 V47.8 Q83.5,45.3 86.0,45.3 H92.9 Q95.4,45.3 95.4,47.8 V78 Z\"/><rect class=\"hit\" x=\"79.8\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2020: 14 of 687 papers (2.0%)</title></rect><path class=\"ar-ml\" d=\"M102.8,78 V47.8 Q102.8,45.3 105.3,45.3 H112.2 Q114.7,45.3 114.7,47.8 V78 Z\"/><rect class=\"hit\" x=\"99.1\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2021: 14 of 860 papers (1.6%)</title></rect><path class=\"ar-ml\" d=\"M122.0,78 V45.5 Q122.0,43.0 124.5,43.0 H131.5 Q134.0,43.0 134.0,45.5 V78 Z\"/><rect class=\"hit\" x=\"118.4\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2022: 15 of 1,094 papers (1.4%)</title></rect><path class=\"ar-ml\" d=\"M141.3,78 V40.8 Q141.3,38.3 143.8,38.3 H150.7 Q153.2,38.3 153.2,40.8 V78 Z\"/><rect class=\"hit\" x=\"137.6\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2023: 17 of 1,573 papers (1.1%)</title></rect><path class=\"ar-ml\" d=\"M160.6,78 V43.2 Q160.6,40.7 163.1,40.7 H170.0 Q172.5,40.7 172.5,43.2 V78 Z\"/><rect class=\"hit\" x=\"156.9\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2024: 16 of 2,260 papers (0.7%)</title></rect><path class=\"ar-ml\" d=\"M179.8,78 V45.5 Q179.8,43.0 182.3,43.0 H189.3 Q191.8,43.0 191.8,45.5 V78 Z\"/><rect class=\"hit\" x=\"176.2\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2025: 15 of 3,704 papers (0.4%)</title></rect><path class=\"ar-ml\" d=\"M199.1,78 V50.2 Q199.1,47.7 201.6,47.7 H208.6 Q211.1,47.7 211.1,50.2 V78 Z\"/><rect class=\"hit\" x=\"195.5\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2026: 13 of 5,351 papers (0.2%)</title></rect><path class=\"ar-ml\" d=\"M218.4,78 V31.5 Q218.4,29.0 220.9,29.0 H227.8 Q230.3,29.0 230.3,31.5 V78 Z\"/><rect class=\"hit\" x=\"214.7\" y=\"8\" width=\"19.3\" height=\"70\"><title>ICLR 2027: 21 of 0 papers</title></rect><text x=\"31.6\" y=\"92\" text-anchor=\"middle\">2017</text><text x=\"224.4\" y=\"92\" text-anchor=\"middle\">2027</text></svg>",
   "panel_top": 30
  },
  {
@@ -29989,13 +30080,13 @@
     "papers": 3
    },
    {
-    "slug": "bo-li",
-    "name": "Bo Li",
+    "slug": "huan-zhang",
+    "name": "Huan Zhang",
     "papers": 2
    },
    {
-    "slug": "huan-zhang",
-    "name": "Huan Zhang",
+    "slug": "bo-li",
+    "name": "Bo Li",
     "papers": 2
    },
    {
